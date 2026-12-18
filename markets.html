@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Brief — Markets</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/common.js"></script>
+</head>
+<body>
+<main>
+  <h1 class="page-title">Markets</h1>
+  <p class="page-sub" id="mkt-status"></p>
+
+  <div class="cols">
+    <div>
+      <div class="card">
+        <div class="chart-head">
+          <h2 style="margin:0" id="idx-name">Index history</h2>
+          <span class="big" id="idx-val"></span>
+          <div class="seg" id="idx-range"></div>
+        </div>
+        <div class="seg" id="idx-pick" style="margin-bottom:10px"></div>
+        <div class="chart-wrap"><canvas id="idx-chart"></canvas></div>
+        <div class="note">Daily closes from FRED (updated each evening).</div>
+      </div>
+
+      <div class="card">
+        <div class="wl-bar">
+          <div class="seg" id="tabs"></div>
+          <button id="new-wl">+ New watchlist</button>
+        </div>
+        <div id="table"></div>
+        <div class="note">To track a ticker that isn't listed, add it to <code>ticker_groups</code> in config.json. The collector picks it up on its next run.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card" id="detail">
+        <div class="empty">Click a ticker to see details.</div>
+      </div>
+      <div class="card" id="wl-manage" style="display:none"></div>
+    </div>
+  </div>
+</main>
+
+<script>
+renderHeader("markets.html");
+
+const WL_KEY = "marketbrief_watchlists";
+function getWatchlists() {
+  try { return JSON.parse(localStorage.getItem(WL_KEY)) || {}; } catch (e) { return {}; }
+}
+function saveWatchlists(w) {
+  try { localStorage.setItem(WL_KEY, JSON.stringify(w)); } catch (e) { alert("Your browser blocked saving watchlists."); }
+}
+
+let Q = { quotes: {}, groups: {} }, HIST = {}, ECON = { market_series: [] };
+let tab = "All", selected = null, idxRange = "1y", idxId = "SP500";
+
+async function init() {
+  [Q, HIST, ECON] = await Promise.all([
+    loadJSON("data/quotes.json", { quotes: {}, groups: {} }),
+    loadJSON("data/quotes_history.json", {}),
+    loadJSON("data/economy.json", { market_series: [] }),
+  ]);
+  document.getElementById("mkt-status").textContent = Q.updated
+    ? `${Q.market_open ? "Market open" : "Market closed"} · prices updated ${timeAgo(Q.updated)} (may be delayed)`
+    : "No quotes yet. They load on the collector's first run.";
+
+  // index chart
+  const ms = ECON.market_series || [];
+  const pick = document.getElementById("idx-pick");
+  pick.innerHTML = ms.map(s => `<button data-id="${s.id}" class="${s.id === idxId ? "on" : ""}">${esc(s.name.replace(" Industrial Average", ""))}</button>`).join("");
+  pick.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    pick.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+    idxId = b.dataset.id; drawIndex();
+  };
+  rangeButtons(document.getElementById("idx-range"), ["1m", "6m", "1y", "5y", "10y"], idxRange, r => { idxRange = r; drawIndex(); });
+  drawIndex();
+
+  document.getElementById("new-wl").onclick = () => {
+    const name = (prompt("Name your watchlist:") || "").trim();
+    if (!name) return;
+    const w = getWatchlists();
+    if (!w[name]) w[name] = [];
+    saveWatchlists(w); tab = name; drawTabs(); drawTable();
+  };
+  drawTabs(); drawTable();
+  const first = Object.keys(Q.quotes)[0];
+  if (first) select(first);
+}
+
+let seriesCache = {};
+async function drawIndex() {
+  if (!seriesCache[idxId]) seriesCache[idxId] = await loadJSON(`data/series/${idxId}.json`, { points: [], name: "" });
+  const s = seriesCache[idxId];
+  const pts = filterRange(s.points || [], idxRange);
+  document.getElementById("idx-name").textContent = s.name || "Index history";
+  if (pts.length) {
+    const first = pts[0][1], last = pts[pts.length - 1][1], chg = (last / first - 1) * 100;
+    document.getElementById("idx-val").innerHTML =
+      `${fmtNum(last)} <span class="chg ${dirClass(chg)}">${arrow(chg)} ${chg > 0 ? "+" : ""}${fmtNum(chg, 1)}% over ${idxRange.toUpperCase()}</span>`;
+  } else {
+    document.getElementById("idx-val").textContent = "";
+  }
+  lineChart(document.getElementById("idx-chart"), pts, { label: s.name });
+}
+
+function drawTabs() {
+  const w = getWatchlists();
+  const names = ["All", ...Object.keys(w)];
+  if (!names.includes(tab)) tab = "All";
+  const el = document.getElementById("tabs");
+  el.innerHTML = names.map(n => `<button data-t="${esc(n)}" class="${n === tab ? "on" : ""}">${esc(n)}</button>`).join("");
+  el.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    tab = b.dataset.t; drawTabs(); drawTable();
+  };
+  drawManager();
+}
+
+function rowsHTML(syms) {
+  return syms.filter(s => Q.quotes[s]).map(s => {
+    const x = Q.quotes[s];
+    return `<tr data-s="${esc(s)}" class="${s === selected ? "sel" : ""}">
+      <td><b class="sym">${esc(s)}</b></td><td>${esc(x.name)}</td>
+      <td class="num">${fmtNum(x.price)}</td>
+      <td class="num">${chgHTML(x.change, x.pct)}</td>
+      <td class="num" style="color:var(--text-3)">${fmtNum(x.low)} – ${fmtNum(x.high)}</td></tr>`;
+  }).join("");
+}
+const HEAD = `<thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Change</th><th class="num">Day range</th></tr></thead>`;
+
+function drawTable() {
+  const el = document.getElementById("table");
+  if (!Object.keys(Q.quotes).length) { el.innerHTML = `<div class="empty">No quotes yet.</div>`; return; }
+  if (tab === "All") {
+    el.innerHTML = Object.entries(Q.groups || {}).map(([g, syms]) =>
+      `<div class="section-label">${esc(g)}</div><table class="data">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table>`).join("");
+  } else {
+    const syms = getWatchlists()[tab] || [];
+    el.innerHTML = syms.length
+      ? `<table class="data">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table>`
+      : `<div class="empty">This watchlist is empty. Add tickers in the panel on the right.</div>`;
+  }
+  el.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => select(tr.dataset.s));
+}
+
+function drawManager() {
+  const box = document.getElementById("wl-manage");
+  if (tab === "All") { box.style.display = "none"; return; }
+  const w = getWatchlists(), list = w[tab] || [];
+  const options = Object.keys(Q.quotes).filter(s => !list.includes(s)).sort()
+    .map(s => `<option value="${esc(s)}">${esc(s)} — ${esc(Q.quotes[s].name)}</option>`).join("");
+  box.style.display = "";
+  box.innerHTML = `
+    <h2>Edit “${esc(tab)}”</h2>
+    <div class="wl-bar"><select id="wl-add">${options}</select><button class="primary" id="wl-add-btn">Add</button></div>
+    <div>${list.map(s => `<span class="release-pill">${esc(s)}<button class="x" data-rm="${esc(s)}" title="Remove">×</button></span>`).join("") || `<span class="flat">No tickers yet.</span>`}</div>
+    <div class="note">Watchlists are saved in this browser only.</div>
+    <button id="wl-del" style="margin-top:10px">Delete watchlist</button>`;
+  box.querySelector("#wl-add-btn").onclick = () => {
+    const s = box.querySelector("#wl-add").value; if (!s) return;
+    const w2 = getWatchlists(); (w2[tab] = w2[tab] || []).push(s); saveWatchlists(w2); drawManager(); drawTable();
+  };
+  box.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => {
+    const w2 = getWatchlists(); w2[tab] = (w2[tab] || []).filter(s => s !== b.dataset.rm); saveWatchlists(w2); drawManager(); drawTable();
+  });
+  box.querySelector("#wl-del").onclick = () => {
+    if (!confirm(`Delete the watchlist “${tab}”?`)) return;
+    const w2 = getWatchlists(); delete w2[tab]; saveWatchlists(w2); tab = "All"; drawTabs(); drawTable();
+  };
+}
+
+function select(sym) {
+  selected = sym;
+  document.querySelectorAll("tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.s === sym));
+  const x = Q.quotes[sym];
+  const pts = Object.entries(HIST[sym] || {}).sort((a, b) => a[0].localeCompare(b[0]));
+  document.getElementById("detail").innerHTML = `
+    <div class="chart-head"><h2 style="margin:0">${esc(sym)}</h2><span style="color:var(--text-2)">${esc(x.name)}</span></div>
+    <div class="chart-head"><span class="big">${fmtNum(x.price)}</span>${chgHTML(x.change, x.pct)}</div>
+    <table class="data kv">
+      <tr><td>Open</td><td class="num">${fmtNum(x.open)}</td></tr>
+      <tr><td>Day range</td><td class="num">${fmtNum(x.low)} – ${fmtNum(x.high)}</td></tr>
+      <tr><td>Previous close</td><td class="num">${fmtNum(x.prev_close)}</td></tr>
+      <tr><td>Quote time</td><td class="num">${fmtTime(x.time)} ET</td></tr>
+    </table>
+    <div class="section-label">Daily closes collected so far</div>
+    ${pts.length >= 2 ? `<div class="chart-wrap small"><canvas id="tk-chart"></canvas></div>`
+      : `<div class="note">This chart fills in as the collector saves one closing price per trading day.</div>`}`;
+  if (pts.length >= 2) lineChart(document.getElementById("tk-chart"), pts, { label: sym });
+}
+
+init();
+</script>
+</body>
+</html>

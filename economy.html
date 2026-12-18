@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Brief — Economy</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/common.js"></script>
+</head>
+<body>
+<main>
+  <h1 class="page-title">Economy</h1>
+  <p class="page-sub" id="econ-status"></p>
+
+  <div class="cols">
+    <div>
+      <div class="card">
+        <div class="chart-head">
+          <h2 style="margin:0" id="c-name"></h2>
+          <span class="big" id="c-val"></span>
+          <div class="seg" id="c-range"></div>
+        </div>
+        <div class="chart-wrap"><canvas id="c-chart"></canvas></div>
+        <div class="note" id="c-note"></div>
+      </div>
+      <div id="groups"></div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h2>Release calendar</h2>
+        <div class="section-label">Upcoming</div>
+        <div id="upcoming"></div>
+        <div class="section-label">Recent</div>
+        <div id="recent"></div>
+      </div>
+      <div class="card">
+        <h2>Release coverage</h2>
+        <label style="font-size:13px;color:var(--text-2)">Release
+          <select id="rel-filter"><option value="all">All releases</option></select></label>
+        <div id="articles"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+renderHeader("economy.html");
+
+let ECON = { indicators: [] }, current = null, range = "5y", cache = {};
+
+async function init() {
+  const [econ, cal, arts, config] = await Promise.all([
+    loadJSON("data/economy.json", { indicators: [] }),
+    loadJSON("data/calendar.json", { upcoming: [], recent: [] }),
+    loadJSON("data/econ_articles.json", { articles: [] }),
+    loadJSON("config.json", {}),
+  ]);
+  ECON = econ;
+  document.getElementById("econ-status").textContent = econ.updated
+    ? `Data from FRED, refreshed ${timeAgo(econ.updated)}. Click any indicator to chart it.`
+    : "No economic data yet. It loads on the collector's first run.";
+
+  // indicator cards, grouped
+  const groups = {};
+  econ.indicators.forEach(i => (groups[i.group] = groups[i.group] || []).push(i));
+  document.getElementById("groups").innerHTML = Object.entries(groups).map(([g, list]) => `
+    <div class="card"><h2>${esc(g)}</h2><div class="ind-grid">
+      ${list.map(i => `
+        <button class="ind-card" data-id="${i.id}">
+          <div class="n">${esc(i.name)}</div>
+          <div class="v">${fmtValue(i.latest, i.unit)}</div>
+          <div class="d"><span class="${dirClass(i.change)}">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)}</span>
+            vs. prior · ${fmtDateShort(i.latest_date)}</div>
+        </button>`).join("")}
+    </div></div>`).join("");
+  document.querySelectorAll(".ind-card").forEach(b => b.onclick = () => show(b.dataset.id));
+
+  rangeButtons(document.getElementById("c-range"), ["1y", "2y", "5y", "10y"], range, r => { range = r; show(current); });
+  if (econ.indicators.length) show(econ.indicators[0].id);
+
+  // calendar
+  const ev = e => `<div class="ind-row"><div class="ind-name">${esc(e.name)}</div><div></div><div class="chg flat">${fmtDateShort(e.date)}</div></div>`;
+  document.getElementById("upcoming").innerHTML = cal.upcoming.map(ev).join("") || `<div class="empty">No dates loaded yet.</div>`;
+  document.getElementById("recent").innerHTML = cal.recent.map(ev).join("") || `<div class="empty">—</div>`;
+
+  // articles by release
+  const sel = document.getElementById("rel-filter");
+  (config.releases || []).forEach(r => sel.insertAdjacentHTML("beforeend", `<option>${esc(r.name)}</option>`));
+  const drawArts = () => {
+    const v = sel.value;
+    const seen = new Set();
+    const list = arts.articles
+      .filter(a => v === "all" || (a.releases || []).includes(v))
+      .filter(a => { const k = a.cluster || a.id; if (seen.has(k)) return false; seen.add(k); return true; })
+      .slice(0, 25);
+    document.getElementById("articles").innerHTML = list.length
+      ? list.map(a => articleHTML({ ...a, topics: a.releases }, { showDate: true, summary: false })).join("")
+      : `<div class="empty">No coverage saved for this release yet.</div>`;
+  };
+  sel.onchange = drawArts; drawArts();
+}
+
+async function show(id) {
+  current = id;
+  document.querySelectorAll(".ind-card").forEach(b => b.classList.toggle("sel", b.dataset.id === id));
+  const meta = ECON.indicators.find(i => i.id === id);
+  if (!cache[id]) cache[id] = await loadJSON(`data/series/${id}.json`, { points: [] });
+  const pts = filterRange(cache[id].points || [], range);
+  document.getElementById("c-name").textContent = meta.name;
+  document.getElementById("c-val").innerHTML = `${fmtValue(meta.latest, meta.unit)} <span class="chg flat">${fmtDateShort(meta.latest_date)}</span>`;
+  document.getElementById("c-note").innerHTML = `FRED series <a href="https://fred.stlouisfed.org/series/${esc(id)}" target="_blank" rel="noopener">${esc(id)}</a>.`;
+  lineChart(document.getElementById("c-chart"), pts, { label: meta.name, unit: meta.unit });
+}
+
+init();
+</script>
+</body>
+</html>

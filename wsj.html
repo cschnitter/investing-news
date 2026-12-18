@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Brief — WSJ Archive</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/common.js"></script>
+  <script src="assets/history.js"></script>
+</head>
+<body>
+<main>
+  <h1 class="page-title">The Wall Street Journal</h1>
+  <p class="page-sub">Every WSJ headline the collector has saved, by date. "Relevant only" hides stories that score low on investing, economy, politics and geopolitics.</p>
+  <div class="controls" id="controls"></div>
+  <div id="list"></div>
+</main>
+<script>
+  renderHeader("wsj.html");
+  initHistory({ mode: "wsj" });
+</script>
+</body>
+</html>

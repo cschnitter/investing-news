@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Brief — Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/common.js"></script>
+</head>
+<body>
+<main>
+  <div id="setup-warning"></div>
+  <div class="grid">
+
+    <section class="panel">
+      <div class="panel-head"><h2>Economy</h2><span class="sub" id="econ-sub"></span><a class="more" href="economy.html">All data →</a></div>
+      <div class="panel-body">
+        <div id="indicators"></div>
+        <div class="section-label">Next releases</div>
+        <div id="upcoming"></div>
+        <div class="section-label">Release coverage</div>
+        <div id="econ-news"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Markets</h2><span class="sub" id="mkt-sub"></span><a class="more" href="markets.html">More tickers →</a></div>
+      <div class="panel-body" id="quotes"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Breaking News</h2><span class="sub">stories several outlets are covering</span><a class="more" href="breaking.html">Today's full list →</a></div>
+      <div class="panel-body" id="breaking"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>The Wall Street Journal</h2><span class="sub">today's top 3</span><a class="more" href="wsj.html">Archive →</a></div>
+      <div class="panel-body wsj-top" id="wsj"></div>
+    </section>
+
+  </div>
+</main>
+
+<script>
+renderHeader("index.html");
+
+async function render() {
+  const d = await loadJSON("data/latest.json");
+  if (!d) {
+    document.getElementById("setup-warning").innerHTML =
+      `<div class="warn">No data yet. Add your API keys as repository secrets, then open the <b>Actions</b> tab and run
+       <b>Collect market data</b>. See README.md for the steps.</div>`;
+    ["indicators", "quotes", "breaking", "wsj"].forEach(id => document.getElementById(id).innerHTML = `<div class="empty">Waiting for the first data run…</div>`);
+    return;
+  }
+
+  // Economy
+  document.getElementById("indicators").innerHTML = d.indicators.length ? d.indicators.map(i => `
+    <div class="ind-row">
+      <div class="ind-name">${esc(i.name)}<span class="ind-date">${fmtDateShort(i.latest_date)}</span></div>
+      <div class="ind-val">${fmtValue(i.latest, i.unit)}</div>
+      <div class="chg ${dirClass(i.change)}" title="Change from previous reading">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)}</div>
+    </div>`).join("") : `<div class="empty">Economic data loads on the next FRED refresh.</div>`;
+  document.getElementById("upcoming").innerHTML = d.upcoming.length
+    ? d.upcoming.map(e => `<span class="release-pill"><b>${esc(e.name)}</b> ${fmtDateShort(e.date)}</span>`).join("")
+    : `<span class="flat" style="font-size:13px">No upcoming dates loaded yet.</span>`;
+  document.getElementById("econ-news").innerHTML = d.econ_articles.length
+    ? d.econ_articles.slice(0, 3).map(a => articleHTML(a, { summary: false, topics: false })).join("")
+    : `<div class="empty">No release coverage yet.</div>`;
+
+  // Markets
+  const q = Object.entries(d.quotes);
+  document.getElementById("mkt-sub").textContent = d.quotes_updated
+    ? `${d.market_open ? "Market open" : "Market closed"} · prices ${timeAgo(d.quotes_updated)}` : "";
+  document.getElementById("quotes").innerHTML = q.length ? q.map(([s, x]) => `
+    <div class="quote-row">
+      <div class="sym">${esc(s)}</div>
+      <div class="qname">${esc(x.name)}</div>
+      <div class="price">${fmtNum(x.price)}</div>
+      ${chgHTML(x.change, x.pct)}
+    </div>`).join("") : `<div class="empty">Quotes load on the next run.</div>`;
+
+  // Breaking
+  document.getElementById("breaking").innerHTML = d.breaking.length
+    ? d.breaking.slice(0, 6).map(a => articleHTML(a, { summary: false })).join("")
+    : `<div class="empty">No stories with multi-outlet coverage in the last 24 hours.</div>`;
+
+  // WSJ
+  document.getElementById("wsj").innerHTML = d.wsj_top.length
+    ? d.wsj_top.map((a, i) => articleHTML(a, { rank: i + 1 })).join("")
+    : `<div class="empty">No WSJ headlines in the last 24 hours yet.</div>`;
+}
+
+render();
+setInterval(render, 2 * 60 * 1000);   // refresh every 2 minutes
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+name: Collect market data
+
+on:
+  schedule:
+    # Every 15 minutes (GitHub may delay scheduled runs when it's busy).
+    - cron: "*/15 * * * *"
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
+    inputs:
+      force:
+        description: "Force a full refresh of quotes and FRED data"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write           # lets the workflow commit the new data files
+
+concurrency:
+  group: collect
+  cancel-in-progress: false # never run two collectors at once
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: collector/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r collector/requirements.txt
+
+      - name: Run collector
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python collector/collect.py --force
+          else
+            python collector/collect.py
+          fi
+
+      - name: Commit new data
+        run: |
+          git config user.name  "market-brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "Update data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 5
+          done
+          exit 1

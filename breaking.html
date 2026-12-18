@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Brief — Breaking News</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/common.js"></script>
+  <script src="assets/history.js"></script>
+</head>
+<body>
+<main>
+  <h1 class="page-title">Breaking News</h1>
+  <p class="page-sub">Stories that several outlets covered within a few hours, on markets, the economy, politics or geopolitics. Pick a date to look back.</p>
+  <div class="controls" id="controls"></div>
+  <div id="list"></div>
+</main>
+<script>
+  renderHeader("breaking.html");
+  initHistory({ mode: "breaking" });
+</script>
+</body>
+</html>
