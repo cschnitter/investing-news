@@ -1,0 +1,199 @@
+{
+ "updated": "2026-12-18T22:46:11Z",
+ "indicators": [
+  {
+   "id": "CPIAUCSL",
+   "name": "CPI inflation (YoY)",
+   "unit": "%",
+   "group": "Inflation",
+   "dashboard": true,
+   "latest": 3.73,
+   "latest_date": "2026-11-01",
+   "previous": 4.08,
+   "previous_date": "2026-10-01",
+   "change": -0.35
+  },
+  {
+   "id": "CPILFESL",
+   "name": "Core CPI (YoY)",
+   "unit": "%",
+   "group": "Inflation",
+   "dashboard": false,
+   "latest": 2.93,
+   "latest_date": "2026-11-01",
+   "previous": 2.87,
+   "previous_date": "2026-10-01",
+   "change": 0.06
+  },
+  {
+   "id": "PCEPILFE",
+   "name": "Core PCE (YoY)",
+   "unit": "%",
+   "group": "Inflation",
+   "dashboard": true,
+   "latest": 3.26,
+   "latest_date": "2026-10-01",
+   "previous": 3.14,
+   "previous_date": "2026-09-01",
+   "change": 0.12
+  },
+  {
+   "id": "DFF",
+   "name": "Fed funds rate",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": true,
+   "latest": 4.14,
+   "latest_date": "2026-12-17",
+   "previous": 4.14,
+   "previous_date": "2026-12-16",
+   "change": 0.0
+  },
+  {
+   "id": "DGS2",
+   "name": "2-year Treasury",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": false,
+   "latest": 4.81,
+   "latest_date": "2026-12-17",
+   "previous": 4.71,
+   "previous_date": "2026-12-16",
+   "change": 0.1
+  },
+  {
+   "id": "DGS10",
+   "name": "10-year Treasury",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": true,
+   "latest": 4.99,
+   "latest_date": "2026-12-17",
+   "previous": 4.9,
+   "previous_date": "2026-12-16",
+   "change": 0.09
+  },
+  {
+   "id": "T10Y2Y",
+   "name": "10Y–2Y spread",
+   "unit": "pts",
+   "group": "Rates",
+   "dashboard": false,
+   "latest": 0.17,
+   "latest_date": "2026-12-18",
+   "previous": 0.18,
+   "previous_date": "2026-12-17",
+   "change": -0.01
+  },
+  {
+   "id": "MORTGAGE30US",
+   "name": "30-year mortgage",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": false,
+   "latest": 7.15,
+   "latest_date": "2026-12-17",
+   "previous": 7.23,
+   "previous_date": "2026-12-10",
+   "change": -0.08
+  },
+  {
+   "id": "UNRATE",
+   "name": "Unemployment rate",
+   "unit": "%",
+   "group": "Labor",
+   "dashboard": true,
+   "latest": 4.0,
+   "latest_date": "2026-11-01",
+   "previous": 4.1,
+   "previous_date": "2026-10-01",
+   "change": -0.1
+  },
+  {
+   "id": "PAYEMS",
+   "name": "Payrolls added (monthly)",
+   "unit": "K",
+   "group": "Labor",
+   "dashboard": false,
+   "latest": -6.0,
+   "latest_date": "2026-11-01",
+   "previous": 144.0,
+   "previous_date": "2026-10-01",
+   "change": -150.0
+  },
+  {
+   "id": "A191RL1Q225SBEA",
+   "name": "Real GDP growth (annualized)",
+   "unit": "%",
+   "group": "Growth",
+   "dashboard": true,
+   "latest": 4.3,
+   "latest_date": "2026-07-01",
+   "previous": 2.2,
+   "previous_date": "2026-04-01",
+   "change": 2.1
+  },
+  {
+   "id": "RSAFS",
+   "name": "Retail sales (MoM)",
+   "unit": "%",
+   "group": "Growth",
+   "dashboard": false,
+   "latest": 0.01,
+   "latest_date": "2026-11-01",
+   "previous": 0.29,
+   "previous_date": "2026-10-01",
+   "change": -0.28
+  },
+  {
+   "id": "UMCSENT",
+   "name": "Consumer sentiment",
+   "unit": "",
+   "group": "Growth",
+   "dashboard": false,
+   "latest": 51.5,
+   "latest_date": "2026-11-01",
+   "previous": 48.0,
+   "previous_date": "2026-10-01",
+   "change": 3.5
+  },
+  {
+   "id": "DCOILWTICO",
+   "name": "WTI crude oil",
+   "unit": "$",
+   "group": "Commodities",
+   "dashboard": false,
+   "latest": 77.73,
+   "latest_date": "2026-12-15",
+   "previous": 79.19,
+   "previous_date": "2026-12-14",
+   "change": -1.46
+  }
+ ],
+ "market_series": [
+  {
+   "id": "SP500",
+   "name": "S&P 500",
+   "latest": 7196.6,
+   "latest_date": "2026-12-17"
+  },
+  {
+   "id": "NASDAQCOM",
+   "name": "Nasdaq Composite",
+   "latest": 24420.18,
+   "latest_date": "2026-12-17"
+  },
+  {
+   "id": "DJIA",
+   "name": "Dow Jones Industrial Average",
+   "latest": 48973.79,
+   "latest_date": "2026-12-17"
+  },
+  {
+   "id": "VIXCLS",
+   "name": "VIX (volatility)",
+   "latest": 20.38,
+   "latest_date": "2026-12-17"
+  }
+ ]
+}

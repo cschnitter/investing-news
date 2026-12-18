@@ -1,0 +1,330 @@
+{
+ "generated": "2026-12-18T22:46:20Z",
+ "wsj_top": [
+  {
+   "id": "2320b52337f65220",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
+   "summary": "The president said the Fed governor is “incompetent” and the central bank “ought to lower the interest rates.”",
+   "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed",
+   "published": "2026-12-18T22:13:00Z",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "score": 10,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "77b328becb64b3cf",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+   "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
+   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+   "published": "2026-12-18T21:34:00Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 9,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "6d27f692a56f1950",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
+   "summary": "Treasury yields were higher in late morning trading as U.S. consumer confidence data exceeded analysts’ expectations.",
+   "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
+   "published": "2026-12-18T16:00:00Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 9,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "breaking": [],
+ "econ_articles": [
+  {
+   "id": "877b68f71bd158b5",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "The Congressional Budget Office boosted its previous U.S. economic forecasts",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 8,
+   "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 8,
+   "cluster": "ffc7d9d4ad13654e",
+   "covered_by": null
+  },
+  {
+   "id": "b0eb5212d85f13ab",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "Canada Retail Sales Expected to Ease Again After 1% Drop in October",
+   "summary": "Canadian retail sales look to have fallen for two months running heading into the holiday shopping season as outlays on cars dropped and then prices at the pump retreated.",
+   "link": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed",
+   "published": "2026-12-18T16:43:00Z",
+   "releases": [
+    "Retail Sales"
+   ],
+   "score": 6,
+   "cluster": "b0eb5212d85f13ab",
+   "covered_by": null
+  },
+  {
+   "id": "b4314e635f408fe8",
+   "source": "Federal Reserve",
+   "section": "Press Releases",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "published": "2026-12-17T20:30:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 8,
+   "cluster": "b4314e635f408fe8",
+   "covered_by": null
+  },
+  {
+   "id": "8bfcff3c68583960",
+   "source": "Federal Reserve",
+   "section": "Press Releases",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "published": "2026-12-17T16:00:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 6,
+   "cluster": "657db3d308b5e142",
+   "covered_by": null
+  },
+  {
+   "id": "8df39a17b77d2034",
+   "source": "CNBC",
+   "section": "Market News",
+   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "published": "2026-12-17T12:00:01Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 7.5,
+   "cluster": "8df39a17b77d2034",
+   "covered_by": null
+  }
+ ],
+ "indicators": [
+  {
+   "id": "CPIAUCSL",
+   "name": "CPI inflation (YoY)",
+   "unit": "%",
+   "group": "Inflation",
+   "dashboard": true,
+   "latest": 3.73,
+   "latest_date": "2026-11-01",
+   "previous": 4.08,
+   "previous_date": "2026-10-01",
+   "change": -0.35
+  },
+  {
+   "id": "PCEPILFE",
+   "name": "Core PCE (YoY)",
+   "unit": "%",
+   "group": "Inflation",
+   "dashboard": true,
+   "latest": 3.26,
+   "latest_date": "2026-10-01",
+   "previous": 3.14,
+   "previous_date": "2026-09-01",
+   "change": 0.12
+  },
+  {
+   "id": "DFF",
+   "name": "Fed funds rate",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": true,
+   "latest": 4.14,
+   "latest_date": "2026-12-17",
+   "previous": 4.14,
+   "previous_date": "2026-12-16",
+   "change": 0.0
+  },
+  {
+   "id": "DGS10",
+   "name": "10-year Treasury",
+   "unit": "%",
+   "group": "Rates",
+   "dashboard": true,
+   "latest": 4.99,
+   "latest_date": "2026-12-17",
+   "previous": 4.9,
+   "previous_date": "2026-12-16",
+   "change": 0.09
+  },
+  {
+   "id": "UNRATE",
+   "name": "Unemployment rate",
+   "unit": "%",
+   "group": "Labor",
+   "dashboard": true,
+   "latest": 4.0,
+   "latest_date": "2026-11-01",
+   "previous": 4.1,
+   "previous_date": "2026-10-01",
+   "change": -0.1
+  },
+  {
+   "id": "A191RL1Q225SBEA",
+   "name": "Real GDP growth (annualized)",
+   "unit": "%",
+   "group": "Growth",
+   "dashboard": true,
+   "latest": 4.3,
+   "latest_date": "2026-07-01",
+   "previous": 2.2,
+   "previous_date": "2026-04-01",
+   "change": 2.1
+  }
+ ],
+ "upcoming": [
+  {
+   "name": "PCE (Fed's inflation gauge)",
+   "release_id": 54,
+   "date": "2026-12-23"
+  },
+  {
+   "name": "GDP",
+   "release_id": 53,
+   "date": "2026-12-23"
+  }
+ ],
+ "quotes": {
+  "SPY": {
+   "name": "S&P 500",
+   "group": "Indexes (ETFs)",
+   "price": 727.39,
+   "change": 8.25,
+   "pct": 1.1472,
+   "open": 716.97,
+   "high": 728.45,
+   "low": 714.69,
+   "prev_close": 719.14,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "group": "Indexes (ETFs)",
+   "price": 677.9,
+   "change": 10.51,
+   "pct": 1.5748,
+   "open": 664.875,
+   "high": 678,
+   "low": 663.33,
+   "prev_close": 667.39,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "DIA": {
+   "name": "Dow 30",
+   "group": "Indexes (ETFs)",
+   "price": 495.34,
+   "change": 5.11,
+   "pct": 1.0424,
+   "open": 489.81,
+   "high": 497.79,
+   "low": 489.37,
+   "prev_close": 490.23,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "IWM": {
+   "name": "Russell 2000",
+   "group": "Indexes (ETFs)",
+   "price": 266.81,
+   "change": 1.89,
+   "pct": 0.7134,
+   "open": 264.36,
+   "high": 268.25,
+   "low": 263.77,
+   "prev_close": 264.92,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "TLT": {
+   "name": "20+ Yr Treasuries",
+   "group": "Rates & Commodities",
+   "price": 80.34,
+   "change": -0.24,
+   "pct": -0.2978,
+   "open": 80.31,
+   "high": 80.405,
+   "low": 80.2,
+   "prev_close": 80.58,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "GLD": {
+   "name": "Gold",
+   "group": "Rates & Commodities",
+   "price": 333.99,
+   "change": -5.2,
+   "pct": -1.5331,
+   "open": 333.3,
+   "high": 335.53,
+   "low": 332.18,
+   "prev_close": 339.19,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "USO": {
+   "name": "Oil",
+   "group": "Rates & Commodities",
+   "price": 136.62,
+   "change": 0.6,
+   "pct": 0.4411,
+   "open": 136.39,
+   "high": 137.6,
+   "low": 136.07,
+   "prev_close": 136.02,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "UUP": {
+   "name": "US Dollar",
+   "group": "Rates & Commodities",
+   "price": 30.49,
+   "change": 0.15,
+   "pct": 0.4944,
+   "open": 30.44,
+   "high": 30.49,
+   "low": 30.4101,
+   "prev_close": 30.34,
+   "time": "2026-12-18T21:00:00Z"
+  }
+ },
+ "quotes_updated": "2026-12-18T22:45:55Z",
+ "market_open": false
+}

@@ -1,0 +1,341 @@
+{
+ "updated": "2026-12-18T22:45:55Z",
+ "market_open": false,
+ "groups": {
+  "Indexes (ETFs)": [
+   "SPY",
+   "QQQ",
+   "DIA",
+   "IWM"
+  ],
+  "Rates & Commodities": [
+   "TLT",
+   "GLD",
+   "USO",
+   "UUP"
+  ],
+  "Mega Caps": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "GOOGL",
+   "META"
+  ],
+  "Financials": [
+   "JPM",
+   "GS",
+   "MS",
+   "BLK",
+   "SCHW"
+  ],
+  "Sectors": [
+   "XLF",
+   "XLK",
+   "XLE",
+   "XLV",
+   "XLY"
+  ]
+ },
+ "dashboard": [
+  "SPY",
+  "QQQ",
+  "DIA",
+  "IWM",
+  "TLT",
+  "GLD",
+  "USO",
+  "UUP"
+ ],
+ "unavailable": [],
+ "quotes": {
+  "SPY": {
+   "name": "S&P 500",
+   "group": "Indexes (ETFs)",
+   "price": 727.39,
+   "change": 8.25,
+   "pct": 1.1472,
+   "open": 716.97,
+   "high": 728.45,
+   "low": 714.69,
+   "prev_close": 719.14,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "group": "Indexes (ETFs)",
+   "price": 677.9,
+   "change": 10.51,
+   "pct": 1.5748,
+   "open": 664.875,
+   "high": 678,
+   "low": 663.33,
+   "prev_close": 667.39,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "DIA": {
+   "name": "Dow 30",
+   "group": "Indexes (ETFs)",
+   "price": 495.34,
+   "change": 5.11,
+   "pct": 1.0424,
+   "open": 489.81,
+   "high": 497.79,
+   "low": 489.37,
+   "prev_close": 490.23,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "IWM": {
+   "name": "Russell 2000",
+   "group": "Indexes (ETFs)",
+   "price": 266.81,
+   "change": 1.89,
+   "pct": 0.7134,
+   "open": 264.36,
+   "high": 268.25,
+   "low": 263.77,
+   "prev_close": 264.92,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "TLT": {
+   "name": "20+ Yr Treasuries",
+   "group": "Rates & Commodities",
+   "price": 80.34,
+   "change": -0.24,
+   "pct": -0.2978,
+   "open": 80.31,
+   "high": 80.405,
+   "low": 80.2,
+   "prev_close": 80.58,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "GLD": {
+   "name": "Gold",
+   "group": "Rates & Commodities",
+   "price": 333.99,
+   "change": -5.2,
+   "pct": -1.5331,
+   "open": 333.3,
+   "high": 335.53,
+   "low": 332.18,
+   "prev_close": 339.19,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "USO": {
+   "name": "Oil",
+   "group": "Rates & Commodities",
+   "price": 136.62,
+   "change": 0.6,
+   "pct": 0.4411,
+   "open": 136.39,
+   "high": 137.6,
+   "low": 136.07,
+   "prev_close": 136.02,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "UUP": {
+   "name": "US Dollar",
+   "group": "Rates & Commodities",
+   "price": 30.49,
+   "change": 0.15,
+   "pct": 0.4944,
+   "open": 30.44,
+   "high": 30.49,
+   "low": 30.4101,
+   "prev_close": 30.34,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "AAPL": {
+   "name": "Apple",
+   "group": "Mega Caps",
+   "price": 337.76,
+   "change": 9.03,
+   "pct": 2.7469,
+   "open": 331.72,
+   "high": 338.8,
+   "low": 326.33,
+   "prev_close": 328.73,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "group": "Mega Caps",
+   "price": 452.15,
+   "change": 12.95,
+   "pct": 2.9485,
+   "open": 445.22,
+   "high": 453.76,
+   "low": 441.78,
+   "prev_close": 439.2,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "NVDA": {
+   "name": "Nvidia",
+   "group": "Mega Caps",
+   "price": 141.22,
+   "change": 3.45,
+   "pct": 2.5042,
+   "open": 137.685,
+   "high": 141.715,
+   "low": 134.57,
+   "prev_close": 137.77,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "AMZN": {
+   "name": "Amazon",
+   "group": "Mega Caps",
+   "price": 264.38,
+   "change": 4.95,
+   "pct": 1.908,
+   "open": 260.9,
+   "high": 266.705,
+   "low": 258.8901,
+   "prev_close": 259.43,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "GOOGL": {
+   "name": "Alphabet",
+   "group": "Mega Caps",
+   "price": 282.49,
+   "change": 2.57,
+   "pct": 0.9181,
+   "open": 279.32,
+   "high": 283.2695,
+   "low": 276.03,
+   "prev_close": 279.92,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "META": {
+   "name": "Meta",
+   "group": "Mega Caps",
+   "price": 712.46,
+   "change": 8.66,
+   "pct": 1.2305,
+   "open": 710.755,
+   "high": 716.38,
+   "low": 706.7015,
+   "prev_close": 703.8,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "JPM": {
+   "name": "JPMorgan",
+   "group": "Financials",
+   "price": 304.23,
+   "change": 3.33,
+   "pct": 1.1067,
+   "open": 303.58,
+   "high": 306.6399,
+   "low": 301.719,
+   "prev_close": 300.9,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "GS": {
+   "name": "Goldman Sachs",
+   "group": "Financials",
+   "price": 822.92,
+   "change": 8.41,
+   "pct": 1.0325,
+   "open": 818,
+   "high": 833.84,
+   "low": 814,
+   "prev_close": 814.51,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "MS": {
+   "name": "Morgan Stanley",
+   "group": "Financials",
+   "price": 168.21,
+   "change": 0.41,
+   "pct": 0.2443,
+   "open": 168.515,
+   "high": 170.4888,
+   "low": 167.72,
+   "prev_close": 167.8,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "BLK": {
+   "name": "BlackRock",
+   "group": "Financials",
+   "price": 1106.31,
+   "change": 13.27,
+   "pct": 1.214,
+   "open": 1095.73,
+   "high": 1119.63,
+   "low": 1091.75,
+   "prev_close": 1093.04,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "SCHW": {
+   "name": "Schwab",
+   "group": "Financials",
+   "price": 92.78,
+   "change": 0.82,
+   "pct": 0.8917,
+   "open": 92.35,
+   "high": 93.66,
+   "low": 92.245,
+   "prev_close": 91.96,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "XLF": {
+   "name": "Financials",
+   "group": "Sectors",
+   "price": 54.91,
+   "change": 0.66,
+   "pct": 1.2166,
+   "open": 54.42,
+   "high": 55.27,
+   "low": 54.38,
+   "prev_close": 54.25,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "XLK": {
+   "name": "Technology",
+   "group": "Sectors",
+   "price": 168.27,
+   "change": 2.79,
+   "pct": 1.686,
+   "open": 164.92,
+   "high": 168.39,
+   "low": 164.3,
+   "prev_close": 165.48,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "XLE": {
+   "name": "Energy",
+   "group": "Sectors",
+   "price": 60.05,
+   "change": 1.36,
+   "pct": 2.3173,
+   "open": 59.22,
+   "high": 60.1764,
+   "low": 58.98,
+   "prev_close": 58.69,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "XLV": {
+   "name": "Health Care",
+   "group": "Sectors",
+   "price": 178.04,
+   "change": 0.24,
+   "pct": 0.135,
+   "open": 178.21,
+   "high": 179.33,
+   "low": 175.955,
+   "prev_close": 177.8,
+   "time": "2026-12-18T21:00:00Z"
+  },
+  "XLY": {
+   "name": "Consumer Disc.",
+   "group": "Sectors",
+   "price": 117.67,
+   "change": 2.31,
+   "pct": 2.0024,
+   "open": 115.64,
+   "high": 118.33,
+   "low": 115.304,
+   "prev_close": 115.36,
+   "time": "2026-12-18T21:00:00Z"
+  }
+ }
+}
