@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-19T20:24:54Z",
+ "generated": "2026-12-19T23:14:50Z",
  "wsj_top": [
   {
-   "id": "2320b52337f65220",
+   "id": "8bffc8648f839261",
    "source": "WSJ",
-   "section": "Economy",
-   "title": "President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
-   "summary": "The president said the Fed governor is “incompetent” and the central bank “ought to lower the interest rates.”",
-   "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed",
-   "published": "2026-12-18T22:13:00Z",
+   "section": "U.S. Business",
+   "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+   "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
+   "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-19T12:00:00Z",
    "topics": [
-    "economy",
+    "markets",
     "politics"
    ],
-   "score": 10,
+   "score": 6,
    "covered_by": null,
    "releases": []
   },
   {
-   "id": "77b328becb64b3cf",
+   "id": "4637a893bfc7445a",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+   "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
+   "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
+   "published": "2026-12-19T12:00:00Z",
+   "topics": [
+    "markets",
+    "politics"
+   ],
+   "score": 5,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "5472e5ac625dec22",
    "source": "WSJ",
    "section": "Markets",
-   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-   "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-   "published": "2026-12-18T21:34:00Z",
+   "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
+   "summary": "Marex Group is diving into corners of finance that big banks won’t touch, from leveraged ETFs to crypto.",
+   "link": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
+   "published": "2026-12-19T00:00:00Z",
    "topics": [
     "markets"
    ],
-   "score": 9,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "4032521a4efe3371",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
-   "summary": "The president said the Fed governor is “incompetent” and the central bank “ought to lower the interest rates.”",
-   "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-18T22:13:00Z",
-   "topics": [
-    "economy",
-    "politics"
-   ],
-   "score": 8,
+   "score": 5,
    "covered_by": null,
    "releases": []
   }
@@ -71,21 +71,6 @@
  ],
  "econ_articles": [
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 8,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
    "id": "877b68f71bd158b5",
    "source": "WSJ",
    "section": "Economy",
@@ -98,6 +83,21 @@
    ],
    "score": 8,
    "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 8,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -131,18 +131,18 @@
    "covered_by": null
   },
   {
-   "id": "657db3d308b5e142",
+   "id": "8bfcff3c68583960",
    "source": "Federal Reserve",
    "section": "Press Releases",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
    "published": "2026-12-17T16:00:00Z",
    "releases": [
     "Fed / FOMC"
    ],
    "score": 6,
-   "cluster": "8bfcff3c68583960",
+   "cluster": "657db3d308b5e142",
    "covered_by": null
   },
   {
