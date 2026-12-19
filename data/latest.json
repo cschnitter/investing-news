@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:57:31Z",
+ "generated": "2026-12-19T17:26:46Z",
  "wsj_top": [
   {
    "id": "2320b52337f65220",
@@ -33,17 +33,18 @@
    "releases": []
   },
   {
-   "id": "6d27f692a56f1950",
+   "id": "4032521a4efe3371",
    "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
-   "summary": "Treasury yields were higher in late morning trading as U.S. consumer confidence data exceeded analysts’ expectations.",
-   "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
-   "published": "2026-12-18T16:00:00Z",
+   "section": "Politics",
+   "title": "President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
+   "summary": "The president said the Fed governor is “incompetent” and the central bank “ought to lower the interest rates.”",
+   "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-18T22:13:00Z",
    "topics": [
-    "markets"
+    "economy",
+    "politics"
    ],
-   "score": 9,
+   "score": 8,
    "covered_by": null,
    "releases": []
   }
@@ -70,21 +71,6 @@
  ],
  "econ_articles": [
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 8,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
    "id": "877b68f71bd158b5",
    "source": "WSJ",
    "section": "Economy",
@@ -97,6 +83,21 @@
    ],
    "score": 8,
    "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 8,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -130,18 +131,18 @@
    "covered_by": null
   },
   {
-   "id": "657db3d308b5e142",
+   "id": "8bfcff3c68583960",
    "source": "Federal Reserve",
    "section": "Press Releases",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
    "published": "2026-12-17T16:00:00Z",
    "releases": [
     "Fed / FOMC"
    ],
    "score": 6,
-   "cluster": "8bfcff3c68583960",
+   "cluster": "657db3d308b5e142",
    "covered_by": null
   },
   {
