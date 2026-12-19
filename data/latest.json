@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:58:32Z",
+ "generated": "2026-12-19T12:57:31Z",
  "wsj_top": [
   {
    "id": "2320b52337f65220",
@@ -70,21 +70,6 @@
  ],
  "econ_articles": [
   {
-   "id": "877b68f71bd158b5",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "The Congressional Budget Office boosted its previous U.S. economic forecasts",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 8,
-   "cluster": "877b68f71bd158b5",
-   "covered_by": null
-  },
-  {
    "id": "ffc7d9d4ad13654e",
    "source": "WSJ",
    "section": "Markets",
@@ -97,6 +82,21 @@
    ],
    "score": 8,
    "cluster": "ffc7d9d4ad13654e",
+   "covered_by": null
+  },
+  {
+   "id": "877b68f71bd158b5",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "The Congressional Budget Office boosted its previous U.S. economic forecasts",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 8,
+   "cluster": "877b68f71bd158b5",
    "covered_by": null
   },
   {
@@ -130,18 +130,18 @@
    "covered_by": null
   },
   {
-   "id": "8bfcff3c68583960",
+   "id": "657db3d308b5e142",
    "source": "Federal Reserve",
    "section": "Press Releases",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
    "published": "2026-12-17T16:00:00Z",
    "releases": [
     "Fed / FOMC"
    ],
    "score": 6,
-   "cluster": "657db3d308b5e142",
+   "cluster": "8bfcff3c68583960",
    "covered_by": null
   },
   {
@@ -344,6 +344,6 @@
    "time": "2026-12-18T21:00:00Z"
   }
  },
- "quotes_updated": "2026-12-18T22:45:55Z",
+ "quotes_updated": "2026-12-19T12:57:31Z",
  "market_open": false
 }
