@@ -25,16 +25,17 @@
   "use_finnhub_news": true,
 
   "topics": {
-    "markets":     ["stock", "stocks", "shares", "s&p", "nasdaq", "dow", "rally", "selloff", "sell-off", "earnings", "ipo", "merger", "acquisition", "deal", "bond", "bonds", "yield", "yields", "treasury", "treasuries", "investor", "investors", "fund", "etf", "hedge fund", "private equity", "valuation", "dividend", "buyback", "wall street", "market", "markets", "oil", "gold", "bitcoin", "crypto", "dollar"],
-    "economy":     ["fed", "federal reserve", "powell", "fomc", "rate cut", "rate hike", "interest rate", "interest rates", "inflation", "cpi", "pce", "jobs report", "payrolls", "unemployment", "gdp", "recession", "economy", "economic", "consumer spending", "retail sales", "housing", "mortgage", "wages", "deficit", "debt ceiling"],
-    "politics":    ["congress", "senate", "house", "white house", "president", "administration", "election", "bill", "legislation", "supreme court", "regulation", "regulator", "sec", "antitrust", "budget", "shutdown", "tax", "taxes"],
-    "geopolitics": ["tariff", "tariffs", "trade war", "sanction", "sanctions", "china", "russia", "ukraine", "israel", "iran", "middle east", "taiwan", "opec", "nato", "war", "ceasefire", "export controls", "eu", "europe", "japan", "india", "geopolitical"]
+    "markets": ["stock", "stocks", "shares", "s&p", "s&p 500", "nasdaq", "dow", "russell 2000", "rally", "selloff", "sell-off", "bond", "bonds", "yield", "yields", "treasury", "treasuries", "wall street", "oil", "gold", "bitcoin", "dollar", "small-cap"],
+    "economy": ["fed", "federal reserve", "powell", "fomc", "rate cut", "rate cuts", "rate hike", "interest rate", "interest rates", "inflation", "cpi", "consumer-price", "pce", "jobs report", "jobs", "hiring", "payrolls", "unemployment", "gdp", "recession", "economy", "economic", "consumer spending", "consumer confidence", "retail sales", "housing", "housing starts", "mortgage", "mortgages", "wages", "deficit", "small-business", "optimism", "stimulus"],
+    "politics": ["congress", "senate", "white house", "president", "administration", "election", "bill", "law", "lawmakers", "legislation", "supreme court", "regulation", "regulators", "regulator", "sec", "antitrust", "budget", "shutdown", "tax", "taxes", "tax cuts", "ban", "governor", "house", "republicans", "democrats"],
+    "geopolitics": ["tariff", "tariffs", "trade talks", "trade war", "sanction", "sanctions", "china", "beijing", "russia", "russian", "ukraine", "israel", "hezbollah", "iran", "hormuz", "middle east", "taiwan", "opec", "nato", "war", "ceasefire", "military", "export controls", "eu", "geopolitical", "strait"],
+    "corporate": ["merger", "merge", "acquisition", "acquire", "buys", "deal", "earnings", "beats", "layoffs", "lay off", "bankruptcy", "ipo", "unveils", "takeover", "buyout", "privacy", "data"],
+    "wealth": ["wealth management", "wealth-management", "asset managers", "asset manager", "private credit", "private equity", "private-equity", "family offices", "advisers", "ria", "401(k)", "retirement", "annuity", "etf", "etfs", "direct indexing", "muni", "hedge funds", "high-net-worth", "wealthy clients"]
   },
-  "boost_keywords": {
-    "fed": 3, "federal reserve": 3, "fomc": 3, "rate cut": 3, "rate hike": 3, "inflation": 3, "cpi": 3, "jobs report": 3, "payrolls": 3,
-    "treasury": 2, "yields": 2, "earnings": 2, "recession": 2, "tariff": 2, "tariffs": 2, "sanctions": 2, "s&p 500": 2, "opec": 2
-  },
-  "wsj_section_bonus": {"Markets": 3, "Economy": 3, "World": 1, "Politics": 1, "U.S. Business": 2, "U.S. News": 0},
+  "topic_weights": {"markets": 2, "economy": 2, "politics": 2, "geopolitics": 3, "corporate": 2, "wealth": 1},
+  "boost_keywords": {"fed": 3, "federal reserve": 3, "fomc": 3, "rate cuts": 2, "rate cut": 2, "inflation": 3, "cpi": 3, "pce": 3, "jobs report": 3, "gdp": 3, "consumer confidence": 2, "housing starts": 2, "unemployment": 2, "yields": 2, "tariffs": 3, "tariff": 3, "sanctions": 3, "trade talks": 3, "tax cuts": 3, "shutdown": 3, "sec": 2, "regulation": 2, "ban": 2, "bankruptcy": 2, "lay off": 2, "layoffs": 2, "earnings": 2, "merger": 2, "taiwan": 2, "stimulus": 2, "s&p 500": 1, "nasdaq": 1},
+  "penalty_keywords": {"football": 6, "playoff": 6, "nfl": 6, "nba": 6, "mlb": 6, "marathon": 6, "olympics": 6, "box office": 6, "film": 4, "movie": 4, "sequel": 4, "museum": 6, "artifacts": 6, "restaurant": 4, "chef": 6, "celebrity": 4, "ski": 5, "resorts": 3, "butterflies": 6, "wildlife": 5, "recipe": 6, "fashion": 4, "concert": 5, "album": 5, "tv deal": 3, "species": 4, "soccer": 6, "golf": 5, "tennis": 5, "hollywood": 5, "theater": 4, "art": 3, "travel tips": 4, "vacation": 3},
+  "wsj_section_bonus": {"Markets": 1, "Economy": 2, "World": 1, "Politics": 2, "U.S. Business": 1, "U.S. News": 0},
   "wsj_relevance_threshold": 3,
 
   "breaking": {
