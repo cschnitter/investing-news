@@ -38,11 +38,13 @@
   "wsj_relevance_threshold": 3,
 
   "breaking": {
-    "window_hours": 6,
-    "min_sources": 2,
-    "similarity": 0.34,
-    "always_breaking_words": ["breaking", "just in"]
-  },
+  "window_hours": 12,
+  "min_sources": 2,
+  "match_threshold": 0.20,
+  "single_source_hours": 3,
+  "single_source_min_score": 7,
+  "always_breaking_words": ["breaking", "just in"]
+},
 
   "releases": [
     {"name": "CPI (Inflation)",       "series": "CPIAUCSL", "keywords": ["cpi", "consumer price", "consumer prices", "inflation report", "inflation data"]},
