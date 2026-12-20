@@ -17,10 +17,12 @@ Run locally:  FINNHUB_API_KEY=... FRED_API_KEY=... python collector/collect.py
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -258,14 +260,59 @@ def fetch_finnhub_news():
 # Breaking-news detection
 # --------------------------------------------------------------------------
 
+BREAKING_DEFAULTS = {
+    "window_hours": 12,          # how far back to look for stories covered by several outlets
+    "min_sources": 2,            # outlets needed for multi-source "breaking"
+    "match_threshold": 0.20,     # 0-1: how alike two articles must be to count as the same story
+    "single_source_hours": 3,    # a single very relevant article this fresh also counts...
+    "single_source_min_score": 7,  # ...if it scores at least this (before the WSJ section bonus)
+    "always_breaking_words": ["breaking", "just in"],
+}
+
+
+def _story_vectors(articles):
+    """TF-IDF vectors over headline (weighted x2) + start of summary. Words that
+    appear in many articles (e.g. 'market') count for less than rare ones
+    (e.g. 'opec', 'nvidia'), so differently worded headlines about the same
+    event still match."""
+    toks = {}
+    df = Counter()
+    for a in articles:
+        t = Counter()
+        for w in title_tokens(a["title"]):
+            t[w] += 2
+        for w in title_tokens(a.get("summary", "")[:240]):
+            t[w] += 1
+        toks[a["id"]] = t
+        df.update(t.keys())
+    n = len(articles)
+    idf = {w: math.log((n + 1) / (c + 1)) + 1 for w, c in df.items()}
+    vecs = {}
+    for aid, t in toks.items():
+        v = {w: c * idf[w] for w, c in t.items()}
+        norm = math.sqrt(sum(x * x for x in v.values())) or 1.0
+        vecs[aid] = {w: x / norm for w, x in v.items()}
+    return vecs
+
+
+def _cosine(a, b):
+    if len(a) > len(b):
+        a, b = b, a
+    return sum(x * b.get(w, 0.0) for w, x in a.items())
+
+
 def mark_breaking(articles):
-    """Group headlines about the same story; a story covered by several
-    different outlets within the window (and on a topic we care about)
-    is 'breaking'. Flags are sticky so history keeps them."""
-    cfg = CONFIG["breaking"]
-    cutoff = now_utc() - timedelta(hours=cfg["window_hours"])
+    """Flag 'breaking' stories. Two ways in:
+      1. the same story covered by several different outlets within the window, or
+      2. a single, very relevant article published in the last few hours.
+    Only stories on a topic we track count. Flags are sticky so history keeps them."""
+    cfg = {**BREAKING_DEFAULTS, **{k: v for k, v in CONFIG.get("breaking", {}).items() if k != "similarity"}}
+    now = now_utc()
+    cutoff = now - timedelta(hours=cfg["window_hours"])
     recent = [a for a in articles if parse_iso(a["published"]) >= cutoff]
-    toks = {a["id"]: title_tokens(a["title"]) for a in recent}
+    if not recent:
+        return
+    vecs = _story_vectors(recent)
 
     parent = {a["id"]: a["id"] for a in recent}
 
@@ -276,21 +323,33 @@ def mark_breaking(articles):
         return x
 
     for i, a in enumerate(recent):
+        va = vecs[a["id"]]
         for b in recent[i + 1:]:
             if a["source"] == b["source"] and a["section"] == b["section"]:
                 continue
-            if jaccard(toks[a["id"]], toks[b["id"]]) >= cfg["similarity"]:
+            vb = vecs[b["id"]]
+            if len(va.keys() & vb.keys()) >= 2 and _cosine(va, vb) >= cfg["match_threshold"]:
                 parent[find(a["id"])] = find(b["id"])
 
     clusters = {}
     for a in recent:
         clusters.setdefault(find(a["id"]), []).append(a)
 
+    fresh = iso(now - timedelta(hours=cfg["single_source_hours"]))
+    bonus = CONFIG.get("wsj_section_bonus", {})
+
+    def base_score(m):
+        return m["score"] - (bonus.get(m.get("section", ""), 0) if m["source"] == "WSJ" else 0)
+
     for members in clusters.values():
         sources = sorted({m["source"] for m in members})
         relevant = any(m["topics"] for m in members)
+        if not relevant:
+            continue
         forced = any(any(w in m["title"].lower() for w in cfg["always_breaking_words"]) for m in members)
-        if (len(sources) >= cfg["min_sources"] and relevant) or (forced and relevant):
+        multi = len(sources) >= cfg["min_sources"]
+        single = any(m["published"] >= fresh and base_score(m) >= cfg["single_source_min_score"] for m in members)
+        if multi or forced or single:
             members.sort(key=lambda m: m["published"])
             lead = max(members, key=lambda m: (m["source"] == "WSJ", m["score"]))
             for m in members:
@@ -386,7 +445,7 @@ def update_econ_articles(recent):
                   key=lambda a: a["published"])
     # Group near-identical headlines from different outlets into one "story",
     # even when they're too old to count as breaking.
-    sim = CONFIG["breaking"]["similarity"]
+    sim = 0.34   # Jaccard overlap of headline words
     for i, a in enumerate(arts):
         a["cluster"] = a.get("cluster") or a["id"]
         ta, ts = title_tokens(a["title"]), parse_iso(a["published"])
@@ -631,8 +690,11 @@ def build_latest(articles):
     wsj.sort(key=lambda a: (a["score"], a["published"]), reverse=True)
 
     seen, breaking = set(), []
-    for a in sorted((a for a in articles if a.get("breaking") and a["published"] >= day_ago),
-                    key=lambda a: a["published"], reverse=True):
+    flagged = [a for a in articles if a.get("breaking") and a["published"] >= day_ago]
+    if len({a["cluster"] for a in flagged}) < 4:      # quiet day (weekends): look back 48 hours
+        two_days = iso(now - timedelta(hours=48))
+        flagged = [a for a in articles if a.get("breaking") and a["published"] >= two_days]
+    for a in sorted(flagged, key=lambda a: a["published"], reverse=True):
         if a["cluster"] in seen:
             continue
         seen.add(a["cluster"])
