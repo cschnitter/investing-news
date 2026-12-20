@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:56:48Z",
+ "generated": "2026-12-20T07:31:06Z",
  "wsj_top": [
   {
    "id": "4637a893bfc7445a",
@@ -34,6 +34,41 @@
    "releases": []
   },
   {
+   "id": "77122809f6d4eec6",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "President Trump has engineered a conservative shift in the federal judiciary by appointing more than 300 judges to life tenures. This month has been the last hurrah.",
+   "summary": "Incoming Democratic Senate majority has signaled it will confirm few if any nominees during the president’s last two years in office.",
+   "link": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-20T02:00:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "breaking": [
+  {
+   "id": "e50a62df7837da99",
+   "source": "BBC",
+   "section": "World",
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T05:48:41Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
    "id": "26ef88103efce7c1",
    "source": "WSJ",
    "section": "Politics",
@@ -45,11 +80,13 @@
     "politics"
    ],
    "score": 4,
-   "covered_by": null,
+   "covered_by": [
+    "BBC",
+    "Reuters",
+    "WSJ"
+   ],
    "releases": []
-  }
- ],
- "breaking": [
+  },
   {
    "id": "08c089afd48284fd",
    "source": "WSJ",
@@ -84,21 +121,6 @@
    "covered_by": null
   },
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 6,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
    "id": "877b68f71bd158b5",
    "source": "WSJ",
    "section": "Economy",
@@ -111,6 +133,21 @@
    ],
    "score": 7,
    "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 6,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -144,18 +181,18 @@
    "covered_by": null
   },
   {
-   "id": "657db3d308b5e142",
+   "id": "8bfcff3c68583960",
    "source": "Federal Reserve",
    "section": "Press Releases",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
    "published": "2026-12-17T16:00:00Z",
    "releases": [
     "Fed / FOMC"
    ],
    "score": 6,
-   "cluster": "8bfcff3c68583960",
+   "cluster": "657db3d308b5e142",
    "covered_by": null
   }
  ],
