@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-20T13:47:08Z",
+ "generated": "2026-12-20T18:04:47Z",
  "wsj_top": [
+  {
+   "id": "0df8b5ce191e134e",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Opinion | A Chance for Peace With Syria",
+   "summary": "A security agreement with Israel could prove a masterstroke for President Trump.",
+   "link": "https://www.wsj.com/opinion/a-chance-for-peace-with-syria-a4a5d8e3?mod=rss_worldnews",
+   "published": "2026-12-20T16:57:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "c8a8aa23d20f89bb",
    "source": "WSJ",
@@ -17,40 +33,60 @@
    "releases": []
   },
   {
-   "id": "c10d857b45eaffac",
+   "id": "6fad08d616f52d2d",
    "source": "WSJ",
-   "section": "World",
-   "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-   "summary": "Saturday’s demonstrations were the largest since Gadi Eisenkot’s new government was sworn in. The disorder left dozens of police officers injured.",
-   "link": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
-   "published": "2026-12-20T13:03:00Z",
+   "section": "U.S. News",
+   "title": "Opinion | A Chance for Peace With Syria",
+   "summary": "A security agreement with Israel could prove a masterstroke for President Trump.",
+   "link": "https://www.wsj.com/opinion/a-chance-for-peace-with-syria-a4a5d8e3?mod=rss_usnews",
+   "published": "2026-12-20T16:57:00Z",
    "topics": [
+    "politics",
     "geopolitics"
    ],
-   "score": 4,
-   "covered_by": [
-    "BBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "cff52f9200dc0219",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "The Protect College Sports Act, which has the backing of President Trump, seeks to cap spending on athletes, limit player transfers, and punish coaches for switching teams midseason.",
-   "summary": "The legislation, which has the backing of President Trump, seeks to cap spending on athletes, limit player transfers, and punish coaches for switching teams midseason.",
-   "link": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-20T13:00:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 4,
+   "score": 5,
    "covered_by": null,
    "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "a498d88d8ceec706",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "A last-ditch effort by the Senate to approve a $1.1 trillion defense policy legislation failed as lawmakers leave Washington, D.C., for Christmas",
+   "summary": "A last-ditch Senate effort to approve $1.1 trillion defense-policy legislation failed as lawmakers leave Washington for the holidays.",
+   "link": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-20T16:45:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4,
+   "covered_by": [
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "daffa6237b6b9bc5",
+   "source": "BBC",
+   "section": "World",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T15:50:30Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "637404de12c4f565",
    "source": "CNBC",
@@ -142,21 +178,6 @@
    "covered_by": null
   },
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 6,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
    "id": "877b68f71bd158b5",
    "source": "WSJ",
    "section": "Economy",
@@ -169,6 +190,21 @@
    ],
    "score": 7,
    "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 6,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -202,18 +238,18 @@
    "covered_by": null
   },
   {
-   "id": "657db3d308b5e142",
+   "id": "8bfcff3c68583960",
    "source": "Federal Reserve",
    "section": "Press Releases",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
    "published": "2026-12-17T16:00:00Z",
    "releases": [
     "Fed / FOMC"
    ],
    "score": 6,
-   "cluster": "8bfcff3c68583960",
+   "cluster": "657db3d308b5e142",
    "covered_by": null
   }
  ],
