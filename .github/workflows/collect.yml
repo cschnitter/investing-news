@@ -2,8 +2,12 @@ name: Collect market data
 
 on:
   schedule:
+    # Every 15 minutes (GitHub may delay scheduled runs when it's busy).
     - cron: "*/15 * * * *"
-  workflow_dispatch:
+  push:                     # also runs (and republishes the site) when you edit files
+    branches: [main]
+    paths-ignore: ["data/**"]
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
     inputs:
       force:
         description: "Force a full refresh of quotes and FRED data"
@@ -11,16 +15,21 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: write           # commit the new data files
+  pages: write              # publish the site
+  id-token: write           # required by GitHub Pages deployment
 
 concurrency:
   group: collect
-  cancel-in-progress: false
+  cancel-in-progress: false # never run two collectors at once
 
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -59,3 +68,11 @@ jobs:
             sleep 5
           done
           exit 1
+
+      # Bot commits don't trigger GitHub's normal Pages build, so publish the site here.
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
