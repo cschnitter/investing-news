@@ -167,7 +167,11 @@ def tag_and_score(article):
     topics = [t for t, kws in CONFIG["topics"].items() if any(has_kw(text, k) for k in kws)]
     releases = [r["name"] for r in CONFIG["releases"] if any(has_kw(text, k) for k in r["keywords"])]
 
-    score = 2 * len(topics)
+    weights = CONFIG.get("topic_weights", {})
+    score = sum(weights.get(t, 2) for t in topics)
+    for kw, pts in CONFIG.get("penalty_keywords", {}).items():
+        if has_kw(text, kw):
+            score -= pts                    # topics you've said you don't care about
     for kw, pts in CONFIG["boost_keywords"].items():
         if has_kw(title, kw):
             score += pts                    # keyword in the headline counts fully
@@ -265,7 +269,7 @@ BREAKING_DEFAULTS = {
     "min_sources": 2,            # outlets needed for multi-source "breaking"
     "match_threshold": 0.20,     # 0-1: how alike two articles must be to count as the same story
     "single_source_hours": 3,    # a single very relevant article this fresh also counts...
-    "single_source_min_score": 7,  # ...if it scores at least this (before the WSJ section bonus)
+    "single_source_min_score": 8,  # ...if it scores at least this (before the WSJ section bonus)
     "always_breaking_words": ["breaking", "just in"],
 }
 
