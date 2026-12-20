@@ -1,9 +1,8 @@
 {
- "fred_updated": "2026-12-20T07:31:06Z",
- "last_run": "2026-12-20T07:31:06Z",
+ "fred_updated": "2026-12-20T13:47:08Z",
+ "last_run": "2026-12-20T13:47:08Z",
  "errors": [
-  "Feed failed: Yahoo Finance News (HTTPError: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex)",
-  "Feed failed: Federal Reserve Press Releases (HTTPError: 404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml)"
+  "Feed failed: Yahoo Finance News (HTTPError: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex)"
  ],
- "run_seconds": 26.6
+ "run_seconds": 52.8
 }

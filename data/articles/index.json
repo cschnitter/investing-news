@@ -2,25 +2,25 @@
  "days": [
   {
    "date": "2026-12-20",
-   "total": 3,
-   "wsj": 0,
-   "breaking": 1
+   "total": 28,
+   "wsj": 11,
+   "breaking": 2
   },
   {
    "date": "2026-12-19",
-   "total": 67,
+   "total": 71,
    "wsj": 15,
    "breaking": 2
   },
   {
    "date": "2026-12-18",
-   "total": 214,
+   "total": 215,
    "wsj": 95,
    "breaking": 1
   },
   {
    "date": "2026-12-17",
-   "total": 203,
+   "total": 205,
    "wsj": 84,
    "breaking": 0
   },
