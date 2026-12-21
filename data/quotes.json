@@ -397,10 +397,10 @@
    "low": 59.68,
    "prev_close": 60.05,
    "time": "2026-12-21T19:06:49Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 39.2,
+   "r1y": 42.22,
+   "r5y": 167.31,
+   "history_from": "2021-11-19"
   },
   "XLV": {
    "name": "Health Care",
@@ -1293,10 +1293,10 @@
    "low": 42.46,
    "prev_close": 42.97,
    "time": "2026-12-21T19:06:51Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 3.3,
+   "r1y": 4.22,
+   "r5y": 43.32,
+   "history_from": "2021-11-19"
   },
   "XLRE": {
    "name": "Real Estate",
@@ -1309,10 +1309,10 @@
    "low": 43.7,
    "prev_close": 44.3,
    "time": "2026-12-21T19:06:15Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 12.73,
+   "r1y": 14.01,
+   "r5y": 5.16,
+   "history_from": "2021-11-19"
   },
   "XLB": {
    "name": "Materials",
@@ -1325,10 +1325,10 @@
    "low": 48.455,
    "prev_close": 48.96,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 9.79,
+   "r1y": 10.3,
+   "r5y": 23.82,
+   "history_from": "2021-11-19"
   }
  }
 }

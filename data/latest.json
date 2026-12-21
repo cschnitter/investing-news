@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:52:45Z",
+ "generated": "2026-12-21T23:01:14Z",
  "wsj_top": [
   {
    "id": "5e98ee4d4019a1fc",
@@ -335,24 +335,24 @@
    "covered_by": null
   },
   {
-   "id": "09efc98268bd1a26",
+   "id": "efb09d2726a72d36",
    "source": "WSJ",
-   "section": "U.S. News",
+   "section": "Markets",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 9.5,
+   "score": 10.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "eecbdec32a2fc62e",
+   "id": "16ee05d610859e13",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
@@ -707,10 +707,10 @@
    "low": 59.68,
    "prev_close": 60.05,
    "time": "2026-12-21T19:06:49Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 39.2,
+   "r1y": 42.22,
+   "r5y": 167.31,
+   "history_from": "2021-11-19"
   },
   "XLU": {
    "name": "Utilities",
@@ -723,10 +723,10 @@
    "low": 42.46,
    "prev_close": 42.97,
    "time": "2026-12-21T19:06:51Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 3.3,
+   "r1y": 4.22,
+   "r5y": 43.32,
+   "history_from": "2021-11-19"
   },
   "XLRE": {
    "name": "Real Estate",
@@ -739,10 +739,10 @@
    "low": 43.7,
    "prev_close": 44.3,
    "time": "2026-12-21T19:06:15Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 12.73,
+   "r1y": 14.01,
+   "r5y": 5.16,
+   "history_from": "2021-11-19"
   },
   "XLB": {
    "name": "Materials",
@@ -755,10 +755,10 @@
    "low": 48.455,
    "prev_close": 48.96,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 9.79,
+   "r1y": 10.3,
+   "r5y": 23.82,
+   "history_from": "2021-11-19"
   }
  },
  "quotes_updated": "2026-12-21T19:07:07Z",
