@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:15:57Z",
+ "updated": "2026-12-21T18:18:50Z",
  "market_open": true,
  "groups": {
   "Indexes (ETFs)": [
@@ -52,86 +52,86 @@
   "SPY": {
    "name": "S&P 500",
    "group": "Indexes (ETFs)",
-   "price": 730.67,
-   "change": 3.28,
-   "pct": 0.4509,
+   "price": 730.53,
+   "change": 3.14,
+   "pct": 0.4317,
    "open": 730.565,
    "high": 733.445,
    "low": 728.35,
    "prev_close": 727.39,
-   "time": "2026-12-21T18:15:07Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "QQQ": {
    "name": "Nasdaq 100",
    "group": "Indexes (ETFs)",
-   "price": 676.03,
-   "change": -1.87,
-   "pct": -0.2759,
+   "price": 675.98,
+   "change": -1.92,
+   "pct": -0.2832,
    "open": 680.2275,
    "high": 681.6039,
    "low": 672.93,
    "prev_close": 677.9,
-   "time": "2026-12-21T18:15:08Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "DIA": {
    "name": "Dow 30",
    "group": "Indexes (ETFs)",
-   "price": 496.98,
-   "change": 1.64,
-   "pct": 0.3311,
+   "price": 496.81,
+   "change": 1.47,
+   "pct": 0.2968,
    "open": 496.16,
    "high": 498.572,
    "low": 495.8,
    "prev_close": 495.34,
-   "time": "2026-12-21T18:14:59Z"
+   "time": "2026-12-21T18:17:53Z"
   },
   "IWM": {
    "name": "Russell 2000",
    "group": "Indexes (ETFs)",
-   "price": 267.22,
-   "change": 0.41,
-   "pct": 0.1537,
+   "price": 267.19,
+   "change": 0.38,
+   "pct": 0.1424,
    "open": 267.3375,
    "high": 268.345,
    "low": 265.825,
    "prev_close": 266.81,
-   "time": "2026-12-21T18:15:05Z"
+   "time": "2026-12-21T18:18:07Z"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
    "group": "Rates & Commodities",
-   "price": 79.99,
-   "change": -0.35,
-   "pct": -0.4356,
+   "price": 80.01,
+   "change": -0.33,
+   "pct": -0.4108,
    "open": 80.075,
    "high": 80.08500000000001,
    "low": 79.81,
    "prev_close": 80.34,
-   "time": "2026-12-21T18:14:57Z"
+   "time": "2026-12-21T18:18:07Z"
   },
   "GLD": {
    "name": "Gold",
    "group": "Rates & Commodities",
-   "price": 331.1,
-   "change": -2.89,
-   "pct": -0.8653,
+   "price": 331.13,
+   "change": -2.86,
+   "pct": -0.8563,
    "open": 333.0675,
    "high": 333.0675,
    "low": 330.8301,
    "prev_close": 333.99,
-   "time": "2026-12-21T18:15:02Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "USO": {
    "name": "Oil",
    "group": "Rates & Commodities",
-   "price": 137.23,
-   "change": 0.61,
-   "pct": 0.4465,
+   "price": 137.25,
+   "change": 0.63,
+   "pct": 0.4611,
    "open": 136.79,
    "high": 138.4,
    "low": 136.64,
    "prev_close": 136.62,
-   "time": "2026-12-21T18:14:46Z"
+   "time": "2026-12-21T18:16:13Z"
   },
   "UUP": {
    "name": "US Dollar",
@@ -143,175 +143,175 @@
    "high": 29.7825,
    "low": 29.64,
    "prev_close": 30.49,
-   "time": "2026-12-21T18:15:24Z"
+   "time": "2026-12-21T18:17:56Z"
   },
   "AAPL": {
    "name": "Apple",
    "group": "Mega Caps",
-   "price": 341.16,
-   "change": 3.4,
-   "pct": 1.0066,
+   "price": 341.32,
+   "change": 3.56,
+   "pct": 1.054,
    "open": 336.345,
    "high": 341.92,
    "low": 336,
    "prev_close": 337.76,
-   "time": "2026-12-21T18:15:30Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "MSFT": {
    "name": "Microsoft",
    "group": "Mega Caps",
-   "price": 460.73,
-   "change": 8.58,
-   "pct": 1.8976,
+   "price": 460.19,
+   "change": 8.04,
+   "pct": 1.7782,
    "open": 460.45,
    "high": 465.7395,
    "low": 459.4506,
    "prev_close": 452.15,
-   "time": "2026-12-21T18:15:29Z"
+   "time": "2026-12-21T18:18:07Z"
   },
   "NVDA": {
    "name": "Nvidia",
    "group": "Mega Caps",
-   "price": 141.97,
-   "change": 0.75,
-   "pct": 0.5311,
+   "price": 141.88,
+   "change": 0.66,
+   "pct": 0.4674,
    "open": 144.41,
    "high": 145.93,
    "low": 140.68,
    "prev_close": 141.22,
-   "time": "2026-12-21T18:15:30Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "AMZN": {
    "name": "Amazon",
    "group": "Mega Caps",
-   "price": 268.75,
-   "change": 4.37,
-   "pct": 1.6529,
+   "price": 268.65,
+   "change": 4.27,
+   "pct": 1.6151,
    "open": 267.795,
    "high": 269.64,
    "low": 267.0301,
    "prev_close": 264.38,
-   "time": "2026-12-21T18:15:30Z"
+   "time": "2026-12-21T18:18:07Z"
   },
   "GOOGL": {
    "name": "Alphabet",
    "group": "Mega Caps",
-   "price": 290.06,
-   "change": 7.57,
-   "pct": 2.6797,
+   "price": 290,
+   "change": 7.51,
+   "pct": 2.6585,
    "open": 293.2625,
    "high": 296.69,
    "low": 289.24,
    "prev_close": 282.49,
-   "time": "2026-12-21T18:15:30Z"
+   "time": "2026-12-21T18:18:08Z"
   },
   "META": {
    "name": "Meta",
    "group": "Mega Caps",
-   "price": 724.53,
-   "change": 12.07,
-   "pct": 1.6941,
+   "price": 724.24,
+   "change": 11.78,
+   "pct": 1.6534,
    "open": 725.025,
    "high": 735.88,
    "low": 722.59,
    "prev_close": 712.46,
-   "time": "2026-12-21T18:15:29Z"
+   "time": "2026-12-21T18:18:07Z"
   },
   "JPM": {
    "name": "JPMorgan",
    "group": "Financials",
-   "price": 306.26,
-   "change": 2.03,
-   "pct": 0.6673,
+   "price": 305.92,
+   "change": 1.69,
+   "pct": 0.5555,
    "open": 304.39,
    "high": 306.49,
    "low": 303.54,
    "prev_close": 304.23,
-   "time": "2026-12-21T18:15:28Z"
+   "time": "2026-12-21T18:18:06Z"
   },
   "GS": {
    "name": "Goldman Sachs",
    "group": "Financials",
-   "price": 820.37,
-   "change": -2.55,
-   "pct": -0.3099,
+   "price": 819.61,
+   "change": -3.31,
+   "pct": -0.4022,
    "open": 824.26,
    "high": 826.35,
    "low": 817.215,
    "prev_close": 822.92,
-   "time": "2026-12-21T18:15:03Z"
+   "time": "2026-12-21T18:18:25Z"
   },
   "MS": {
    "name": "Morgan Stanley",
    "group": "Financials",
-   "price": 168.32,
-   "change": 0.11,
-   "pct": 0.0654,
+   "price": 168.1,
+   "change": -0.11,
+   "pct": -0.0654,
    "open": 169.095,
    "high": 169.555,
    "low": 167.46,
    "prev_close": 168.21,
-   "time": "2026-12-21T18:15:07Z"
+   "time": "2026-12-21T18:18:27Z"
   },
   "BLK": {
    "name": "BlackRock",
    "group": "Financials",
-   "price": 1114.82,
-   "change": 8.51,
-   "pct": 0.7692,
+   "price": 1114.2,
+   "change": 7.89,
+   "pct": 0.7132,
    "open": 1110.53,
    "high": 1119.95,
    "low": 1107.835,
    "prev_close": 1106.31,
-   "time": "2026-12-21T18:15:27Z"
+   "time": "2026-12-21T18:18:16Z"
   },
   "SCHW": {
    "name": "Schwab",
    "group": "Financials",
-   "price": 94.08,
-   "change": 1.3,
-   "pct": 1.4012,
+   "price": 94.05,
+   "change": 1.27,
+   "pct": 1.3688,
    "open": 93.095,
    "high": 94.13,
    "low": 92.845,
    "prev_close": 92.78,
-   "time": "2026-12-21T18:15:27Z"
+   "time": "2026-12-21T18:18:30Z"
   },
   "XLF": {
    "name": "Financials",
    "group": "Sectors",
-   "price": 54.96,
-   "change": 0.05,
-   "pct": 0.0911,
+   "price": 54.93,
+   "change": 0.02,
+   "pct": 0.0364,
    "open": 54.685,
    "high": 55.01,
    "low": 54.635,
    "prev_close": 54.91,
-   "time": "2026-12-21T18:15:24Z"
+   "time": "2026-12-21T18:18:28Z"
   },
   "XLK": {
    "name": "Technology",
    "group": "Sectors",
-   "price": 168.05,
-   "change": -0.22,
-   "pct": -0.1307,
+   "price": 168.07,
+   "change": -0.2,
+   "pct": -0.1189,
    "open": 168.955,
    "high": 169.67,
    "low": 167.08,
    "prev_close": 168.27,
-   "time": "2026-12-21T18:15:27Z"
+   "time": "2026-12-21T18:18:29Z"
   },
   "XLE": {
    "name": "Energy",
    "group": "Sectors",
-   "price": 60.5,
-   "change": 0.45,
-   "pct": 0.7494,
+   "price": 60.47,
+   "change": 0.42,
+   "pct": 0.6994,
    "open": 59.72,
    "high": 60.505,
    "low": 59.68,
    "prev_close": 60.05,
-   "time": "2026-12-21T18:15:25Z"
+   "time": "2026-12-21T18:18:26Z"
   },
   "XLV": {
    "name": "Health Care",
@@ -323,19 +323,19 @@
    "high": 178.25,
    "low": 176.22,
    "prev_close": 178.04,
-   "time": "2026-12-21T18:15:28Z"
+   "time": "2026-12-21T18:18:30Z"
   },
   "XLY": {
    "name": "Consumer Disc.",
    "group": "Sectors",
-   "price": 117.71,
-   "change": 0.04,
-   "pct": 0.034,
+   "price": 117.65,
+   "change": -0.02,
+   "pct": -0.017,
    "open": 118.125,
    "high": 118.58,
    "low": 117.365,
    "prev_close": 117.67,
-   "time": "2026-12-21T18:15:28Z"
+   "time": "2026-12-21T18:18:29Z"
   }
  }
 }
