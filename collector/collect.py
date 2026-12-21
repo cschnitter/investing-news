@@ -745,6 +745,7 @@ def apply_returns():
     for sym, q in doc["quotes"].items():
         pts = read_json(HISTORY / f"{sym}.json", {}).get("points", [])
         q["ytd"] = pct_return(pts, q.get("price"), ytd_base)
+        q.pop("ytd_note", None)
         q["r1y"] = pct_return(pts, q.get("price"), one_y)
         q["r5y"] = pct_return(pts, q.get("price"), five_y)
         q["history_from"] = pts[0][0] if pts else None
@@ -904,7 +905,7 @@ def build_latest(articles):
 
     wsj = [a for a in articles if a["source"] == "WSJ" and a["published"] >= day_ago]
     wsj.sort(key=lambda a: (a["score"], a["published"]), reverse=True)
-    wsj = distinct_stories(wsj, 3)
+    wsj = distinct_stories(wsj, 8)          # top 3 lead the front page; the rest list below them
 
     seen, breaking, candidates = set(), [], []
     flagged = [a for a in articles if a.get("breaking") and a["published"] >= day_ago]
@@ -947,6 +948,7 @@ def build_latest(articles):
     write_json(DATA / "latest.json", {
         "generated": iso(now),
         "wsj_top": [slim(a) for a in wsj[:3]],
+        "wsj_more": [slim(a) for a in wsj[3:8]],
         "breaking": [slim(a) for a in breaking],
         "econ_articles": econ,
         "indicators": [i for i in economy.get("indicators", []) if i.get("dashboard")],
