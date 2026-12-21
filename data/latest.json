@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:01:14Z",
+ "generated": "2026-12-21T23:34:09Z",
  "wsj_top": [
   {
    "id": "5e98ee4d4019a1fc",
@@ -40,7 +40,6 @@
     "BBC",
     "CNBC",
     "MarketWatch",
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -79,6 +78,7 @@
    "score": 6,
    "covered_by": [
     "CNBC",
+    "MarketWatch",
     "Reuters",
     "WSJ"
    ],
@@ -171,6 +171,25 @@
    ]
   },
   {
+   "id": "6c38f77a3dd0c108",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US House adopts ban on prediction markets for war and terrorism - Reuters",
+   "summary": "US House adopts ban on prediction markets for war and terrorism Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
+   "published": "2026-12-21T20:19:30Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 7,
+   "covered_by": [
+    "CNBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
    "id": "db8840d9bd8bcdc3",
    "source": "CNBC",
    "section": "World",
@@ -203,26 +222,9 @@
    "score": 4,
    "covered_by": [
     "CNBC",
+    "MarketWatch",
     "Reuters",
     "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "77ee3d451b71660f",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-   "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
-   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-   "published": "2026-12-21T13:15:01Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 3,
-   "covered_by": [
-    "CNBC",
-    "MarketWatch"
    ],
    "releases": []
   },
@@ -246,22 +248,22 @@
    "releases": []
   },
   {
-   "id": "5e44d2bec8fd6553",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-   "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-   "published": "2026-12-21T11:24:40Z",
+   "id": "2e2c05255ad81674",
+   "source": "CNBC",
+   "section": "World",
+   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
+   "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "published": "2026-12-21T12:28:47Z",
    "topics": [
-    "politics"
+    "politics",
+    "geopolitics"
    ],
-   "score": 2,
+   "score": 5,
    "covered_by": [
     "BBC",
     "CNBC",
     "MarketWatch",
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -335,24 +337,24 @@
    "covered_by": null
   },
   {
-   "id": "efb09d2726a72d36",
+   "id": "09efc98268bd1a26",
    "source": "WSJ",
-   "section": "Markets",
+   "section": "U.S. News",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 10.5,
+   "score": 9.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "16ee05d610859e13",
+   "id": "eecbdec32a2fc62e",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
