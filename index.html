@@ -40,10 +40,15 @@
         <div class="kicker">On the calendar</div>
         <div id="upcoming" style="font-size: 17px; margin-top: 6px; line-height: 1.6"></div>
       </div>
-      <div class="section-label" style="margin-top: 20px">Release coverage</div>
-      <div id="econ-news"></div>
     </aside>
   </div>
+
+  <!-- Full-width row: news about the latest economic data releases -->
+  <section class="section-rule" aria-labelledby="cov-label">
+    <div class="sec-head"><h2 id="cov-label">Release Coverage</h2><a class="more" href="economy.html">By release →</a></div>
+    <div class="note" style="margin-top: 2px">What the press is saying about the latest economic data.</div>
+    <div id="econ-news" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 32px; margin-top: 6px"></div>
+  </section>
 </main>
 
 <script>
@@ -131,7 +136,7 @@ async function render() {
     ? d.upcoming.map(e => `<b>${esc(e.name)}</b> · ${calDate(e.date)}`).join("<br>")
     : `<span class="flat">No upcoming dates loaded yet.</span>`;
   document.getElementById("econ-news").innerHTML = d.econ_articles.length
-    ? d.econ_articles.slice(0, 3).map(a => wireHTML({ ...a, covered_by: [] }, { date: true })).join("")
+    ? d.econ_articles.slice(0, 6).map(a => wireHTML({ ...a, covered_by: [] }, { date: true })).join("")
     : `<div class="empty">No release coverage yet.</div>`;
 }
 
