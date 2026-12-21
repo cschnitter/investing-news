@@ -496,11 +496,28 @@ def update_econ_articles(recent):
 # Market quotes (Finnhub)
 # --------------------------------------------------------------------------
 
+def config_watchlists():
+    """Permanent watchlists from config.json, as {list name: {ticker: company name}}.
+    A list can also be a plain list of tickers: ["AAPL", "MSFT"]."""
+    out = {}
+    for name, tickers in (CONFIG.get("watchlists") or {}).items():
+        if isinstance(tickers, dict):
+            out[name] = {s.strip().upper(): n for s, n in tickers.items() if s.strip()}
+        else:
+            out[name] = {s.strip().upper(): "" for s in tickers if str(s).strip()}
+    return out
+
+
 def all_tickers():
     out = {}
     for group, tickers in CONFIG["ticker_groups"].items():
         for sym, name in tickers.items():
             out[sym] = {"name": name, "group": group}
+    # tickers that only appear in a watchlist get tracked too
+    for wl, tickers in config_watchlists().items():
+        for sym, name in tickers.items():
+            if sym not in out:
+                out[sym] = {"name": name or sym, "group": wl}
     return out
 
 
@@ -742,6 +759,8 @@ def apply_returns():
     ytd_base = f"{now_et.year - 1}-12-31"
     one_y = (now_et - timedelta(days=365)).strftime("%Y-%m-%d")
     five_y = (now_et - timedelta(days=round(365.25 * 5))).strftime("%Y-%m-%d")
+    # permanent watchlists ride along in quotes.json so every device sees them
+    doc["watchlists"] = {name: list(t.keys()) for name, t in config_watchlists().items()}
     for sym, q in doc["quotes"].items():
         pts = read_json(HISTORY / f"{sym}.json", {}).get("points", [])
         q["ytd"] = pct_return(pts, q.get("price"), ytd_base)
