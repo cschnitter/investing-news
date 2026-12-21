@@ -71,6 +71,12 @@ function chgHTML(change, pct) {
   return `<span class="chg ${c}">${arrow(change)} ${change > 0 ? "+" : ""}${fmtNum(change, 2)}${p}</span>`;
 }
 
+// A % return with arrow + color; "—" when there isn't enough history (e.g. a new listing).
+function pctHTML(v, title = "") {
+  if (v === null || v === undefined || isNaN(v)) return `<span class="pct flat" title="${esc(title || "Not enough price history yet")}">—</span>`;
+  return `<span class="pct ${dirClass(v)}">${arrow(v)} ${v > 0 ? "+" : ""}${fmtNum(v, Math.abs(v) >= 100 ? 0 : 1)}%</span>`;
+}
+
 function articleHTML(a, opts = {}) {
   const topics = (a.topics || []).map(t => `<span class="chip">${esc(TOPIC_LABELS[t] || t)}</span>`).join(" ");
   const covered = a.covered_by && a.covered_by.length > 1
