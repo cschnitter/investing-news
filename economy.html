@@ -3,45 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Market Brief — Economy</title>
+  <title>Market Brief — The Economy</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="assets/common.js"></script>
 </head>
 <body>
 <main>
-  <h1 class="page-title">Economy</h1>
-  <p class="page-sub" id="econ-status"></p>
-
-  <div class="cols">
-    <div>
-      <div class="card">
-        <div class="chart-head">
-          <h2 style="margin:0" id="c-name"></h2>
-          <span class="big" id="c-val"></span>
-          <div class="seg" id="c-range"></div>
+  <div class="spread" style="padding-top: 28px">
+    <section class="main">
+      <div class="kicker">The Economy</div>
+      <h1 id="c-name" style="margin: 6px 0 0; font: 800 clamp(34px, 4.4vw, 48px)/1.05 var(--serif); letter-spacing: -.02em">Loading…</h1>
+      <div class="chart-head" style="justify-content: space-between; margin-top: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--ink)">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+          <span class="big" id="c-val"></span><span id="c-chg" style="font: 600 14px var(--sans)"></span><span id="c-date" class="note" style="margin: 0"></span>
         </div>
-        <div class="chart-wrap"><canvas id="c-chart"></canvas></div>
-        <div class="note" id="c-note"></div>
+        <div class="seg" id="c-range" role="group" aria-label="Time range"></div>
       </div>
+      <div class="chart-wrap"><canvas id="c-chart" role="img" aria-label="Indicator history chart"></canvas></div>
+      <div class="note" id="c-note"></div>
       <div id="groups"></div>
-    </div>
+      <p class="note" id="econ-status" style="margin-top: 18px"></p>
+    </section>
 
-    <div>
-      <div class="card">
-        <h2>Release calendar</h2>
-        <div class="section-label">Upcoming</div>
+    <aside class="side">
+      <div style="border-top: 2px solid var(--ink); padding-top: 10px">
+        <h2 style="margin: 0; font: 700 24px var(--serif)">The Calendar</h2>
+        <div class="kicker" style="font-size: 11px; margin-top: 12px">Coming up</div>
         <div id="upcoming"></div>
         <div class="section-label">Recent</div>
-        <div id="recent"></div>
+        <div id="recent" style="font: 13px/2 var(--sans); color: var(--muted)"></div>
       </div>
-      <div class="card">
-        <h2>Release coverage</h2>
-        <label style="font-size:13px;color:var(--text-2)">Release
-          <select id="rel-filter"><option value="all">All releases</option></select></label>
+      <div style="border-top: 2px solid var(--ink); padding-top: 10px; margin-top: 30px">
+        <h2 style="margin: 0; font: 700 24px var(--serif)">Release Coverage</h2>
+        <select id="rel-filter" aria-label="Filter by release" style="font-size: 12px; padding: 4px 8px; margin-top: 8px; max-width: 100%"><option value="all">All releases</option></select>
         <div id="articles"></div>
       </div>
-    </div>
+    </aside>
   </div>
 </main>
 
@@ -49,6 +47,13 @@
 renderHeader("economy.html");
 
 let ECON = { indicators: [] }, current = null, range = "5y", cache = {};
+const INFLATION = ["CPIAUCSL", "CPILFESL", "PCEPILFE"];   // charts for these show the Fed's 2% target
+const GROUP_NAMES = { Labor: "Jobs", Growth: "Growth & Spending" };
+
+function calDate(ymd) {
+  const [y, m, d] = ymd.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
+}
 
 async function init() {
   const [econ, cal, arts, config] = await Promise.all([
@@ -59,45 +64,51 @@ async function init() {
   ]);
   ECON = econ;
   document.getElementById("econ-status").textContent = econ.updated
-    ? `Data from FRED, refreshed ${timeAgo(econ.updated)}. Click any indicator to chart it.`
+    ? `Data from FRED, refreshed ${timeAgo(econ.updated)}. Click any number to chart it.`
     : "No economic data yet. It loads on the collector's first run.";
 
-  // indicator cards, grouped
+  // Indicator boxes, grouped like newspaper sections
   const groups = {};
   econ.indicators.forEach(i => (groups[i.group] = groups[i.group] || []).push(i));
   document.getElementById("groups").innerHTML = Object.entries(groups).map(([g, list]) => `
-    <div class="card"><h2>${esc(g)}</h2><div class="ind-grid">
+    <h2 class="group-title">${esc(GROUP_NAMES[g] || g)}</h2>
+    <div class="ind-grid">
       ${list.map(i => `
         <button class="ind-card" data-id="${i.id}">
           <div class="n">${esc(i.name)}</div>
           <div class="v">${fmtValue(i.latest, i.unit)}</div>
-          <div class="d"><span class="${dirClass(i.change)}">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)}</span>
-            vs. prior · ${fmtDateShort(i.latest_date)}</div>
+          <div class="d"><span class="${dirClass(i.change)}">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)}</span> · ${fmtDateShort(i.latest_date).replace(/, \d{4}$/, "")}</div>
         </button>`).join("")}
-    </div></div>`).join("");
-  document.querySelectorAll(".ind-card").forEach(b => b.onclick = () => show(b.dataset.id));
+    </div>`).join("");
+  document.querySelectorAll(".ind-card").forEach(b => b.onclick = () => {
+    show(b.dataset.id);
+    document.getElementById("c-name").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   rangeButtons(document.getElementById("c-range"), ["1y", "2y", "5y", "10y"], range, r => { range = r; show(current); });
   if (econ.indicators.length) show(econ.indicators[0].id);
 
-  // calendar
-  const ev = e => `<div class="ind-row"><div class="ind-name">${esc(e.name)}</div><div></div><div class="chg flat">${fmtDateShort(e.date)}</div></div>`;
-  document.getElementById("upcoming").innerHTML = cal.upcoming.map(ev).join("") || `<div class="empty">No dates loaded yet.</div>`;
-  document.getElementById("recent").innerHTML = cal.recent.map(ev).join("") || `<div class="empty">—</div>`;
+  // Calendar
+  document.getElementById("upcoming").innerHTML = cal.upcoming.slice(0, 8).map(e =>
+    `<div class="cal-row"><span class="d">${calDate(e.date)}</span><span class="n">${esc(e.name)}</span></div>`).join("")
+    || `<div class="empty">No dates loaded yet.</div>`;
+  document.getElementById("recent").innerHTML = cal.recent.slice(0, 5).map(e => `${calDate(e.date)} · ${esc(e.name)}`).join("<br>") || "—";
 
-  // articles by release
+  // Release coverage, one entry per story
   const sel = document.getElementById("rel-filter");
   (config.releases || []).forEach(r => sel.insertAdjacentHTML("beforeend", `<option>${esc(r.name)}</option>`));
   const drawArts = () => {
-    const v = sel.value;
-    const seen = new Set();
+    const v = sel.value, seen = new Set();
     const list = arts.articles
       .filter(a => v === "all" || (a.releases || []).includes(v))
       .filter(a => { const k = a.cluster || a.id; if (seen.has(k)) return false; seen.add(k); return true; })
-      .slice(0, 25);
-    document.getElementById("articles").innerHTML = list.length
-      ? list.map(a => articleHTML({ ...a, topics: a.releases }, { showDate: true, summary: false })).join("")
-      : `<div class="empty">No coverage saved for this release yet.</div>`;
+      .slice(0, 20);
+    document.getElementById("articles").innerHTML = list.length ? list.map(a => `
+      <div class="wire-item">
+        <div class="when">${esc((a.releases || [])[0] || "")}</div>
+        <div class="hed"><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></div>
+        <div class="also">${esc(a.source)} · ${calDate(new Date(a.published).toLocaleDateString("en-CA", { timeZone: TZ }))}</div>
+      </div>`).join("") : `<div class="empty">No coverage saved for this release yet.</div>`;
   };
   sel.onchange = drawArts; drawArts();
 }
@@ -109,9 +120,15 @@ async function show(id) {
   if (!cache[id]) cache[id] = await loadJSON(`data/series/${id}.json`, { points: [] });
   const pts = filterRange(cache[id].points || [], range);
   document.getElementById("c-name").textContent = meta.name;
-  document.getElementById("c-val").innerHTML = `${fmtValue(meta.latest, meta.unit)} <span class="chg flat">${fmtDateShort(meta.latest_date)}</span>`;
-  document.getElementById("c-note").innerHTML = `FRED series <a href="https://fred.stlouisfed.org/series/${esc(id)}" target="_blank" rel="noopener">${esc(id)}</a>.`;
-  lineChart(document.getElementById("c-chart"), pts, { label: meta.name, unit: meta.unit });
+  document.getElementById("c-val").textContent = fmtValue(meta.latest, meta.unit);
+  document.getElementById("c-chg").innerHTML = `<span class="${dirClass(meta.change)}">${arrow(meta.change)} ${meta.change > 0 ? "+" : ""}${fmtNum(meta.change, 2)} from the prior reading</span>`;
+  document.getElementById("c-date").textContent = `Latest: ${fmtDateShort(meta.latest_date)}`;
+  const target = INFLATION.includes(id);
+  document.getElementById("c-note").innerHTML = `${target ? `<span style="color: var(--accent)">- - -</span> Fed's 2% target · ` : ""}FRED series <a href="https://fred.stlouisfed.org/series/${esc(id)}" target="_blank" rel="noopener" style="text-decoration: underline">${esc(id)}</a>`;
+  lineChart(document.getElementById("c-chart"), pts, {
+    label: meta.name, unit: meta.unit, xTicks: 5, range,
+    ...(target ? { target: 2, targetLabel: "Fed target" } : {}),
+  });
 }
 
 init();

@@ -3,46 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Market Brief — Dashboard</title>
+  <title>Market Brief — Front Page</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/common.js"></script>
 </head>
 <body>
 <main>
   <div id="setup-warning"></div>
-  <div class="grid">
 
-    <section class="panel">
-      <div class="panel-head"><h2>The Wall Street Journal</h2><span class="sub">today's top 3</span><a class="more" href="wsj.html">Archive →</a></div>
-      <div class="panel-body wsj-top" id="wsj"></div>
+  <!-- Top half: WSJ lead stories + the breaking-news wire -->
+  <div class="spread" style="margin-top: 24px">
+    <section class="main" aria-labelledby="wsj-label">
+      <div class="kicker" id="wsj-label">From The Wall Street Journal</div>
+      <div id="wsj"></div>
+      <div id="wsj-more"></div>
+      <div style="margin-top: 14px"><a class="more" href="wsj.html">The WSJ archive →</a></div>
     </section>
+    <aside class="side" aria-labelledby="brk-label">
+      <div class="sec-head ruled"><h2 class="italic" id="brk-label">Breaking</h2><a class="more" href="breaking.html">All of today →</a></div>
+      <div id="breaking"></div>
+    </aside>
+  </div>
 
-    <section class="panel">
-      <div class="panel-head"><h2>Breaking News</h2><span class="sub">major developing stories</span><a class="more" href="breaking.html">Today's full list →</a></div>
-      <div class="panel-body" id="breaking"></div>
+  <!-- Bottom half: markets tables + the economic numbers -->
+  <div class="spread section-rule">
+    <section class="main" aria-labelledby="mkt-label">
+      <div class="sec-head"><h2 id="mkt-label">The Markets</h2><a class="more" href="markets.html">Every ticker →</a></div>
+      <div class="note" id="mkt-sub" style="margin-top: 2px"></div>
+      <div id="quotes" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 0 32px; margin-top: 10px"></div>
+      <div class="note">YTD and 1Y include dividends. “—” means not enough price history yet.</div>
     </section>
-
-    <section class="panel">
-      <div class="panel-head"><h2>Markets</h2><span class="sub" id="mkt-sub"></span><a class="more" href="markets.html">More tickers →</a></div>
-      <div class="panel-body" id="quotes"></div>
-    </section>
-
-    <section class="panel">
-      <div class="panel-head"><h2>Economy</h2><span class="sub" id="econ-sub"></span><a class="more" href="economy.html">All data →</a></div>
-      <div class="panel-body">
-        <div id="indicators"></div>
-        <div class="section-label">Next releases</div>
-        <div id="upcoming"></div>
-        <div class="section-label">Release coverage</div>
-        <div id="econ-news"></div>
+    <aside class="side" aria-labelledby="num-label">
+      <div class="sec-head"><h2 id="num-label">The Numbers</h2><a class="more" href="economy.html">All data →</a></div>
+      <div class="numbers" id="indicators"></div>
+      <div class="box" style="margin-top: 20px">
+        <div class="kicker">On the calendar</div>
+        <div id="upcoming" style="font-size: 17px; margin-top: 6px; line-height: 1.6"></div>
       </div>
-    </section>
-
+      <div class="section-label" style="margin-top: 20px">Release coverage</div>
+      <div id="econ-news"></div>
+    </aside>
   </div>
 </main>
 
 <script>
-renderHeader("index.html");
+renderHeader("index.html", { front: true });
+
+const STRIP = [["SPY", "S&P 500"], ["QQQ", "Nasdaq 100"], ["DIA", "Dow"], ["IWM", "Russell 2000"], ["GLD", "Gold"], ["USO", "Oil"]];
+
+function calDate(ymd) {
+  const [y, m, d] = ymd.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
+}
 
 async function render() {
   const d = await loadJSON("data/latest.json");
@@ -50,51 +62,77 @@ async function render() {
     document.getElementById("setup-warning").innerHTML =
       `<div class="warn">No data yet. Add your API keys as repository secrets, then open the <b>Actions</b> tab and run
        <b>Collect market data</b>. See README.md for the steps.</div>`;
-    ["indicators", "quotes", "breaking", "wsj"].forEach(id => document.getElementById(id).innerHTML = `<div class="empty">Waiting for the first data run…</div>`);
+    ["wsj", "breaking", "quotes", "indicators"].forEach(id => document.getElementById(id).innerHTML = `<div class="empty">Waiting for the first edition…</div>`);
     return;
   }
 
-  // Economy
+  // Index strip under the nameplate: day change for the main markets, plus the 10-year yield
+  const ten = (d.indicators || []).find(i => i.id === "DGS10");
+  const strip = STRIP.filter(([s]) => d.quotes[s]).map(([s, n]) =>
+    `<span><b>${n}</b> ${pctHTML(d.quotes[s].pct)}</span>`);
+  if (ten) strip.splice(4, 0, `<span><b>10-yr</b> ${fmtNum(ten.latest)}%</span>`);
+  document.getElementById("strip").innerHTML = strip.join("");
+
+  // WSJ: lead story big, the next two side by side
+  const [lead, ...rest] = d.wsj_top;
+  document.getElementById("wsj").innerHTML = lead ? `
+    <div class="lead">
+      <h2><a href="${esc(lead.link)}" target="_blank" rel="noopener">${esc(lead.title)}</a></h2>
+      ${lead.summary ? `<p>${esc(lead.summary)}</p>` : ""}
+      <div class="meta">${esc(lead.section || "")} · ${timeAgo(lead.published)}${alsoText(lead) ? " · " + alsoText(lead) : ""}</div>
+    </div>
+    ${rest.length ? `<div class="seconds">${rest.map((a, i) => `
+      <article>
+        <div class="label">${i + 2} · ${esc(a.section || "WSJ")}</div>
+        <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
+        ${a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+      </article>`).join("")}</div>` : ""}`
+    : `<div class="empty">No WSJ headlines in the last 24 hours yet.</div>`;
+
+  // More WSJ headlines, newspaper "inside the paper" style
+  const more = d.wsj_more || [];
+  document.getElementById("wsj-more").innerHTML = more.length ? `
+    <div class="section-label" style="margin-top: 26px; border-top: 1px solid var(--ink); padding-top: 10px">More from the Journal</div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0 28px">
+      ${more.map(a => `
+        <div class="wire-item">
+          <div class="when">${esc(a.section || "WSJ")} · ${fmtTime(a.published)}</div>
+          <div class="hed"><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></div>
+        </div>`).join("")}
+    </div>` : "";
+
+  // Breaking wire
+  document.getElementById("breaking").innerHTML = d.breaking.length
+    ? d.breaking.slice(0, 6).map(wireHTML).join("")
+    : `<div class="empty">A quiet wire: no major multi-outlet stories right now.</div>`;
+
+  // Markets: two newspaper tables
+  document.getElementById("mkt-sub").textContent = d.quotes_updated
+    ? `${d.market_open ? "Market open" : "Market closed"} · prices ${timeAgo(d.quotes_updated)}, may be delayed` : "";
+  const table = (title, rows) => rows.length ? `
+    <div class="ptable">
+      <div class="prow head"><span>${title}</span><span>LAST</span><span>DAY</span><span>YTD</span><span>1Y</span></div>
+      ${rows.map(([s, x]) => `
+        <div class="prow"><span class="nm"><b>${esc(s)}</b> <span>${esc(x.name)}</span></span><span>${fmtNum(x.price)}</span>${pctHTML(x.pct)}${pctHTML(x.ytd)}${pctHTML(x.r1y)}</div>`).join("")}
+    </div>` : "";
+  const q = Object.entries(d.quotes), sq = Object.entries(d.sector_quotes || {});
+  document.getElementById("quotes").innerHTML = q.length
+    ? table("INDEXES &amp; ASSETS", q) + table("S&amp;P 500 SECTORS", sq)
+    : `<div class="empty">Quotes arrive with the next run.</div>`;
+
+  // The Numbers
   document.getElementById("indicators").innerHTML = d.indicators.length ? d.indicators.map(i => `
-    <div class="ind-row">
-      <div class="ind-name">${esc(i.name)}<span class="ind-date">${fmtDateShort(i.latest_date)}</span></div>
-      <div class="ind-val">${fmtValue(i.latest, i.unit)}</div>
-      <div class="chg ${dirClass(i.change)}" title="Change from previous reading">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)}</div>
+    <div class="num-box">
+      <div class="label">${esc(i.name)}</div>
+      <div class="v">${fmtValue(i.latest, i.unit)}</div>
+      <div class="c ${dirClass(i.change)}" title="Change from the previous reading">${arrow(i.change)} ${i.change > 0 ? "+" : ""}${fmtNum(i.change, 2)} · <span class="flat">${fmtDateShort(i.latest_date).replace(/, \d{4}$/, "")}</span></div>
     </div>`).join("") : `<div class="empty">Economic data loads on the next FRED refresh.</div>`;
   document.getElementById("upcoming").innerHTML = d.upcoming.length
-    ? d.upcoming.map(e => `<span class="release-pill"><b>${esc(e.name)}</b> ${fmtDateShort(e.date)}</span>`).join("")
-    : `<span class="flat" style="font-size:13px">No upcoming dates loaded yet.</span>`;
+    ? d.upcoming.map(e => `<b>${esc(e.name)}</b> · ${calDate(e.date)}`).join("<br>")
+    : `<span class="flat">No upcoming dates loaded yet.</span>`;
   document.getElementById("econ-news").innerHTML = d.econ_articles.length
-    ? d.econ_articles.slice(0, 3).map(a => articleHTML(a, { summary: false, topics: false })).join("")
+    ? d.econ_articles.slice(0, 3).map(a => wireHTML({ ...a, covered_by: [] }, { date: true })).join("")
     : `<div class="empty">No release coverage yet.</div>`;
-
-  // Markets: price, then day / YTD / 1-year % change
-  const qrow = ([s, x]) => `
-    <div class="qrow">
-      <div class="sym">${esc(s)}</div>
-      <div class="qname">${esc(x.name)}</div>
-      <div class="price">${fmtNum(x.price)}</div>
-      ${pctHTML(x.pct)}${pctHTML(x.ytd)}${pctHTML(x.r1y)}
-    </div>`;
-  const qhead = `<div class="qrow head"><span></span><span></span><span>Price</span><span>Day</span><span>YTD</span><span>1Y</span></div>`;
-  const q = Object.entries(d.quotes), sq = Object.entries(d.sector_quotes || {});
-  document.getElementById("mkt-sub").textContent = d.quotes_updated
-    ? `${d.market_open ? "Market open" : "Market closed"} · prices ${timeAgo(d.quotes_updated)}` : "";
-  document.getElementById("quotes").innerHTML = q.length ? `
-    <div class="qtable">${qhead}${q.map(qrow).join("")}</div>
-    ${sq.length ? `<div class="section-label">S&amp;P 500 sectors</div><div class="qtable">${qhead}${sq.map(qrow).join("")}</div>` : ""}
-    <div class="note">YTD and 1Y include dividends. "—" means not enough price history yet.</div>`
-    : `<div class="empty">Quotes load on the next run.</div>`;
-
-  // Breaking
-  document.getElementById("breaking").innerHTML = d.breaking.length
-    ? d.breaking.slice(0, 6).map(a => articleHTML(a, { summary: false })).join("")
-    : `<div class="empty">No stories with multi-outlet coverage in the last 24 hours.</div>`;
-
-  // WSJ
-  document.getElementById("wsj").innerHTML = d.wsj_top.length
-    ? d.wsj_top.map((a, i) => articleHTML(a, { rank: i + 1 })).join("")
-    : `<div class="empty">No WSJ headlines in the last 24 hours yet.</div>`;
 }
 
 render();

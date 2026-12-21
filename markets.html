@@ -3,45 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Market Brief — Markets</title>
+  <title>Market Brief — The Markets</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="assets/common.js"></script>
 </head>
 <body>
 <main>
-  <h1 class="page-title">Markets</h1>
-  <p class="page-sub" id="mkt-status"></p>
-
-  <div class="cols">
-    <div>
-      <div class="card">
-        <div class="chart-head">
-          <h2 style="margin:0" id="idx-name">Index history</h2>
-          <span class="big" id="idx-val"></span>
-          <div class="seg" id="idx-range"></div>
-        </div>
-        <div class="seg" id="idx-pick" style="margin-bottom:10px"></div>
-        <div class="chart-wrap"><canvas id="idx-chart"></canvas></div>
-        <div class="note">Daily closes from FRED, updated each evening. Russell 2000 uses its ETF, IWM.</div>
-      </div>
-
-      <div class="card">
-        <div class="wl-bar">
-          <div class="seg" id="tabs"></div>
-          <button id="new-wl">+ New watchlist</button>
-        </div>
-        <div id="table"></div>
-        <div class="note">Returns include dividends. "—" means not enough history yet (new listings, or history still downloading). IPO marks a since-IPO return for companies listed this year. To track another ticker, add it to <code>ticker_groups</code> in config.json.</div>
-      </div>
+  <div class="page-head" style="padding-bottom: 0">
+    <div class="kicker">The Markets</div>
+    <div class="chart-head" style="margin-top: 6px">
+      <h1 id="idx-name" style="margin: 0">Index history</h1>
+      <span class="big" id="idx-val"></span>
+      <span id="idx-chg" style="font: 600 15px var(--sans)"></span>
     </div>
+  </div>
+  <div class="chart-bar">
+    <div class="tabs" id="idx-pick" role="group" aria-label="Index"></div>
+    <div class="seg" id="idx-range" role="group" aria-label="Time range"></div>
+  </div>
+  <div class="chart-wrap"><canvas id="idx-chart" aria-label="Index price chart" role="img"></canvas></div>
+  <div class="note double-rule" style="padding-bottom: 10px">Daily closes from FRED, updated each evening. Russell 2000 uses its ETF, IWM.</div>
 
-    <div class="sticky-col">
-      <div class="card" id="detail">
-        <div class="empty">Click a ticker to see details.</div>
+  <div class="spread" style="padding-top: 22px">
+    <section class="main">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+        <div class="chips" id="tabs" role="group" aria-label="Watchlists"></div>
+        <button id="new-wl" style="border-style: dashed; color: var(--muted)">+ New watchlist</button>
       </div>
-      <div class="card" id="wl-manage" style="display:none"></div>
-    </div>
+      <div id="table"></div>
+      <div class="note">Returns include dividends. “—” means not enough history yet (new listings, or history still downloading). To track another ticker, add it to <code>ticker_groups</code> in config.json.</div>
+    </section>
+    <aside class="side">
+      <div class="sticky-col">
+        <div class="card" id="detail"><div class="empty">Click a ticker to see its details.</div></div>
+        <div class="card" id="wl-manage" style="display:none"></div>
+      </div>
+    </aside>
   </div>
 </main>
 
@@ -58,24 +56,21 @@ function saveWatchlists(w) {
 
 let Q = { quotes: {}, groups: {} }, ECON = { market_series: [] };
 let tab = "All", selected = null, idxRange = "1y", idxId = "SP500";
+const RANGE_WORDS = { "1m": "1 month", "6m": "6 months", "1y": "1 year", "5y": "5 years", "10y": "10 years" };
 
 async function init() {
   [Q, ECON] = await Promise.all([
     loadJSON("data/quotes.json", { quotes: {}, groups: {} }),
     loadJSON("data/economy.json", { market_series: [] }),
   ]);
-  document.getElementById("mkt-status").textContent = Q.updated
-    ? `${Q.market_open ? "Market open" : "Market closed"} · prices updated ${timeAgo(Q.updated)} (may be delayed)`
-    : "No quotes yet. They load on the collector's first run.";
 
-  // index chart
+  // Index chart. FRED dropped Russell data in 2019, so the Russell 2000 is charted from its ETF (IWM).
   const ms = [...(ECON.market_series || [])];
-  // FRED dropped Russell data in 2019, so the Russell 2000 is charted from its ETF (IWM).
   const djia = ms.findIndex(m => m.id === "DJIA");
-  ms.splice(djia >= 0 ? djia + 1 : ms.length, 0, { id: "IWM", name: "Russell 2000 (IWM)", path: "data/history/IWM.json" });
+  ms.splice(djia >= 0 ? djia + 1 : ms.length, 0, { id: "IWM", name: "Russell 2000", path: "data/history/IWM.json" });
   window._ms = ms;
   const pick = document.getElementById("idx-pick");
-  pick.innerHTML = ms.map(s => `<button data-id="${s.id}" class="${s.id === idxId ? "on" : ""}">${esc(s.name.replace(" Industrial Average", "").replace(" (IWM)", ""))}</button>`).join("");
+  pick.innerHTML = ms.map(s => `<button data-id="${s.id}" class="${s.id === idxId ? "on" : ""}">${esc(s.name.replace(" Industrial Average", "").replace(" (volatility)", ""))}</button>`).join("");
   pick.onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     pick.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
@@ -100,17 +95,18 @@ let seriesCache = {};
 async function drawIndex() {
   const m = (window._ms || []).find(x => x.id === idxId) || {};
   if (!seriesCache[idxId]) seriesCache[idxId] = await loadJSON(m.path || `data/series/${idxId}.json`, { points: [], name: "" });
-  const s = { ...seriesCache[idxId], name: seriesCache[idxId].name || m.name };
+  const s = { ...seriesCache[idxId], name: m.name || seriesCache[idxId].name };
   const pts = filterRange(s.points || [], idxRange);
-  document.getElementById("idx-name").textContent = s.name || "Index history";
+  document.getElementById("idx-name").textContent = idxId === "VIXCLS" ? "The VIX" : `The ${s.name.replace(" Industrial Average", "")}`;
   if (pts.length) {
     const first = pts[0][1], last = pts[pts.length - 1][1], chg = (last / first - 1) * 100;
-    document.getElementById("idx-val").innerHTML =
-      `${fmtNum(last)} <span class="chg ${dirClass(chg)}">${arrow(chg)} ${chg > 0 ? "+" : ""}${fmtNum(chg, 1)}% over ${idxRange.toUpperCase()}</span>`;
+    document.getElementById("idx-val").textContent = fmtNum(last);
+    document.getElementById("idx-chg").innerHTML = `<span class="${dirClass(chg)}">${arrow(chg)} ${chg > 0 ? "+" : ""}${fmtNum(chg, 1)}% over ${RANGE_WORDS[idxRange]}</span>`;
   } else {
     document.getElementById("idx-val").textContent = "";
+    document.getElementById("idx-chg").textContent = "History is still loading.";
   }
-  lineChart(document.getElementById("idx-chart"), pts, { label: s.name, xTicks: { "1m": 1, "6m": 3 }[idxRange] || 5, range: idxRange });
+  lineChart(document.getElementById("idx-chart"), pts, { label: s.name, xTicks: { "1m": 1, "6m": 3 }[idxRange] || 5, range: idxRange, fill: true });
 }
 
 function drawTabs() {
@@ -126,31 +122,36 @@ function drawTabs() {
   drawManager();
 }
 
+const HEAD = `<colgroup><col style="width:68px"><col><col style="width:84px"><col span="4" style="width:72px"></colgroup>
+  <thead><tr><th>Ticker</th><th></th><th class="num">Price</th><th class="num">Day</th><th class="num">YTD</th><th class="num">1Y</th><th class="num">5Y</th></tr></thead>`;
+
 function rowsHTML(syms) {
   return syms.filter(s => Q.quotes[s]).map(s => {
     const x = Q.quotes[s];
-    return `<tr data-s="${esc(s)}" class="${s === selected ? "sel" : ""}">
+    return `<tr data-s="${esc(s)}" class="${s === selected ? "sel" : ""}" tabindex="0" aria-label="${esc(s)} ${esc(x.name)}">
       <td><b class="sym">${esc(s)}</b></td><td>${esc(x.name)}</td>
       <td class="num">${fmtNum(x.price)}</td>
-      <td class="num">${pctHTML(x.pct)}</td><td class="num">${pctHTML(x.ytd, "", x.ytd_note)}</td>
+      <td class="num">${pctHTML(x.pct)}</td><td class="num">${pctHTML(x.ytd)}</td>
       <td class="num">${pctHTML(x.r1y)}</td><td class="num">${pctHTML(x.r5y)}</td></tr>`;
   }).join("");
 }
-const HEAD = `<colgroup><col style="width:72px"><col><col style="width:88px"><col span="4" style="width:76px"></colgroup><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">YTD</th><th class="num">1Y</th><th class="num">5Y</th></tr></thead>`;
 
 function drawTable() {
   const el = document.getElementById("table");
   if (!Object.keys(Q.quotes).length) { el.innerHTML = `<div class="empty">No quotes yet.</div>`; return; }
   if (tab === "All") {
     el.innerHTML = Object.entries(Q.groups || {}).map(([g, syms]) =>
-      `<div class="section-label">${esc(g)}</div><table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table>`).join("");
+      `<h2 class="group-title">${esc(g)}</h2><div class="scroll-x"><table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table></div>`).join("");
   } else {
     const syms = getWatchlists()[tab] || [];
     el.innerHTML = syms.length
-      ? `<table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table>`
-      : `<div class="empty">This watchlist is empty. Add tickers in the panel on the right.</div>`;
+      ? `<h2 class="group-title">${esc(tab)}</h2><div class="scroll-x"><table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table></div>`
+      : `<div class="empty">This watchlist is empty. Add tickers in the box on the right.</div>`;
   }
-  el.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => select(tr.dataset.s));
+  el.querySelectorAll("tbody tr").forEach(tr => {
+    tr.onclick = () => select(tr.dataset.s);
+    tr.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(tr.dataset.s); } };
+  });
 }
 
 function drawManager() {
@@ -161,11 +162,12 @@ function drawManager() {
     .map(s => `<option value="${esc(s)}">${esc(s)} — ${esc(Q.quotes[s].name)}</option>`).join("");
   box.style.display = "";
   box.innerHTML = `
-    <h2>Edit “${esc(tab)}”</h2>
-    <div class="wl-bar"><select id="wl-add">${options}</select><button class="primary" id="wl-add-btn">Add</button></div>
-    <div>${list.map(s => `<span class="release-pill">${esc(s)}<button class="x" data-rm="${esc(s)}" title="Remove">×</button></span>`).join("") || `<span class="flat">No tickers yet.</span>`}</div>
+    <div class="kicker">Watchlist</div>
+    <h2 style="font-size: 24px; margin: 4px 0 10px">${esc(tab)}</h2>
+    <div style="display: flex; gap: 8px; margin-bottom: 10px"><select id="wl-add" aria-label="Ticker to add" style="flex: 1; min-width: 0">${options}</select><button id="wl-add-btn" style="background: var(--ink); color: var(--bg)">Add</button></div>
+    <div>${list.map(s => `<span class="release-pill">${esc(s)}<button class="x" data-rm="${esc(s)}" aria-label="Remove ${esc(s)}">×</button></span>`).join("") || `<span class="flat">No tickers yet.</span>`}</div>
     <div class="note">Watchlists are saved in this browser only.</div>
-    <button id="wl-del" style="margin-top:10px">Delete watchlist</button>`;
+    <button id="wl-del" style="margin-top: 10px">Delete watchlist</button>`;
   box.querySelector("#wl-add-btn").onclick = () => {
     const s = box.querySelector("#wl-add").value; if (!s) return;
     const w2 = getWatchlists(); (w2[tab] = w2[tab] || []).push(s); saveWatchlists(w2); drawManager(); drawTable();
@@ -187,25 +189,25 @@ async function select(sym) {
   const hist = await loadJSON(`data/history/${sym}.json`, { points: [] });
   if (selected !== sym) return;          // another ticker was clicked while loading
   const pts = hist.points || [];
-  const box = (label, v, note) => `<div class="ret"><div class="lbl">${label}</div>${pctHTML(v, "", note)}</div>`;
+  const box = (label, v) => `<div class="ret"><div class="lbl">${label}</div>${pctHTML(v)}</div>`;
+  const row = (k, v) => `<div style="display: flex; justify-content: space-between; border-bottom: 1px dotted var(--dotted)"><span>${k}</span><span>${v}</span></div>`;
   document.getElementById("detail").innerHTML = `
-    <div class="chart-head"><h2 style="margin:0">${esc(sym)}</h2><span style="color:var(--text-2)">${esc(x.name)}</span></div>
-    <div class="chart-head"><span class="big">${fmtNum(x.price)}</span></div>
-    <div class="ret-grid">${box("Day", x.pct)}${box(x.ytd_note ? "Since IPO" : "YTD", x.ytd, x.ytd_note)}${box("1 year", x.r1y)}${box("5 years", x.r5y)}</div>
-    <table class="data kv">
-      <tr><td>Open</td><td class="num">${fmtNum(x.open)}</td></tr>
-      <tr><td>Day range</td><td class="num">${fmtNum(x.low)} – ${fmtNum(x.high)}</td></tr>
-      <tr><td>Previous close</td><td class="num">${fmtNum(x.prev_close)}</td></tr>
-      <tr><td>Quote time</td><td class="num">${fmtTime(x.time)} ET</td></tr>
-    </table>
+    <div class="kicker">Selected · ${esc(x.group || "")}</div>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px"><h2>${esc(sym)}</h2><span style="font-size: 18px; font-style: italic; color: var(--muted)">${esc(x.name)}</span></div>
+    <div style="font: 700 40px var(--serif); margin: 4px 0 8px; font-variant-numeric: tabular-nums">${fmtNum(x.price)}</div>
+    <div class="ret-grid">${box("Day", x.pct)}${box("YTD", x.ytd)}${box("1 year", x.r1y)}${box("5 years", x.r5y)}</div>
+    <div style="font: 13px/2 var(--sans)">
+      ${row("Open", fmtNum(x.open))}${row("Day range", `${fmtNum(x.low)} – ${fmtNum(x.high)}`)}${row("Previous close", fmtNum(x.prev_close))}
+      <div style="display: flex; justify-content: space-between"><span>Quote time</span><span>${fmtTime(x.time)} ET</span></div>
+    </div>
     ${pts.length >= 2 ? `
-      <div class="chart-head" style="margin-top:12px"><div class="section-label" style="margin:0">Price history</div><div class="seg" id="tk-range"></div></div>
-      <div class="chart-wrap small"><canvas id="tk-chart"></canvas></div>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px"><span class="label">Price history</span><div class="seg" id="tk-range" style="font-size: 12px"></div></div>
+      <div class="chart-wrap small"><canvas id="tk-chart" role="img" aria-label="${esc(sym)} price history"></canvas></div>
       <div class="note">${pts[0][0] > "2022-01-01" ? `History starts ${fmtDateShort(pts[0][0])}. ` : ""}Adjusted for dividends and splits.</div>`
-      : `<div class="note" style="margin-top:12px">Price history for ${esc(sym)} is still downloading. It appears within a few collector runs.</div>`}`;
+      : `<div class="note" style="margin-top: 12px">Price history for ${esc(sym)} is still downloading. It appears within a few collector runs.</div>`}`;
   if (pts.length >= 2) {
     const draw = () => lineChart(document.getElementById("tk-chart"), filterRange(pts, detailRange),
-      { label: sym, xTicks: { "1m": 1, "6m": 3, "1y": 4, "5y": 4 }[detailRange], range: detailRange });
+      { label: sym, xTicks: { "1m": 1, "6m": 3, "1y": 4, "5y": 4 }[detailRange], range: detailRange, compact: true });
     rangeButtons(document.getElementById("tk-range"), ["1m", "6m", "1y", "5y"], detailRange, r => { detailRange = r; draw(); });
     draw();
   }
