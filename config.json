@@ -84,9 +84,21 @@
   "ticker_groups": {
     "Indexes (ETFs)": {"SPY": "S&P 500", "QQQ": "Nasdaq 100", "DIA": "Dow 30", "IWM": "Russell 2000"},
     "Rates & Commodities": {"TLT": "20+ Yr Treasuries", "GLD": "Gold", "USO": "Oil", "UUP": "US Dollar"},
-    "Mega Caps": {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Alphabet", "META": "Meta"},
-    "Financials": {"JPM": "JPMorgan", "GS": "Goldman Sachs", "MS": "Morgan Stanley", "BLK": "BlackRock", "SCHW": "Schwab"},
-    "Sectors": {"XLF": "Financials", "XLK": "Technology", "XLE": "Energy", "XLV": "Health Care", "XLY": "Consumer Disc."}
+    "Mega Caps": {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Alphabet", "META": "Meta", "SPCX": "SpaceX", "ANT": "Anthropic"},
+    "Information Technology": {"NVDA": "Nvidia", "AAPL": "Apple", "MSFT": "Microsoft", "AVGO": "Broadcom", "ORCL": "Oracle"},
+    "Financials": {"BRK.B": "Berkshire Hathaway", "JPM": "JPMorgan", "V": "Visa", "MA": "Mastercard", "BAC": "Bank of America"},
+    "Consumer Discretionary": {"AMZN": "Amazon", "TSLA": "Tesla", "HD": "Home Depot", "MCD": "McDonald's", "BKNG": "Booking Holdings"},
+    "Consumer Staples": {"WMT": "Walmart", "COST": "Costco", "PG": "Procter & Gamble", "KO": "Coca-Cola", "PM": "Philip Morris"},
+    "Health Care": {"LLY": "Eli Lilly", "JNJ": "Johnson & Johnson", "UNH": "UnitedHealth", "ABBV": "AbbVie", "MRK": "Merck"},
+    "Industrials": {"GE": "GE Aerospace", "CAT": "Caterpillar", "RTX": "RTX", "UBER": "Uber", "BA": "Boeing"},
+    "Communication Services": {"GOOGL": "Alphabet", "META": "Meta", "NFLX": "Netflix", "TMUS": "T-Mobile US", "DIS": "Disney"},
+    "Energy": {"XOM": "Exxon Mobil", "CVX": "Chevron", "COP": "ConocoPhillips", "WMB": "Williams", "SLB": "SLB"},
+    "Utilities": {"NEE": "NextEra Energy", "SO": "Southern Co.", "DUK": "Duke Energy", "CEG": "Constellation Energy", "VST": "Vistra"},
+    "Real Estate": {"PLD": "Prologis", "AMT": "American Tower", "WELL": "Welltower", "EQIX": "Equinix", "SPG": "Simon Property"},
+    "Materials": {"LIN": "Linde", "SHW": "Sherwin-Williams", "NEM": "Newmont", "FCX": "Freeport-McMoRan", "ECL": "Ecolab"},
+    "S&P 500 Sectors": {"XLK": "Info Tech", "XLF": "Financials", "XLY": "Consumer Disc.", "XLP": "Consumer Staples", "XLV": "Health Care", "XLI": "Industrials", "XLC": "Communication Svcs", "XLE": "Energy", "XLU": "Utilities", "XLRE": "Real Estate", "XLB": "Materials"}
   },
+  "markets_page_hidden_groups": ["S&P 500 Sectors"],
+  "dashboard_sectors": ["XLK", "XLF", "XLY", "XLP", "XLV", "XLI", "XLC", "XLE", "XLU", "XLRE", "XLB"],
   "dashboard_tickers": ["SPY", "QQQ", "DIA", "IWM", "TLT", "GLD", "USO", "UUP"]
 }
