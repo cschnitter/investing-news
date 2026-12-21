@@ -365,10 +365,10 @@
    "low": 54.635,
    "prev_close": 54.91,
    "time": "2026-12-21T19:06:17Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 1.81,
+   "r1y": 2.03,
+   "r5y": 55.5,
+   "history_from": "2021-11-19"
   },
   "XLK": {
    "name": "Info Tech",
@@ -381,10 +381,10 @@
    "low": 167.08,
    "prev_close": 168.27,
    "time": "2026-12-21T19:06:19Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 17.17,
+   "r1y": 16.84,
+   "r5y": 107.76,
+   "history_from": "2021-11-19"
   },
   "XLE": {
    "name": "Energy",
@@ -413,10 +413,10 @@
    "low": 176.22,
    "prev_close": 178.04,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 16.61,
+   "r1y": 17.0,
+   "r5y": 40.2,
+   "history_from": "2021-11-19"
   },
   "XLY": {
    "name": "Consumer Disc.",
@@ -429,10 +429,10 @@
    "low": 117.365,
    "prev_close": 117.67,
    "time": "2026-12-21T19:06:20Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": -0.65,
+   "r1y": -2.45,
+   "r5y": 25.88,
+   "history_from": "2021-11-19"
   },
   "SPCX": {
    "name": "SpaceX",
@@ -1165,10 +1165,10 @@
    "low": 494.38,
    "prev_close": 494.15,
    "time": "2026-12-21T19:06:24Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 18.64,
+   "r1y": 20.04,
+   "r5y": 60.01,
+   "history_from": "2021-11-19"
   },
   "SHW": {
    "name": "Sherwin-Williams",
@@ -1181,10 +1181,10 @@
    "low": 338.27,
    "prev_close": 340.77,
    "time": "2026-12-21T19:06:04Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 5.73,
+   "r1y": 6.78,
+   "r5y": 4.39,
+   "history_from": "2021-11-19"
   },
   "NEM": {
    "name": "Newmont",
@@ -1197,10 +1197,10 @@
    "low": 104.9,
    "prev_close": 106.12,
    "time": "2026-12-21T19:06:23Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 7.88,
+   "r1y": 6.35,
+   "r5y": 105.09,
+   "history_from": "2021-11-19"
   },
   "FCX": {
    "name": "Freeport-McMoRan",
@@ -1213,10 +1213,10 @@
    "low": 50.3567,
    "prev_close": 50.89,
    "time": "2026-12-21T19:06:23Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 2.1,
+   "r1y": 5.5,
+   "r5y": 44.01,
+   "history_from": "2021-11-19"
   },
   "ECL": {
    "name": "Ecolab",
@@ -1229,10 +1229,10 @@
    "low": 300.5,
    "prev_close": 302.02,
    "time": "2026-12-21T19:06:04Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 16.41,
+   "r1y": 15.94,
+   "r5y": 41.89,
+   "history_from": "2021-11-19"
   },
   "XLP": {
    "name": "Consumer Staples",
@@ -1245,10 +1245,10 @@
    "low": 86.865,
    "prev_close": 89.14,
    "time": "2026-12-21T19:06:15Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 15.96,
+   "r1y": 15.26,
+   "r5y": 34.1,
+   "history_from": "2021-11-19"
   },
   "XLI": {
    "name": "Industrials",
@@ -1261,10 +1261,10 @@
    "low": 165.8,
    "prev_close": 165.98,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 8.44,
+   "r1y": 8.29,
+   "r5y": 75.53,
+   "history_from": "2021-11-19"
   },
   "XLC": {
    "name": "Communication Svcs",
@@ -1277,10 +1277,10 @@
    "low": 115.21,
    "prev_close": 113.99,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": -0.75,
+   "r1y": 0.59,
+   "r5y": 59.6,
+   "history_from": "2021-11-19"
   },
   "XLU": {
    "name": "Utilities",

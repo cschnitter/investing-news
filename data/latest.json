@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:47:23Z",
+ "generated": "2026-12-21T22:52:45Z",
  "wsj_top": [
   {
    "id": "5e98ee4d4019a1fc",
@@ -59,6 +59,92 @@
     "corporate"
    ],
    "score": 7,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "0c84fddaebcf0115",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Two shares of SpaceX landed on Monday in the ledgers of millions of children whose parents claimed one of the government’s new Trump Accounts",
+   "summary": "Two SpaceX shares have been deposited into more than nine million Trump Accounts, according to the White House.",
+   "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-21T20:20:00Z",
+   "topics": [
+    "markets",
+    "politics"
+   ],
+   "score": 6,
+   "covered_by": [
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "56d85cb5711460f1",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Opinion | The Iran War Will Raise Your Grocery Bill",
+   "summary": "It has disrupted diesel and fertilizer supplies, and the effects will be felt acutely beginning in late 2027.",
+   "link": "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2?mod=rss_worldnews",
+   "published": "2026-12-21T17:47:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "b0091e38d4da6886",
+   "source": "WSJ",
+   "section": "World",
+   "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+   "summary": "Nvidia will need a sign-off from the European Commission to close the transaction, the EU’s executive arm said Monday.",
+   "link": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_worldnews",
+   "published": "2026-12-21T13:36:00Z",
+   "topics": [
+    "geopolitics",
+    "corporate"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "4fa52b09cf36e1df",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on the Australian dollar, U.S. and China trade and more in the latest Market Talks covering Financial Services.",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
+   "published": "2026-12-21T12:17:00Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "22f3e8656447e36d",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+   "summary": "The Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China.",
+   "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-21T02:00:00Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 6,
    "covered_by": null,
    "releases": []
   }
@@ -249,24 +335,24 @@
    "covered_by": null
   },
   {
-   "id": "efb09d2726a72d36",
+   "id": "09efc98268bd1a26",
    "source": "WSJ",
-   "section": "Markets",
+   "section": "U.S. News",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 10.5,
+   "score": 9.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "16ee05d610859e13",
+   "id": "eecbdec32a2fc62e",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
@@ -509,10 +595,10 @@
    "low": 167.08,
    "prev_close": 168.27,
    "time": "2026-12-21T19:06:19Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 17.17,
+   "r1y": 16.84,
+   "r5y": 107.76,
+   "history_from": "2021-11-19"
   },
   "XLF": {
    "name": "Financials",
@@ -525,10 +611,10 @@
    "low": 54.635,
    "prev_close": 54.91,
    "time": "2026-12-21T19:06:17Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 1.81,
+   "r1y": 2.03,
+   "r5y": 55.5,
+   "history_from": "2021-11-19"
   },
   "XLY": {
    "name": "Consumer Disc.",
@@ -541,10 +627,10 @@
    "low": 117.365,
    "prev_close": 117.67,
    "time": "2026-12-21T19:06:20Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": -0.65,
+   "r1y": -2.45,
+   "r5y": 25.88,
+   "history_from": "2021-11-19"
   },
   "XLP": {
    "name": "Consumer Staples",
@@ -557,10 +643,10 @@
    "low": 86.865,
    "prev_close": 89.14,
    "time": "2026-12-21T19:06:15Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 15.96,
+   "r1y": 15.26,
+   "r5y": 34.1,
+   "history_from": "2021-11-19"
   },
   "XLV": {
    "name": "Health Care",
@@ -573,10 +659,10 @@
    "low": 176.22,
    "prev_close": 178.04,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 16.61,
+   "r1y": 17.0,
+   "r5y": 40.2,
+   "history_from": "2021-11-19"
   },
   "XLI": {
    "name": "Industrials",
@@ -589,10 +675,10 @@
    "low": 165.8,
    "prev_close": 165.98,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 8.44,
+   "r1y": 8.29,
+   "r5y": 75.53,
+   "history_from": "2021-11-19"
   },
   "XLC": {
    "name": "Communication Svcs",
@@ -605,10 +691,10 @@
    "low": 115.21,
    "prev_close": 113.99,
    "time": "2026-12-21T19:06:50Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": -0.75,
+   "r1y": 0.59,
+   "r5y": 59.6,
+   "history_from": "2021-11-19"
   },
   "XLE": {
    "name": "Energy",
