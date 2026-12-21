@@ -72,9 +72,10 @@ function chgHTML(change, pct) {
 }
 
 // A % return with arrow + color; "—" when there isn't enough history (e.g. a new listing).
-function pctHTML(v, title = "") {
+function pctHTML(v, title = "", note = "") {
   if (v === null || v === undefined || isNaN(v)) return `<span class="pct flat" title="${esc(title || "Not enough price history yet")}">—</span>`;
-  return `<span class="pct ${dirClass(v)}">${arrow(v)} ${v > 0 ? "+" : ""}${fmtNum(v, Math.abs(v) >= 100 ? 0 : 1)}%</span>`;
+  const mark = note ? `<sup class="ipo" title="${esc(note)}">IPO</sup>` : "";
+  return `<span class="pct ${dirClass(v)}"${note ? ` title="${esc(note)}"` : ""}>${arrow(v)} ${v > 0 ? "+" : ""}${fmtNum(v, Math.abs(v) >= 100 ? 0 : 1)}%${mark}</span>`;
 }
 
 function articleHTML(a, opts = {}) {
@@ -139,8 +140,49 @@ function filterRange(points, range) {
   return points.filter(p => p[0] >= cutoff);
 }
 
+// X axis. With opts.xTicks = N, show exactly N dates, evenly spaced: each sits in
+// the middle of its own equal slice of the chart (1 date = the middle).
+// Short ranges show the day ("Nov 21, 2026"); longer ones show month + year ("Nov 2026").
+function xAxis(points, opts, text2, grid) {
+  const n = opts.xTicks;
+  const withDay = ["1m", "3m", "6m"].includes(opts.range);
+  const label = l => !l ? "" : withDay ? fmtDateShort(l) : fmtDateShort(l).replace(/^(\w+) \d+, /, "$1 ");
+  const axis = {
+    grid: { display: false }, border: { color: grid },
+    ticks: { color: text2, maxRotation: 0, callback: function (v) { return label(this.getLabelForValue(v)); } },
+  };
+  if (!n) {
+    axis.ticks.maxTicksLimit = 7;
+    return axis;
+  }
+  axis.ticks.autoSkip = false;
+  axis.afterBuildTicks = scale => {
+    const len = points.length;
+    if (!len) return;
+    const idx = [...new Set(Array.from({ length: n }, (_, i) => Math.round(((2 * i + 1) / (2 * n)) * (len - 1))))];
+    scale.ticks = idx.map(value => ({ value }));
+  };
+  return axis;
+}
+
+// Charts space points evenly, so the data must have even time steps. Longer
+// ranges mix weekly (older) and daily (recent) closes; use one close per week.
+function evenSpacing(points) {
+  if (points.length < 2) return points;
+  const days = (new Date(points[points.length - 1][0]) - new Date(points[0][0])) / 86400000;
+  if (days <= 420) return points;
+  const weekly = new Map();
+  for (const p of points) {
+    const d = new Date(p[0] + "T12:00:00Z");
+    const monday = new Date(d - ((d.getUTCDay() + 6) % 7) * 86400000).toISOString().slice(0, 10);
+    weekly.set(monday, p);            // last close of each week
+  }
+  return [...weekly.values()];
+}
+
 function lineChart(canvas, points, opts = {}) {
   if (canvas._chart) canvas._chart.destroy();
+  points = evenSpacing(points);
   const text2 = cssVar("--text-2"), grid = cssVar("--border"), series = cssVar("--series");
   const unit = opts.unit || "";
   canvas._chart = new Chart(canvas, {
@@ -169,7 +211,7 @@ function lineChart(canvas, points, opts = {}) {
         },
       },
       scales: {
-        x: { grid: { display: false }, ticks: { color: text2, maxTicksLimit: 7, maxRotation: 0, callback: function (v) { const l = this.getLabelForValue(v); return l ? fmtDateShort(l).replace(/^(\w+) \d+, /, "$1 ") : ""; } }, border: { color: grid } },
+        x: xAxis(points, opts, text2, grid),
         y: { grid: { color: grid }, ticks: { color: text2, maxTicksLimit: 6, callback: v => unit === "%" ? v + "%" : unit === "$" ? "$" + v : Number(v).toLocaleString("en-US") }, border: { display: false } },
       },
     },
