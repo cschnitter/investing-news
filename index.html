@@ -68,17 +68,23 @@ async function render() {
     ? d.econ_articles.slice(0, 3).map(a => articleHTML(a, { summary: false, topics: false })).join("")
     : `<div class="empty">No release coverage yet.</div>`;
 
-  // Markets
-  const q = Object.entries(d.quotes);
-  document.getElementById("mkt-sub").textContent = d.quotes_updated
-    ? `${d.market_open ? "Market open" : "Market closed"} · prices ${timeAgo(d.quotes_updated)}` : "";
-  document.getElementById("quotes").innerHTML = q.length ? q.map(([s, x]) => `
-    <div class="quote-row">
+  // Markets: price, then day / YTD / 1-year % change
+  const qrow = ([s, x]) => `
+    <div class="qrow">
       <div class="sym">${esc(s)}</div>
       <div class="qname">${esc(x.name)}</div>
       <div class="price">${fmtNum(x.price)}</div>
-      ${chgHTML(x.change, x.pct)}
-    </div>`).join("") : `<div class="empty">Quotes load on the next run.</div>`;
+      ${pctHTML(x.pct)}${pctHTML(x.ytd)}${pctHTML(x.r1y)}
+    </div>`;
+  const qhead = `<div class="qrow head"><span></span><span></span><span>Price</span><span>Day</span><span>YTD</span><span>1Y</span></div>`;
+  const q = Object.entries(d.quotes), sq = Object.entries(d.sector_quotes || {});
+  document.getElementById("mkt-sub").textContent = d.quotes_updated
+    ? `${d.market_open ? "Market open" : "Market closed"} · prices ${timeAgo(d.quotes_updated)}` : "";
+  document.getElementById("quotes").innerHTML = q.length ? `
+    <div class="qtable">${qhead}${q.map(qrow).join("")}</div>
+    ${sq.length ? `<div class="section-label">S&amp;P 500 sectors</div><div class="qtable">${qhead}${sq.map(qrow).join("")}</div>` : ""}
+    <div class="note">YTD and 1Y include dividends. "—" means not enough price history yet.</div>`
+    : `<div class="empty">Quotes load on the next run.</div>`;
 
   // Breaking
   document.getElementById("breaking").innerHTML = d.breaking.length
