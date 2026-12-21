@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21T19:07:07Z",
- "market_open": true,
+ "market_open": false,
  "groups": {
   "Indexes (ETFs)": [
    "SPY",
@@ -973,10 +973,10 @@
    "low": 72.31,
    "prev_close": 72.11,
    "time": "2026-12-21T19:05:51Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 26.29,
+   "r1y": 30.3,
+   "r5y": 253.99,
+   "history_from": "2021-11-19"
   },
   "SLB": {
    "name": "SLB",
@@ -989,10 +989,10 @@
    "low": 44.8425,
    "prev_close": 44.82,
    "time": "2026-12-21T19:05:53Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 22.07,
+   "r1y": 23.04,
+   "r5y": 77.03,
+   "history_from": "2021-11-19"
   },
   "NEE": {
    "name": "NextEra Energy",
@@ -1005,10 +1005,10 @@
    "low": 81.495,
    "prev_close": 82.24,
    "time": "2026-12-21T19:06:22Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 5.53,
+   "r1y": 6.51,
+   "r5y": 3.81,
+   "history_from": "2021-11-19"
   },
   "SO": {
    "name": "Southern Co.",
@@ -1021,10 +1021,10 @@
    "low": 90.95,
    "prev_close": 91.78,
    "time": "2026-12-21T19:06:20Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 9.12,
+   "r1y": 11.58,
+   "r5y": 64.89,
+   "history_from": "2021-11-19"
   },
   "DUK": {
    "name": "Duke Energy",
@@ -1037,10 +1037,10 @@
    "low": 124.115,
    "prev_close": 125.48,
    "time": "2026-12-21T19:06:15Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 10.7,
+   "r1y": 12.28,
+   "r5y": 47.28,
+   "history_from": "2021-11-19"
   },
   "CEG": {
    "name": "Constellation Energy",
@@ -1053,10 +1053,10 @@
    "low": 276.5625,
    "prev_close": 273.67,
    "time": "2026-12-21T19:06:24Z",
-   "ytd": null,
-   "r1y": null,
+   "ytd": -19.68,
+   "r1y": -20.16,
    "r5y": null,
-   "history_from": null
+   "history_from": "2022-02-04"
   },
   "VST": {
    "name": "Vistra",
@@ -1069,10 +1069,10 @@
    "low": 144.2425,
    "prev_close": 139.86,
    "time": "2026-12-21T19:06:24Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": -7.46,
+   "r1y": -8.29,
+   "r5y": 656.9,
+   "history_from": "2021-11-19"
   },
   "PLD": {
    "name": "Prologis",
@@ -1085,10 +1085,10 @@
    "low": 127.9801,
    "prev_close": 128.86,
    "time": "2026-12-21T19:06:16Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 4.79,
+   "r1y": 5.15,
+   "r5y": -6.36,
+   "history_from": "2021-11-19"
   },
   "AMT": {
    "name": "American Tower",
@@ -1101,10 +1101,10 @@
    "low": 197.22,
    "prev_close": 198.26,
    "time": "2026-12-21T19:06:14Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 16.74,
+   "r1y": 20.03,
+   "r5y": -16.1,
+   "history_from": "2021-11-19"
   },
   "WELL": {
    "name": "Welltower",
@@ -1117,10 +1117,10 @@
    "low": 252.035,
    "prev_close": 253.47,
    "time": "2026-12-21T19:05:36Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 40.06,
+   "r1y": 39.76,
+   "r5y": 245.95,
+   "history_from": "2021-11-19"
   },
   "EQIX": {
    "name": "Equinix",
@@ -1133,10 +1133,10 @@
    "low": 1047.63,
    "prev_close": 1054.31,
    "time": "2026-12-21T19:06:22Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 40.16,
+   "r1y": 41.57,
+   "r5y": 41.57,
+   "history_from": "2021-11-19"
   },
   "SPG": {
    "name": "Simon Property",
@@ -1149,10 +1149,10 @@
    "low": 219.175,
    "prev_close": 221.65,
    "time": "2026-12-21T19:05:54Z",
-   "ytd": null,
-   "r1y": null,
-   "r5y": null,
-   "history_from": null
+   "ytd": 24.13,
+   "r1y": 24.25,
+   "r5y": 90.45,
+   "history_from": "2021-11-19"
   },
   "LIN": {
    "name": "Linde",
