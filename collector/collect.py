@@ -25,6 +25,7 @@ import time
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 import feedparser
@@ -188,13 +189,30 @@ def tag_and_score(article):
     return article
 
 
+TRACKING_PARAMS = ("utm_", "mod", "at_", "ref", "cmpid", "src", "taid", "__source")
+
+
+def normalize_link(link):
+    """Drop tracking tags (?mod=rss_markets_main, utm_source=..., #anchors) so the
+    same article listed in two feeds gets the same id."""
+    parts = urlsplit((link or "").strip())
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+             if not k.lower().startswith(TRACKING_PARAMS)]
+    return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path.rstrip("/") or "/",
+                       urlencode(query), ""))
+
+
+def article_id(link):
+    return hashlib.sha1(normalize_link(link).encode("utf-8")).hexdigest()[:16]
+
+
 def make_article(source, section, title, link, summary, published):
     link = (link or "").strip()
     title = clean(title, 300)
     if not link or not title:
         return None
     return {
-        "id": hashlib.sha1(link.encode("utf-8")).hexdigest()[:16],
+        "id": article_id(link),
         "source": source,
         "section": section,
         "title": title,
@@ -263,6 +281,8 @@ def fetch_finnhub_news():
 # --------------------------------------------------------------------------
 # Breaking-news detection
 # --------------------------------------------------------------------------
+
+STORY_MATCH = 0.20   # same-story threshold used when picking the WSJ top 3
 
 BREAKING_DEFAULTS = {
     "window_hours": 12,          # how far back to look for stories covered by several outlets
@@ -355,7 +375,10 @@ def mark_breaking(articles):
         single = any(m["published"] >= fresh and base_score(m) >= cfg["single_source_min_score"] for m in members)
         if multi or forced or single:
             members.sort(key=lambda m: m["published"])
-            lead = max(members, key=lambda m: (m["source"] == "WSJ", m["score"]))
+            # WSJ has its own panel, so lead with the first other outlet to report it
+            # (WSJ only leads when nobody else has the story).
+            others = [m for m in members if m["source"] != "WSJ"]
+            lead = others[0] if others else members[0]
             for m in members:
                 m["breaking"] = True
                 m["cluster"] = lead["id"]
@@ -381,8 +404,14 @@ def collect_news():
     by_day = {d: read_json(DATA / "articles" / f"{d}.json", {"date": d, "articles": []}) for d in days}
     known = {}
     for d, doc in by_day.items():
+        kept = []
         for a in doc["articles"]:
+            a["id"] = article_id(a["link"])          # re-key older saves with the cleaned-up link
+            if a["id"] in known:
+                continue                             # duplicate saved under an old id: drop it
             known[a["id"]] = a
+            kept.append(a)
+        doc["articles"] = kept
 
     oldest = now_utc() - timedelta(days=KEEP_DAYS_LOOKBACK)
     added = 0
@@ -686,14 +715,30 @@ def collect_calendar():
 # Dashboard summary (one small file the home page loads)
 # --------------------------------------------------------------------------
 
+def distinct_stories(candidates, n):
+    """Take the best n articles, skipping any that cover the same story as one already picked."""
+    vecs = _story_vectors(candidates) if candidates else {}
+    picked = []
+    for a in candidates:
+        if any(a.get("cluster") and a.get("cluster") == p.get("cluster") for p in picked):
+            continue
+        if any(_cosine(vecs[a["id"]], vecs[p["id"]]) >= STORY_MATCH for p in picked):
+            continue
+        picked.append(a)
+        if len(picked) == n:
+            break
+    return picked
+
+
 def build_latest(articles):
     now = now_utc()
     day_ago = iso(now - timedelta(hours=24))
 
     wsj = [a for a in articles if a["source"] == "WSJ" and a["published"] >= day_ago]
     wsj.sort(key=lambda a: (a["score"], a["published"]), reverse=True)
+    wsj = distinct_stories(wsj, 3)
 
-    seen, breaking = set(), []
+    seen, breaking, candidates = set(), [], []
     flagged = [a for a in articles if a.get("breaking") and a["published"] >= day_ago]
     if len({a["cluster"] for a in flagged}) < 4:      # quiet day (weekends): look back 48 hours
         two_days = iso(now - timedelta(hours=48))
@@ -703,9 +748,18 @@ def build_latest(articles):
             continue
         seen.add(a["cluster"])
         lead = next((x for x in articles if x["id"] == a["cluster"]), a)
-        breaking.append({**lead, "covered_by": a.get("covered_by", [lead["source"]])})
+        candidates.append({**lead, "covered_by": a.get("covered_by", [lead["source"]])})
+    per_source = {}
+    for item in candidates:
+        if per_source.get(item["source"], 0) >= 2:
+            continue
+        per_source[item["source"]] = per_source.get(item["source"], 0) + 1
+        breaking.append(item)
         if len(breaking) >= 8:
             break
+    if len(breaking) < 6:        # not enough variety: fill up with the remaining stories
+        breaking += [c for c in candidates if c not in breaking][:6 - len(breaking)]
+        breaking.sort(key=lambda a: a["published"], reverse=True)
 
     econ, seen_econ = [], set()
     for a in read_json(DATA / "econ_articles.json", {"articles": []})["articles"]:
