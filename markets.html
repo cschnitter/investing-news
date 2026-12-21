@@ -27,17 +27,13 @@
 
   <div class="spread" style="padding-top: 22px">
     <section class="main">
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
-        <div class="chips" id="tabs" role="group" aria-label="Watchlists"></div>
-        <button id="new-wl" style="border-style: dashed; color: var(--muted)">+ New watchlist</button>
-      </div>
+      <div class="chips" id="tabs" role="group" aria-label="Watchlists"></div>
       <div id="table"></div>
-      <div class="note">Returns include dividends. “—” means not enough history yet (new listings, or history still downloading). To track another ticker, add it to <code>ticker_groups</code> in config.json.</div>
+      <div class="note">Returns include dividends. “—” means not enough history yet (new listings, or history still downloading).</div>
     </section>
     <aside class="side">
       <div class="sticky-col">
         <div class="card" id="detail"><div class="empty">Click a ticker to see its details.</div></div>
-        <div class="card" id="wl-manage" style="display:none"></div>
       </div>
     </aside>
   </div>
@@ -45,14 +41,6 @@
 
 <script>
 renderHeader("markets.html");
-
-const WL_KEY = "marketbrief_watchlists";
-function getWatchlists() {
-  try { return JSON.parse(localStorage.getItem(WL_KEY)) || {}; } catch (e) { return {}; }
-}
-function saveWatchlists(w) {
-  try { localStorage.setItem(WL_KEY, JSON.stringify(w)); } catch (e) { alert("Your browser blocked saving watchlists."); }
-}
 
 let Q = { quotes: {}, groups: {} }, ECON = { market_series: [] };
 let tab = "All", selected = null, idxRange = "1y", idxId = "SP500";
@@ -79,13 +67,6 @@ async function init() {
   rangeButtons(document.getElementById("idx-range"), ["1m", "6m", "1y", "5y", "10y"], idxRange, r => { idxRange = r; drawIndex(); });
   drawIndex();
 
-  document.getElementById("new-wl").onclick = () => {
-    const name = (prompt("Name your watchlist:") || "").trim();
-    if (!name) return;
-    const w = getWatchlists();
-    if (!w[name]) w[name] = [];
-    saveWatchlists(w); tab = name; drawTabs(); drawTable();
-  };
   drawTabs(); drawTable();
   const first = Object.keys(Q.quotes)[0];
   if (first) select(first);
@@ -109,17 +90,18 @@ async function drawIndex() {
   lineChart(document.getElementById("idx-chart"), pts, { label: s.name, xTicks: { "1m": 1, "6m": 3 }[idxRange] || 5, range: idxRange, fill: true });
 }
 
+// Watchlists come only from "watchlists" in config.json (passed along in quotes.json).
+function siteLists() { return Q.watchlists || {}; }
+
 function drawTabs() {
-  const w = getWatchlists();
-  const names = ["All", ...Object.keys(w)];
+  const names = ["All", ...Object.keys(siteLists())];
   if (!names.includes(tab)) tab = "All";
   const el = document.getElementById("tabs");
-  el.innerHTML = names.map(n => `<button data-t="${esc(n)}" class="${n === tab ? "on" : ""}">${esc(n)}</button>`).join("");
+  el.innerHTML = names.length > 1 ? names.map(n => `<button data-t="${esc(n)}" class="${n === tab ? "on" : ""}">${esc(n)}</button>`).join("") : "";
   el.onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     tab = b.dataset.t; drawTabs(); drawTable();
   };
-  drawManager();
 }
 
 const HEAD = `<colgroup><col style="width:68px"><col><col style="width:84px"><col span="4" style="width:72px"></colgroup>
@@ -143,42 +125,15 @@ function drawTable() {
     el.innerHTML = Object.entries(Q.groups || {}).map(([g, syms]) =>
       `<h2 class="group-title">${esc(g)}</h2><div class="scroll-x"><table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table></div>`).join("");
   } else {
-    const syms = getWatchlists()[tab] || [];
+    const syms = siteLists()[tab] || [];
     el.innerHTML = syms.length
       ? `<h2 class="group-title">${esc(tab)}</h2><div class="scroll-x"><table class="data quotes">${HEAD}<tbody>${rowsHTML(syms)}</tbody></table></div>`
-      : `<div class="empty">This watchlist is empty. Add tickers in the box on the right.</div>`;
+      : `<div class="empty">This watchlist is empty.</div>`;
   }
   el.querySelectorAll("tbody tr").forEach(tr => {
     tr.onclick = () => select(tr.dataset.s);
     tr.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(tr.dataset.s); } };
   });
-}
-
-function drawManager() {
-  const box = document.getElementById("wl-manage");
-  if (tab === "All") { box.style.display = "none"; return; }
-  const w = getWatchlists(), list = w[tab] || [];
-  const options = Object.keys(Q.quotes).filter(s => !list.includes(s)).sort()
-    .map(s => `<option value="${esc(s)}">${esc(s)} — ${esc(Q.quotes[s].name)}</option>`).join("");
-  box.style.display = "";
-  box.innerHTML = `
-    <div class="kicker">Watchlist</div>
-    <h2 style="font-size: 24px; margin: 4px 0 10px">${esc(tab)}</h2>
-    <div style="display: flex; gap: 8px; margin-bottom: 10px"><select id="wl-add" aria-label="Ticker to add" style="flex: 1; min-width: 0">${options}</select><button id="wl-add-btn" style="background: var(--ink); color: var(--bg)">Add</button></div>
-    <div>${list.map(s => `<span class="release-pill">${esc(s)}<button class="x" data-rm="${esc(s)}" aria-label="Remove ${esc(s)}">×</button></span>`).join("") || `<span class="flat">No tickers yet.</span>`}</div>
-    <div class="note">Watchlists are saved in this browser only.</div>
-    <button id="wl-del" style="margin-top: 10px">Delete watchlist</button>`;
-  box.querySelector("#wl-add-btn").onclick = () => {
-    const s = box.querySelector("#wl-add").value; if (!s) return;
-    const w2 = getWatchlists(); (w2[tab] = w2[tab] || []).push(s); saveWatchlists(w2); drawManager(); drawTable();
-  };
-  box.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => {
-    const w2 = getWatchlists(); w2[tab] = (w2[tab] || []).filter(s => s !== b.dataset.rm); saveWatchlists(w2); drawManager(); drawTable();
-  });
-  box.querySelector("#wl-del").onclick = () => {
-    if (!confirm(`Delete the watchlist “${tab}”?`)) return;
-    const w2 = getWatchlists(); delete w2[tab]; saveWatchlists(w2); tab = "All"; drawTabs(); drawTable();
-  };
 }
 
 let detailRange = "1y";
