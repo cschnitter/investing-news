@@ -72,59 +72,83 @@ function chgHTML(change, pct) {
 }
 
 // A % return with arrow + color; "—" when there isn't enough history (e.g. a new listing).
-function pctHTML(v, title = "", note = "") {
+function pctHTML(v, title = "") {
   if (v === null || v === undefined || isNaN(v)) return `<span class="pct flat" title="${esc(title || "Not enough price history yet")}">—</span>`;
-  const mark = note ? `<sup class="ipo" title="${esc(note)}">IPO</sup>` : "";
-  return `<span class="pct ${dirClass(v)}"${note ? ` title="${esc(note)}"` : ""}>${arrow(v)} ${v > 0 ? "+" : ""}${fmtNum(v, Math.abs(v) >= 100 ? 0 : 1)}%${mark}</span>`;
+  const digits = Math.abs(v) >= 100 ? 0 : 1;
+  const shown = Number(v.toFixed(digits)) || 0;        // -0.04 shows as a flat 0.0%, not "▼ -0.0%"
+  return `<span class="pct ${dirClass(shown)}">${arrow(shown)} ${shown > 0 ? "+" : ""}${fmtNum(shown, digits)}%</span>`;
 }
 
+function whenText(a, showDate) {
+  const d = new Date(a.published).toLocaleDateString("en-CA", { timeZone: TZ });
+  return showDate ? `${fmtDateShort(d)}, ${fmtTime(a.published)}` : `${fmtTime(a.published)} · ${timeAgo(a.published)}`;
+}
+
+function alsoText(a) {
+  const others = (a.covered_by || []).filter(s => s !== a.source);
+  return others.length ? `Also covered by ${esc(others.join(", "))}` : "";
+}
+
+function topicText(a) {
+  return (a.topics || []).map(t => esc(TOPIC_LABELS[t] || t)).join(", ");
+}
+
+// A story in the archive / grid style: kicker (section + time), headline, summary, metadata.
 function articleHTML(a, opts = {}) {
-  const topics = (a.topics || []).map(t => `<span class="chip">${esc(TOPIC_LABELS[t] || t)}</span>`).join(" ");
-  const covered = a.covered_by && a.covered_by.length > 1
-    ? `<span>Also covered by ${esc(a.covered_by.filter(s => s !== a.source).join(", "))}</span>` : "";
-  const when = opts.showDate ? `${fmtDateShort(new Date(a.published).toLocaleDateString("en-CA", { timeZone: TZ }))}, ${fmtTime(a.published)}` : `${fmtTime(a.published)} · ${timeAgo(a.published)}`;
-  const section = a.section && a.source === "WSJ" ? ` · ${esc(a.section)}` : "";
+  const kicker = a.source === "WSJ" ? (a.section || "WSJ") : a.source;
+  const meta = [alsoText(a), opts.topics !== false ? topicText(a) : ""].filter(Boolean).join(" · ");
   return `
     <article class="article">
-      ${opts.rank ? `<div class="rank">${opts.rank}</div>` : ""}
-      <div class="body">
-        <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
-        ${opts.summary !== false && a.summary ? `<p>${esc(a.summary)}</p>` : ""}
-        <div class="meta">
-          ${opts.breaking ? `<span class="tag-breaking">Breaking</span>` : ""}
-          <span class="src">${esc(a.source)}${section}</span>
-          <span>${when}</span>
-          ${covered}
-          ${opts.topics !== false ? topics : ""}
-        </div>
-      </div>
+      <div class="kick"><span>${esc(kicker)}</span><span>${whenText(a, opts.showDate)}</span></div>
+      <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
+      ${opts.summary !== false && a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+      ${meta ? `<div class="meta">${meta}</div>` : ""}
     </article>`;
 }
 
-function renderHeader(active) {
-  const links = [
-    ["index.html", "Dashboard"], ["wsj.html", "WSJ"], ["breaking.html", "Breaking News"],
-    ["markets.html", "Markets"], ["economy.html", "Economy"],
-  ];
-  document.body.insertAdjacentHTML("afterbegin", `
-    <header class="site-header"><div class="inner">
-      <a class="brand" href="index.html">Market Brief</a>
-      <nav class="nav">${links.map(([h, t]) => `<a href="${h}" class="${h === active ? "active" : ""}">${t}</a>`).join("")}</nav>
-      <div class="header-meta" id="header-meta"></div>
-    </div></header>`);
+// A short wire item: "1:58 P.M. · CNBC", headline, who else has it.
+function wireHTML(a, opts = {}) {
+  const t = opts.date
+    ? new Date(a.published).toLocaleDateString("en-US", { timeZone: TZ, month: "short", day: "numeric" }).toUpperCase()
+    : fmtTime(a.published).toUpperCase().replace("AM", "A.M.").replace("PM", "P.M.");
+  const also = alsoText(a);
+  return `
+    <div class="wire-item">
+      <div class="when">${t} · ${esc(a.source)}</div>
+      <div class="hed"><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></div>
+      ${also ? `<div class="also">${also}</div>` : ""}
+    </div>`;
+}
+
+const NAV = [["index.html", "Front page"], ["wsj.html", "WSJ"], ["breaking.html", "Breaking"], ["markets.html", "Markets"], ["economy.html", "Economy"]];
+
+function longDate() {
+  return new Date().toLocaleDateString("en-US", { timeZone: TZ, weekday: "long", month: "long", day: "numeric", year: "numeric" });
+}
+
+// opts.front = true draws the big front-page nameplate; other pages get a slim one.
+function renderHeader(active, opts = {}) {
+  const nav = `<nav class="nav" aria-label="Sections">${NAV.map(([h, t]) => `<a href="${h}" class="${h === active ? "active" : ""}"${h === active ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav>`;
+  const html = opts.front ? `
+    <header class="masthead-bar">
+      <div class="topline"><span>${longDate()}</span>${nav}<span class="meta-right" id="header-meta"></span></div>
+      <div class="nameplate"><h1>Market Brief</h1><div class="tagline">The day's markets, money and the world — before the closing bell</div></div>
+      <div class="strip" id="strip"></div>
+    </header>` : `
+    <header class="masthead-bar">
+      <div class="slim"><a class="brand" href="index.html">Market Brief</a><div class="topline">${nav}</div><span class="topline meta-right" id="header-meta"></span></div>
+    </header>`;
+  document.body.insertAdjacentHTML("afterbegin", html);
   loadJSON("data/meta.json").then(meta => {
     const el = document.getElementById("header-meta");
-    if (!meta || !meta.last_run) {
-      el.textContent = "No data yet — run the collector";
-      return;
-    }
-    el.textContent = `Updated ${timeAgo(meta.last_run)}`;
-    el.title = new Date(meta.last_run).toLocaleString("en-US", { timeZone: TZ }) + " ET";
+    if (!meta || !meta.last_run) { el.textContent = "No data yet — run the collector"; return; }
+    const t = new Date(meta.last_run).toLocaleTimeString("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" });
+    el.textContent = opts.front ? `Updated ${t} ET` : `${longDate()} · Updated ${t} ET`;
+    el.title = timeAgo(meta.last_run);
   });
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="site-footer">
-      Headlines link to the original publishers. Market data from Finnhub (may be delayed); economic data from FRED, Federal Reserve Bank of St. Louis.
-      Not investment advice.
+      Headlines link to the original publishers. Market data from Finnhub and Tiingo (may be delayed); economic data from FRED, Federal Reserve Bank of St. Louis. Not investment advice.
     </footer>`);
 }
 
@@ -146,7 +170,13 @@ function filterRange(points, range) {
 function xAxis(points, opts, text2, grid) {
   const n = opts.xTicks;
   const withDay = ["1m", "3m", "6m"].includes(opts.range);
-  const label = l => !l ? "" : withDay ? fmtDateShort(l) : fmtDateShort(l).replace(/^(\w+) \d+, /, "$1 ");
+  // opts.compact (small charts): "Nov 21" or "Nov '26" so four dates fit side by side
+  const label = l => {
+    if (!l) return "";
+    const full = fmtDateShort(l);                       // "Nov 21, 2026"
+    if (opts.compact) return withDay ? full.replace(/, \d{4}$/, "") : full.replace(/^(\w+) \d+, \d{2}(\d{2})$/, "$1 \u2019$2");
+    return withDay ? full : full.replace(/^(\w+) \d+, /, "$1 ");
+  };
   const axis = {
     grid: { display: false }, border: { color: grid },
     ticks: { color: text2, maxRotation: 0, callback: function (v) { return label(this.getLabelForValue(v)); } },
@@ -183,8 +213,13 @@ function evenSpacing(points) {
 function lineChart(canvas, points, opts = {}) {
   if (canvas._chart) canvas._chart.destroy();
   points = evenSpacing(points);
-  const text2 = cssVar("--text-2"), grid = cssVar("--border"), series = cssVar("--series");
+  const text2 = cssVar("--muted"), grid = cssVar("--rule"), series = cssVar("--chart-line");
   const unit = opts.unit || "";
+  Chart.defaults.font.family = cssVar("--sans") || "Inter, sans-serif";
+  const extra = opts.target === undefined ? [] : [{
+    label: opts.targetLabel || "Target", data: points.map(() => opts.target),
+    borderColor: cssVar("--accent"), borderWidth: 1.5, borderDash: [5, 5], pointRadius: 0, pointHoverRadius: 0, fill: false,
+  }];
   canvas._chart = new Chart(canvas, {
     type: "line",
     data: {
@@ -193,9 +228,9 @@ function lineChart(canvas, points, opts = {}) {
         label: opts.label || "",
         data: points.map(p => p[1]),
         borderColor: series, borderWidth: 2, pointRadius: 0, pointHoverRadius: 5,
-        pointHoverBackgroundColor: series, pointHoverBorderColor: cssVar("--surface"), pointHoverBorderWidth: 2,
-        tension: 0, fill: false, stepped: !!opts.stepped,
-      }],
+        pointHoverBackgroundColor: series, pointHoverBorderColor: cssVar("--bg"), pointHoverBorderWidth: 2,
+        tension: 0, fill: opts.fill ? "start" : false, backgroundColor: cssVar("--chart-fill"), stepped: !!opts.stepped,
+      }, ...extra],
     },
     options: {
       responsive: true, maintainAspectRatio: false, animation: false,
@@ -203,7 +238,8 @@ function lineChart(canvas, points, opts = {}) {
       plugins: {
         legend: { display: false },
         tooltip: {
-          displayColors: false,
+          displayColors: false, backgroundColor: "#161616", cornerRadius: 0,
+          filter: item => item.datasetIndex === 0,
           callbacks: {
             title: items => fmtDateShort(items[0].label),
             label: item => (opts.label ? opts.label + ": " : "") + fmtValue(item.parsed.y, unit === "K" ? "" : unit),
