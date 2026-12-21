@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T15:55:35Z",
+ "generated": "2026-12-21T17:41:15Z",
  "wsj_top": [
   {
-   "id": "01c81d643aec1722",
+   "id": "efb09d2726a72d36",
    "source": "WSJ",
    "section": "Markets",
    "title": "Opinion | A Federal Reserve for Main Street",
@@ -22,27 +22,7 @@
    ]
   },
   {
-   "id": "09efc98268bd1a26",
-   "source": "WSJ",
-   "section": "U.S. News",
-   "title": "Opinion | A Federal Reserve for Main Street",
-   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
-   "published": "2026-12-20T21:44:00Z",
-   "topics": [
-    "markets",
-    "economy"
-   ],
-   "score": 9.5,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": [
-    "Fed / FOMC"
-   ]
-  },
-  {
-   "id": "ef3f9bfab8ec68f6",
+   "id": "e91e39f82093f9f4",
    "source": "WSJ",
    "section": "Markets",
    "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
@@ -57,96 +37,112 @@
    "score": 7,
    "covered_by": null,
    "releases": []
+  },
+  {
+   "id": "b0091e38d4da6886",
+   "source": "WSJ",
+   "section": "World",
+   "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+   "summary": "Nvidia will need a sign-off from the European Commission to close the transaction, the EU’s executive arm said Monday.",
+   "link": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_worldnews",
+   "published": "2026-12-21T13:36:00Z",
+   "topics": [
+    "geopolitics",
+    "corporate"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
   }
  ],
  "breaking": [
   {
-   "id": "73445bfbeb5e0ce0",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
-   "summary": "U.S. Treasury yields were higher compared to Friday’s settle. BMO’s rates strategy team said the beginning of 2027 will likely be defined by the typical bearish seasonals.",
-   "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
-   "published": "2026-12-21T15:32:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 4.0,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "a78f55838fb39199",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Nasdaq Leads the Way as Stocks Extend Winning Streak",
-   "summary": "U.S. stocks appear to be in Santa Claus rally mode at the start of the holiday-shortened week, with tech leading the way.",
-   "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
-   "published": "2026-12-21T14:51:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 4,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "932fe3d4f414bcde",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
-   "summary": "The deal could help expand bank’s auto-loan business, which has recently grown faster than its larger credit-card business.",
-   "link": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-21T13:30:00Z",
-   "topics": [
-    "corporate"
-   ],
-   "score": 3,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "2e2c05255ad81674",
+   "id": "61edfb8c4c283d3b",
    "source": "CNBC",
-   "section": "World",
-   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-   "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
-   "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-   "published": "2026-12-21T12:28:47Z",
+   "section": "Top News",
+   "title": "Treasury yields rise as holiday-shortened week begins",
+   "summary": "U.S. Treasury yields were slightly higher on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "published": "2026-12-21T14:05:11Z",
    "topics": [
-    "politics",
-    "geopolitics"
+    "markets",
+    "economy"
    ],
-   "score": 5,
+   "score": 7.5,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "e99fed5505833cce",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
+   "summary": "US lender Capital One to buy Cars.com in $993 million auto-finance push Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+   "published": "2026-12-21T14:04:47Z",
+   "topics": [],
+   "score": 0,
+   "covered_by": [
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "fc714c13eb837d8e",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "summary": "Futures are in the green, looking to extend last week's three-day winning streak.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "published": "2026-12-21T13:53:03Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 2,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "5e44d2bec8fd6553",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+   "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "published": "2026-12-21T11:24:40Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 2,
    "covered_by": [
     "BBC",
     "CNBC",
+    "MarketWatch",
     "Reuters"
    ],
    "releases": []
   },
   {
-   "id": "ca068284913a857f",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
-   "summary": "Oil rose in early Asian trade amid concerns over supply disruptions in the Middle East",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
-   "published": "2026-12-21T01:19:00Z",
+   "id": "22403f059cc7ccde",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks - Reuters",
+   "summary": "Oil prices rise on supply worries stoked by Middle East attacks Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "published": "2026-12-21T01:31:14Z",
    "topics": [
     "markets",
     "geopolitics"
    ],
-   "score": 6,
+   "score": 5,
    "covered_by": [
     "Reuters",
     "WSJ"
@@ -154,7 +150,7 @@
    "releases": []
   },
   {
-   "id": "01c81d643aec1722",
+   "id": "efb09d2726a72d36",
    "source": "WSJ",
    "section": "Markets",
    "title": "Opinion | A Federal Reserve for Main Street",
@@ -172,44 +168,6 @@
    "releases": [
     "Fed / FOMC"
    ]
-  },
-  {
-   "id": "28119c2205e3b060",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
-   "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-   "published": "2026-12-20T19:42:20Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "a498d88d8ceec706",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "A last-ditch effort by the Senate to approve a $1.1 trillion defense policy legislation failed as lawmakers leave Washington, D.C., for Christmas",
-   "summary": "A last-ditch Senate effort to approve $1.1 trillion defense-policy legislation failed as lawmakers leave Washington for the holidays.",
-   "link": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-20T16:45:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 4,
-   "covered_by": [
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
@@ -229,24 +187,24 @@
    "covered_by": null
   },
   {
-   "id": "09efc98268bd1a26",
+   "id": "efb09d2726a72d36",
    "source": "WSJ",
-   "section": "U.S. News",
+   "section": "Markets",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 9.5,
+   "score": 10.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "eecbdec32a2fc62e",
+   "id": "16ee05d610859e13",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
@@ -258,6 +216,21 @@
    ],
    "score": 4,
    "cluster": "eecbdec32a2fc62e",
+   "covered_by": null
+  },
+  {
+   "id": "cbb8ba398accfa4f",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 7,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -276,22 +249,7 @@
    "covered_by": null
   },
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 6,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
-   "id": "b0eb5212d85f13ab",
+   "id": "278245b6ff7f4591",
    "source": "WSJ",
    "section": "Economy",
    "title": "Canada Retail Sales Expected to Ease Again After 1% Drop in October",
@@ -396,100 +354,100 @@
   "SPY": {
    "name": "S&P 500",
    "group": "Indexes (ETFs)",
-   "price": 732.41,
-   "change": 5.02,
-   "pct": 0.6901,
+   "price": 730.71,
+   "change": 3.32,
+   "pct": 0.4564,
    "open": 730.565,
    "high": 733.445,
-   "low": 728.71,
+   "low": 728.35,
    "prev_close": 727.39,
-   "time": "2026-12-21T15:54:30Z"
+   "time": "2026-12-21T17:40:27Z"
   },
   "QQQ": {
    "name": "Nasdaq 100",
    "group": "Indexes (ETFs)",
-   "price": 676.51,
-   "change": -1.39,
-   "pct": -0.205,
+   "price": 676.26,
+   "change": -1.64,
+   "pct": -0.2419,
    "open": 680.2275,
    "high": 681.6039,
    "low": 672.93,
    "prev_close": 677.9,
-   "time": "2026-12-21T15:54:30Z"
+   "time": "2026-12-21T17:40:27Z"
   },
   "DIA": {
    "name": "Dow 30",
    "group": "Indexes (ETFs)",
-   "price": 497.9,
-   "change": 2.56,
-   "pct": 0.5168,
+   "price": 497.13,
+   "change": 1.79,
+   "pct": 0.3614,
    "open": 496.16,
-   "high": 498,
-   "low": 495.82,
+   "high": 498.572,
+   "low": 495.8,
    "prev_close": 495.34,
-   "time": "2026-12-21T15:54:23Z"
+   "time": "2026-12-21T17:40:09Z"
   },
   "IWM": {
    "name": "Russell 2000",
    "group": "Indexes (ETFs)",
-   "price": 267.14,
-   "change": 0.33,
-   "pct": 0.1237,
+   "price": 267.34,
+   "change": 0.53,
+   "pct": 0.1986,
    "open": 267.3375,
    "high": 268.345,
    "low": 265.825,
    "prev_close": 266.81,
-   "time": "2026-12-21T15:54:28Z"
+   "time": "2026-12-21T17:40:26Z"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
    "group": "Rates & Commodities",
-   "price": 79.88,
-   "change": -0.46,
-   "pct": -0.5726,
+   "price": 80.04,
+   "change": -0.3,
+   "pct": -0.3734,
    "open": 80.075,
    "high": 80.08500000000001,
    "low": 79.81,
    "prev_close": 80.34,
-   "time": "2026-12-21T15:54:31Z"
+   "time": "2026-12-21T17:40:14Z"
   },
   "GLD": {
    "name": "Gold",
    "group": "Rates & Commodities",
-   "price": 332.17,
-   "change": -1.82,
-   "pct": -0.5449,
+   "price": 331.94,
+   "change": -2.05,
+   "pct": -0.6138,
    "open": 333.0675,
    "high": 333.0675,
    "low": 330.8301,
    "prev_close": 333.99,
-   "time": "2026-12-21T15:54:29Z"
+   "time": "2026-12-21T17:40:25Z"
   },
   "USO": {
    "name": "Oil",
    "group": "Rates & Commodities",
-   "price": 137.36,
-   "change": 0.74,
-   "pct": 0.5416,
+   "price": 137.28,
+   "change": 0.66,
+   "pct": 0.4831,
    "open": 136.79,
    "high": 138.4,
-   "low": 136.79,
+   "low": 136.64,
    "prev_close": 136.62,
-   "time": "2026-12-21T15:54:25Z"
+   "time": "2026-12-21T17:40:16Z"
   },
   "UUP": {
    "name": "US Dollar",
    "group": "Rates & Commodities",
-   "price": 29.68,
-   "change": -0.81,
-   "pct": -2.6566,
+   "price": 29.7,
+   "change": -0.79,
+   "pct": -2.591,
    "open": 29.7825,
    "high": 29.7825,
    "low": 29.64,
    "prev_close": 30.49,
-   "time": "2026-12-21T15:54:09Z"
+   "time": "2026-12-21T17:40:44Z"
   }
  },
- "quotes_updated": "2026-12-21T15:55:12Z",
+ "quotes_updated": "2026-12-21T17:41:15Z",
  "market_open": true
 }
