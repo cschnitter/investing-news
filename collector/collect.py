@@ -38,6 +38,7 @@ TZ = ZoneInfo(CONFIG.get("timezone", "America/New_York"))
 
 FINNHUB_KEY = os.environ.get("FINNHUB_API_KEY", "").strip()
 FRED_KEY = os.environ.get("FRED_API_KEY", "").strip()
+TIINGO_KEY = os.environ.get("TIINGO_API_KEY", "").strip()
 
 KEEP_DAYS_LOOKBACK = 3          # ignore feed items older than this
 ECON_ARTICLE_DAYS = 60          # rolling window for economic-release articles
@@ -572,7 +573,8 @@ def collect_quotes(force=False):
     doc = {
         "updated": iso(now_utc()),
         "market_open": market_session_active(),
-        "groups": {g: list(t.keys()) for g, t in CONFIG["ticker_groups"].items()},
+        "groups": {g: list(t.keys()) for g, t in CONFIG["ticker_groups"].items()
+                   if g not in CONFIG.get("markets_page_hidden_groups", [])},
         "dashboard": CONFIG["dashboard_tickers"],
         "unavailable": unavailable,
         "quotes": quotes,
@@ -581,6 +583,172 @@ def collect_quotes(force=False):
     write_json(DATA / "quotes_history.json", history, compact=True)
     return doc
 
+
+
+# --------------------------------------------------------------------------
+# Price history + returns (Tiingo end-of-day data)
+# --------------------------------------------------------------------------
+# Finnhub's free plan has no price history, so YTD / 1Y / 5Y returns and the
+# ticker charts come from Tiingo's free end-of-day API (50 requests/hour,
+# 1,000/day). The first time, each ticker's ~5 years of history is downloaded,
+# a few tickers per run; after that each ticker gets one small update a day.
+
+HISTORY = DATA / "history"
+TIINGO_PER_RUN = 12          # 4 runs an hour x 12 = 48, under Tiingo's 50/hour
+TIINGO_PER_RUN_FORCED = 45
+DAILY_DETAIL_DAYS = 400      # keep daily closes for ~13 months, weekly closes before that
+
+
+def tiingo_symbol(sym):
+    return sym.replace(".", "-").lower()      # BRK.B -> brk-b
+
+
+def compress_points(points):
+    """Daily closes for the last ~13 months, one close per week before that (keeps files small)."""
+    cutoff = (now_utc() - timedelta(days=DAILY_DETAIL_DAYS)).strftime("%Y-%m-%d")
+    old, recent = [p for p in points if p[0] < cutoff], [p for p in points if p[0] >= cutoff]
+    weekly = {}
+    for d, v in old:
+        y, w, _ = datetime.strptime(d, "%Y-%m-%d").isocalendar()
+        weekly[(y, w)] = (d, v)                   # last close of each week wins
+    return sorted(weekly.values()) + recent
+
+
+def fetch_tiingo(sym, start):
+    try:
+        r = session.get(f"https://api.tiingo.com/tiingo/daily/{tiingo_symbol(sym)}/prices",
+                        params={"startDate": start},
+                        headers={"Authorization": f"Token {TIINGO_KEY}", "Content-Type": "application/json"},
+                        timeout=30)
+    except requests.RequestException as e:
+        err(f"Tiingo failed for {sym} ({e.__class__.__name__})")
+        return None, "error"
+    if r.status_code == 429 or "rate limit" in r.text[:300].lower():
+        return None, "rate_limited"
+    if r.status_code == 404:
+        return None, "not_found"
+    if r.status_code in (401, 403):
+        err("Tiingo rejected the API key - check the TIINGO_API_KEY secret")
+        return None, "auth"
+    try:
+        r.raise_for_status()
+        rows = r.json()
+    except (requests.RequestException, ValueError) as e:
+        err(f"Tiingo failed for {sym} ({e.__class__.__name__})")
+        return None, "error"
+    return (rows if isinstance(rows, list) else []), "ok"
+
+
+def collect_history(force=False):
+    if not TIINGO_KEY:
+        err("TIINGO_API_KEY not set - skipping YTD/1Y/5Y returns and ticker charts")
+        return
+    state = read_json(HISTORY / "_state.json", {})
+    now_et = now_utc().astimezone(TZ)
+    today = now_et.strftime("%Y-%m-%d")
+    after_close = now_et.hour * 60 + now_et.minute >= 18 * 60 + 30   # Tiingo posts closes by early evening
+
+    def needs_update(sym):
+        st = state.get(sym)
+        if not st:
+            return True                                   # never downloaded
+        if st.get("missing"):
+            return st.get("checked", "") < (now_et - timedelta(days=7)).strftime("%Y-%m-%d")
+        if st.get("checked") == today:
+            return False
+        yesterday = (now_et - timedelta(days=1)).strftime("%Y-%m-%d")
+        return after_close or st.get("checked", "") < yesterday
+
+    syms = list(all_tickers().keys())
+    todo = sorted((s for s in syms if needs_update(s)),
+                  key=lambda s: (s in state, state.get(s, {}).get("checked", "")))
+    limit = TIINGO_PER_RUN_FORCED if force else TIINGO_PER_RUN
+    if not todo:
+        log("History: up to date")
+        return
+    log(f"History: updating {min(len(todo), limit)} of {len(todo)} tickers that need it")
+
+    five_years_ago = (now_et - timedelta(days=5 * 366 + 30)).strftime("%Y-%m-%d")
+    for sym in todo[:limit]:
+        path = HISTORY / f"{sym}.json"
+        doc = read_json(path, {"symbol": sym, "points": []})
+        pts = doc.get("points", [])
+        # Fetch only new days, unless it's the first download or a weekly full refresh
+        # (dividends and splits change all past adjusted prices).
+        full = not pts or state.get(sym, {}).get("full", "") < (now_et - timedelta(days=7)).strftime("%Y-%m-%d")
+        start = five_years_ago if full else pts[-1][0]
+        rows, status = fetch_tiingo(sym, start)
+        if status == "rate_limited":
+            log("  Tiingo hourly limit reached; will continue next run")
+            break
+        if status == "auth":
+            break
+        if status == "not_found":
+            err(f"Tiingo has no history for {sym}")
+            state[sym] = {"checked": today, "missing": True}
+            continue
+        if rows is None:
+            continue
+        new = [(row["date"][:10], round(float(row.get("adjClose") or row["close"]), 4)) for row in rows
+               if row.get("close") is not None]
+        # any dividend/split in the new rows shifts older adjusted prices: redo a full download next run
+        adjusted = any((row.get("divCash") or 0) > 0 or (row.get("splitFactor") or 1) != 1 for row in rows)
+        if full:
+            merged = dict(new)
+        else:
+            merged = dict((d, v) for d, v in pts)
+            merged.update(new)
+        points = compress_points(sorted(merged.items()))
+        if points:
+            write_json(path, {"symbol": sym, "points": [list(p) for p in points]}, compact=True)
+        st = {"checked": today, "first": points[0][0] if points else None,
+              "full": today if full else state.get(sym, {}).get("full", today)}
+        if adjusted and not full:
+            st["full"] = ""          # force a full refresh next time
+        state[sym] = st
+        time.sleep(0.5)
+    write_json(HISTORY / "_state.json", state)
+
+
+def price_on_or_before(points, target):
+    """Last close on or before the target date (points are sorted [date, price])."""
+    best = None
+    for d, v in points:
+        if d > target:
+            break
+        best = (d, v)
+    return best
+
+
+def pct_return(points, price, target, max_gap_days=10):
+    if not points or not price:
+        return None
+    hit = price_on_or_before(points, target)
+    if not hit:
+        return None                                   # history doesn't go back that far (new listing)
+    gap = (datetime.strptime(target, "%Y-%m-%d") - datetime.strptime(hit[0], "%Y-%m-%d")).days
+    if gap > max_gap_days or not hit[1]:
+        return None
+    return round((price / hit[1] - 1) * 100, 2)
+
+
+def apply_returns():
+    """Add YTD / 1Y / 5Y % returns to every quote (returns include dividends)."""
+    path = DATA / "quotes.json"
+    doc = read_json(path, None)
+    if not doc or not doc.get("quotes"):
+        return
+    now_et = now_utc().astimezone(TZ)
+    ytd_base = f"{now_et.year - 1}-12-31"
+    one_y = (now_et - timedelta(days=365)).strftime("%Y-%m-%d")
+    five_y = (now_et - timedelta(days=round(365.25 * 5))).strftime("%Y-%m-%d")
+    for sym, q in doc["quotes"].items():
+        pts = read_json(HISTORY / f"{sym}.json", {}).get("points", [])
+        q["ytd"] = pct_return(pts, q.get("price"), ytd_base)
+        q["r1y"] = pct_return(pts, q.get("price"), one_y)
+        q["r5y"] = pct_return(pts, q.get("price"), five_y)
+        q["history_from"] = pts[0][0] if pts else None
+    write_json(path, doc)
 
 # --------------------------------------------------------------------------
 # Economic data (FRED)
@@ -783,7 +951,8 @@ def build_latest(articles):
         "econ_articles": econ,
         "indicators": [i for i in economy.get("indicators", []) if i.get("dashboard")],
         "upcoming": calendar.get("upcoming", [])[:3],
-        "quotes": {s: quotes["quotes"][s] for s in quotes.get("dashboard", []) if s in quotes.get("quotes", {})},
+        "quotes": {s: quotes["quotes"][s] for s in CONFIG.get("dashboard_tickers", []) if s in quotes.get("quotes", {})},
+        "sector_quotes": {s: quotes["quotes"][s] for s in CONFIG.get("dashboard_sectors", []) if s in quotes.get("quotes", {})},
         "quotes_updated": quotes.get("updated"),
         "market_open": quotes.get("market_open", False),
     })
@@ -794,10 +963,21 @@ def main():
     start = time.time()
     DATA.mkdir(exist_ok=True)
 
-    articles = collect_news()
-    collect_quotes(force=force)
-    collect_fred(force=force)
-    build_latest(articles)
+    # Each step is independent: if one fails (a site is down, a bad response),
+    # log it and carry on so the rest of the site still updates.
+    def step(name, fn, *args, **kwargs):
+        try:
+            return fn(*args, **kwargs)
+        except Exception as e:  # noqa: BLE001
+            err(f"{name} failed: {e.__class__.__name__}: {str(e)[:200]}")
+            return None
+
+    articles = step("News", collect_news) or []
+    step("Quotes", collect_quotes, force=force)
+    step("History", collect_history, force=force)
+    step("Returns", apply_returns)
+    step("FRED", collect_fred, force=force)
+    step("Dashboard summary", build_latest, articles)
 
     meta = read_json(DATA / "meta.json", {})
     meta["last_run"] = iso(now_utc())
