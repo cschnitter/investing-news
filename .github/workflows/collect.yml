@@ -3,7 +3,7 @@ name: Collect market data
 on:
   schedule:
     # Every 15 minutes (GitHub may delay scheduled runs when it's busy).
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   push:                     # also runs (and republishes the site) when you edit files
     branches: [main]
     paths-ignore: ["data/**"]
