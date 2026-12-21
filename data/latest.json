@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:36:05Z",
+ "generated": "2026-12-21T23:51:04Z",
  "wsj_top": [
   {
    "id": "5e98ee4d4019a1fc",
@@ -337,24 +337,24 @@
    "covered_by": null
   },
   {
-   "id": "efb09d2726a72d36",
+   "id": "09efc98268bd1a26",
    "source": "WSJ",
-   "section": "Markets",
+   "section": "U.S. News",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 10.5,
+   "score": 9.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "16ee05d610859e13",
+   "id": "eecbdec32a2fc62e",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
