@@ -1,7 +1,7 @@
 // Market Brief — shared helpers used by every page.
 
 const TZ = "America/New_York";
-const TOPIC_LABELS = { markets: "Markets", economy: "Economy", politics: "Politics", geopolitics: "Geopolitics" };
+const TOPIC_LABELS = { markets: "Markets", economy: "Economy", politics: "Politics", geopolitics: "Geopolitics", corporate: "Corporate", wealth: "Wealth Mgmt" };
 
 // Fetch a JSON file from the repo. The ?v= changes every minute so browsers
 // don't keep showing an old copy after the collector updates the data.
