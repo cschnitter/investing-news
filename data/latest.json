@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:18:50Z",
+ "generated": "2026-12-21T18:20:57Z",
  "wsj_top": [
   {
    "id": "efb09d2726a72d36",
@@ -187,24 +187,24 @@
    "covered_by": null
   },
   {
-   "id": "efb09d2726a72d36",
+   "id": "09efc98268bd1a26",
    "source": "WSJ",
-   "section": "Markets",
+   "section": "U.S. News",
    "title": "Opinion | A Federal Reserve for Main Street",
    "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
    "published": "2026-12-20T21:44:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 10.5,
+   "score": 9.5,
    "cluster": "01c81d643aec1722",
    "covered_by": [
     "WSJ"
    ]
   },
   {
-   "id": "16ee05d610859e13",
+   "id": "eecbdec32a2fc62e",
    "source": "WSJ",
    "section": "U.S. Business",
    "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
@@ -216,21 +216,6 @@
    ],
    "score": 4,
    "cluster": "16ee05d610859e13",
-   "covered_by": null
-  },
-  {
-   "id": "cbb8ba398accfa4f",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 7,
-   "cluster": "cbb8ba398accfa4f",
    "covered_by": null
   },
   {
@@ -249,7 +234,22 @@
    "covered_by": null
   },
   {
-   "id": "278245b6ff7f4591",
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 6,
+   "cluster": "cbb8ba398accfa4f",
+   "covered_by": null
+  },
+  {
+   "id": "b0eb5212d85f13ab",
    "source": "WSJ",
    "section": "Economy",
    "title": "Canada Retail Sales Expected to Ease Again After 1% Drop in October",
@@ -354,86 +354,86 @@
   "SPY": {
    "name": "S&P 500",
    "group": "Indexes (ETFs)",
-   "price": 730.53,
-   "change": 3.14,
-   "pct": 0.4317,
+   "price": 730.38,
+   "change": 2.99,
+   "pct": 0.4111,
    "open": 730.565,
    "high": 733.445,
    "low": 728.35,
    "prev_close": 727.39,
-   "time": "2026-12-21T18:18:08Z"
+   "time": "2026-12-21T18:20:04Z"
   },
   "QQQ": {
    "name": "Nasdaq 100",
    "group": "Indexes (ETFs)",
-   "price": 675.98,
-   "change": -1.92,
-   "pct": -0.2832,
+   "price": 675.92,
+   "change": -1.98,
+   "pct": -0.2921,
    "open": 680.2275,
    "high": 681.6039,
    "low": 672.93,
    "prev_close": 677.9,
-   "time": "2026-12-21T18:18:08Z"
+   "time": "2026-12-21T18:20:04Z"
   },
   "DIA": {
    "name": "Dow 30",
    "group": "Indexes (ETFs)",
-   "price": 496.81,
-   "change": 1.47,
-   "pct": 0.2968,
+   "price": 496.56,
+   "change": 1.22,
+   "pct": 0.2463,
    "open": 496.16,
    "high": 498.572,
    "low": 495.8,
    "prev_close": 495.34,
-   "time": "2026-12-21T18:17:53Z"
+   "time": "2026-12-21T18:20:21Z"
   },
   "IWM": {
    "name": "Russell 2000",
    "group": "Indexes (ETFs)",
-   "price": 267.19,
-   "change": 0.38,
-   "pct": 0.1424,
+   "price": 267.04,
+   "change": 0.23,
+   "pct": 0.0862,
    "open": 267.3375,
    "high": 268.345,
    "low": 265.825,
    "prev_close": 266.81,
-   "time": "2026-12-21T18:18:07Z"
+   "time": "2026-12-21T18:20:25Z"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
    "group": "Rates & Commodities",
-   "price": 80.01,
-   "change": -0.33,
-   "pct": -0.4108,
+   "price": 80.02,
+   "change": -0.32,
+   "pct": -0.3983,
    "open": 80.075,
    "high": 80.08500000000001,
    "low": 79.81,
    "prev_close": 80.34,
-   "time": "2026-12-21T18:18:07Z"
+   "time": "2026-12-21T18:20:18Z"
   },
   "GLD": {
    "name": "Gold",
    "group": "Rates & Commodities",
-   "price": 331.13,
-   "change": -2.86,
-   "pct": -0.8563,
+   "price": 331.04,
+   "change": -2.95,
+   "pct": -0.8833,
    "open": 333.0675,
    "high": 333.0675,
    "low": 330.8301,
    "prev_close": 333.99,
-   "time": "2026-12-21T18:18:08Z"
+   "time": "2026-12-21T18:20:25Z"
   },
   "USO": {
    "name": "Oil",
    "group": "Rates & Commodities",
-   "price": 137.25,
-   "change": 0.63,
-   "pct": 0.4611,
+   "price": 137.12,
+   "change": 0.5,
+   "pct": 0.366,
    "open": 136.79,
    "high": 138.4,
    "low": 136.64,
    "prev_close": 136.62,
-   "time": "2026-12-21T18:16:13Z"
+   "time": "2026-12-21T18:20:06Z"
   },
   "UUP": {
    "name": "US Dollar",
@@ -445,9 +445,9 @@
    "high": 29.7825,
    "low": 29.64,
    "prev_close": 30.49,
-   "time": "2026-12-21T18:17:56Z"
+   "time": "2026-12-21T18:20:26Z"
   }
  },
- "quotes_updated": "2026-12-21T18:18:50Z",
+ "quotes_updated": "2026-12-21T18:20:57Z",
  "market_open": true
 }
