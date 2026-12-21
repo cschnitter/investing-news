@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-20T21:30:51Z",
+ "generated": "2026-12-21T00:38:06Z",
  "wsj_top": [
+  {
+   "id": "01c81d643aec1722",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Opinion | A Federal Reserve for Main Street",
+   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "published": "2026-12-20T21:44:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 10.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
+  {
+   "id": "09efc98268bd1a26",
+   "source": "WSJ",
+   "section": "U.S. News",
+   "title": "Opinion | A Federal Reserve for Main Street",
+   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
+   "published": "2026-12-20T21:44:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 9.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
   {
    "id": "0df8b5ce191e134e",
    "source": "WSJ",
@@ -16,40 +56,29 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "c8a8aa23d20f89bb",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "The health secretary’s sweeping efforts to overhaul food and vaccine regulation are getting a boost from White House chief of staff Stephen Miller",
-   "summary": "The health secretary’s sweeping efforts to overhaul food and vaccine regulation are getting a boost from Stephen Miller.",
-   "link": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-20T10:00:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "6fad08d616f52d2d",
-   "source": "WSJ",
-   "section": "U.S. News",
-   "title": "Opinion | A Chance for Peace With Syria",
-   "summary": "A security agreement with Israel could prove a masterstroke for President Trump.",
-   "link": "https://www.wsj.com/opinion/a-chance-for-peace-with-syria-a4a5d8e3?mod=rss_usnews",
-   "published": "2026-12-20T16:57:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "01c81d643aec1722",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Opinion | A Federal Reserve for Main Street",
+   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "published": "2026-12-20T21:44:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 10.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
   {
    "id": "28119c2205e3b060",
    "source": "Reuters",
@@ -160,27 +189,26 @@
     "WSJ"
    ],
    "releases": []
-  },
-  {
-   "id": "e50a62df7837da99",
-   "source": "BBC",
-   "section": "World",
-   "title": "Dozens injured as Israel anti-government protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T05:48:41Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "09efc98268bd1a26",
+   "source": "WSJ",
+   "section": "U.S. News",
+   "title": "Opinion | A Federal Reserve for Main Street",
+   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_usnews",
+   "published": "2026-12-20T21:44:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 9.5,
+   "cluster": "01c81d643aec1722",
+   "covered_by": [
+    "WSJ"
+   ]
+  },
   {
    "id": "eecbdec32a2fc62e",
    "source": "WSJ",
@@ -197,21 +225,6 @@
    "covered_by": null
   },
   {
-   "id": "ffc7d9d4ad13654e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "published": "2026-12-18T17:49:00Z",
-   "releases": [
-    "PCE (Fed's inflation gauge)"
-   ],
-   "score": 6,
-   "cluster": "ffc7d9d4ad13654e",
-   "covered_by": null
-  },
-  {
    "id": "877b68f71bd158b5",
    "source": "WSJ",
    "section": "Economy",
@@ -224,6 +237,21 @@
    ],
    "score": 7,
    "cluster": "877b68f71bd158b5",
+   "covered_by": null
+  },
+  {
+   "id": "ffc7d9d4ad13654e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
+   "summary": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting U.S. growth.",
+   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+   "published": "2026-12-18T17:49:00Z",
+   "releases": [
+    "PCE (Fed's inflation gauge)"
+   ],
+   "score": 6,
+   "cluster": "ffc7d9d4ad13654e",
    "covered_by": null
   },
   {
@@ -254,21 +282,6 @@
    ],
    "score": 8,
    "cluster": "b4314e635f408fe8",
-   "covered_by": null
-  },
-  {
-   "id": "657db3d308b5e142",
-   "source": "Federal Reserve",
-   "section": "Press Releases",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "published": "2026-12-17T16:00:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 6,
-   "cluster": "8bfcff3c68583960",
    "covered_by": null
   }
  ],
