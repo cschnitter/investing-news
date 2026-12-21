@@ -32,7 +32,7 @@
           <button id="new-wl">+ New watchlist</button>
         </div>
         <div id="table"></div>
-        <div class="note">Returns include dividends. "—" means not enough history yet (new listings, or history still downloading). To track another ticker, add it to <code>ticker_groups</code> in config.json.</div>
+        <div class="note">Returns include dividends. "—" means not enough history yet (new listings, or history still downloading). IPO marks a since-IPO return for companies listed this year. To track another ticker, add it to <code>ticker_groups</code> in config.json.</div>
       </div>
     </div>
 
@@ -110,7 +110,7 @@ async function drawIndex() {
   } else {
     document.getElementById("idx-val").textContent = "";
   }
-  lineChart(document.getElementById("idx-chart"), pts, { label: s.name });
+  lineChart(document.getElementById("idx-chart"), pts, { label: s.name, xTicks: { "1m": 1, "6m": 3 }[idxRange] || 5, range: idxRange });
 }
 
 function drawTabs() {
@@ -132,7 +132,7 @@ function rowsHTML(syms) {
     return `<tr data-s="${esc(s)}" class="${s === selected ? "sel" : ""}">
       <td><b class="sym">${esc(s)}</b></td><td>${esc(x.name)}</td>
       <td class="num">${fmtNum(x.price)}</td>
-      <td class="num">${pctHTML(x.pct)}</td><td class="num">${pctHTML(x.ytd)}</td>
+      <td class="num">${pctHTML(x.pct)}</td><td class="num">${pctHTML(x.ytd, "", x.ytd_note)}</td>
       <td class="num">${pctHTML(x.r1y)}</td><td class="num">${pctHTML(x.r5y)}</td></tr>`;
   }).join("");
 }
@@ -187,11 +187,11 @@ async function select(sym) {
   const hist = await loadJSON(`data/history/${sym}.json`, { points: [] });
   if (selected !== sym) return;          // another ticker was clicked while loading
   const pts = hist.points || [];
-  const box = (label, v) => `<div class="ret"><div class="lbl">${label}</div>${pctHTML(v)}</div>`;
+  const box = (label, v, note) => `<div class="ret"><div class="lbl">${label}</div>${pctHTML(v, "", note)}</div>`;
   document.getElementById("detail").innerHTML = `
     <div class="chart-head"><h2 style="margin:0">${esc(sym)}</h2><span style="color:var(--text-2)">${esc(x.name)}</span></div>
     <div class="chart-head"><span class="big">${fmtNum(x.price)}</span></div>
-    <div class="ret-grid">${box("Day", x.pct)}${box("YTD", x.ytd)}${box("1 year", x.r1y)}${box("5 years", x.r5y)}</div>
+    <div class="ret-grid">${box("Day", x.pct)}${box(x.ytd_note ? "Since IPO" : "YTD", x.ytd, x.ytd_note)}${box("1 year", x.r1y)}${box("5 years", x.r5y)}</div>
     <table class="data kv">
       <tr><td>Open</td><td class="num">${fmtNum(x.open)}</td></tr>
       <tr><td>Day range</td><td class="num">${fmtNum(x.low)} – ${fmtNum(x.high)}</td></tr>
@@ -204,7 +204,8 @@ async function select(sym) {
       <div class="note">${pts[0][0] > "2022-01-01" ? `History starts ${fmtDateShort(pts[0][0])}. ` : ""}Adjusted for dividends and splits.</div>`
       : `<div class="note" style="margin-top:12px">Price history for ${esc(sym)} is still downloading. It appears within a few collector runs.</div>`}`;
   if (pts.length >= 2) {
-    const draw = () => lineChart(document.getElementById("tk-chart"), filterRange(pts, detailRange), { label: sym });
+    const draw = () => lineChart(document.getElementById("tk-chart"), filterRange(pts, detailRange),
+      { label: sym, xTicks: { "1m": 1, "6m": 3, "1y": 4, "5y": 4 }[detailRange], range: detailRange });
     rangeButtons(document.getElementById("tk-range"), ["1m", "6m", "1y", "5y"], detailRange, r => { detailRange = r; draw(); });
     draw();
   }
