@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T05:05:31Z",
+ "generated": "2026-12-22T12:39:51Z",
  "wsj_top": [
+  {
+   "id": "974c0eace340cfca",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Fed up with negative media coverage, President Trump is seeking to paint a rosy picture of the second half of his second term. Read more in today’s WSJ Politics Newsletter:",
+   "summary": "Plus, plans for Joe Biden’s presidential library spark a backlash, and U.S.-imposed sanctions aren’t working like they used to.",
+   "link": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-22T12:00:00Z",
+   "topics": [
+    "economy",
+    "politics",
+    "geopolitics"
+   ],
+   "score": 13.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "5e98ee4d4019a1fc",
    "source": "WSJ",
@@ -24,6 +43,25 @@
    ]
   },
   {
+   "id": "85da824264dd3bf7",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Reckitt Benckiser Shares Fall After China Ad Crackdown Prompts Fresh Guidance Cut",
+   "summary": "The stock fell almost 8% after the Lysol maker trimmed its revenue-growth guidance for the second time this year, as tighter Chinese social-media marketing regulation hurt its performance.",
+   "link": "https://www.wsj.com/business/retail/reckitt-benckiser-trims-revenue-guidance-again-6e19561b?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-22T09:24:00Z",
+   "topics": [
+    "markets",
+    "politics",
+    "geopolitics"
+   ],
+   "score": 9.0,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
    "id": "70448728d6fc0a7b",
    "source": "WSJ",
    "section": "World",
@@ -36,6 +74,23 @@
     "geopolitics"
    ],
    "score": 9,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "beb1947ccc87a1a0",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "The Case For Moving Your Best Finance Employee Into a New Role",
+   "summary": "Plus, Congress cracks down on U.S. AI chips to China, and OpenAI will have to walk an IPO tightrope in 2027.",
+   "link": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-22T12:00:00Z",
+   "topics": [
+    "politics",
+    "geopolitics",
+    "corporate"
+   ],
+   "score": 8,
    "covered_by": null,
    "releases": []
   },
@@ -53,9 +108,7 @@
    "score": 7,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
   {
    "id": "af1ebd46c4173f87",
    "source": "WSJ",
@@ -78,68 +131,16 @@
    "releases": []
   },
   {
-   "id": "e91e39f82093f9f4",
+   "id": "9d03c52d701cdc22",
    "source": "WSJ",
    "section": "Markets",
-   "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
-   "summary": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
-   "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
-   "published": "2026-12-21T12:06:00Z",
+   "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+   "summary": "Plus: Royal Philips settles with DOJ over medical device risks and America’s largest electric grid warns of outages.",
+   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_markets_main",
+   "published": "2026-12-22T12:34:00Z",
    "topics": [
-    "markets",
-    "economy",
-    "corporate"
-   ],
-   "score": 7,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "618c62c92ca5e02b",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Gold Faces Near-Term Headwinds, But Long-Term Support Intact",
-   "summary": "Gold prices were lower. In the longer term, continued geopolitical uncertainty, fiscal concerns and central bank reserve diversification could sustain gold demand, Allianz Global Investors said.",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
-   "published": "2026-12-22T04:38:00Z",
-   "topics": [
-    "markets",
+    "politics",
     "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "ccf1846df5580be0",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
-   "summary": "Oil futures were mixed. The oil market faces escalating risks to the safety of supplies from the Middle East, said XS.com.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
-   "published": "2026-12-22T01:58:00Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "0c84fddaebcf0115",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "Two shares of SpaceX landed on Monday in the ledgers of millions of children whose parents claimed one of the government’s new Trump Accounts",
-   "summary": "Two SpaceX shares have been deposited into more than nine million Trump Accounts, according to the White House.",
-   "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-21T20:20:00Z",
-   "topics": [
-    "markets",
-    "politics"
    ],
    "score": 6,
    "covered_by": [
@@ -153,61 +154,117 @@
  ],
  "breaking": [
   {
-   "id": "b1c4643f1563cd0d",
+   "id": "4af69601d01009eb",
    "source": "Reuters",
    "section": "Market News",
-   "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
-   "summary": "Gold hits near three-week low; US inflation data in focus Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "published": "2026-12-22T02:13:55Z",
+   "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
+   "summary": "China summons chipmakers over threat from new US export controls, FT reports Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5",
+   "published": "2026-12-22T05:29:24Z",
    "topics": [
-    "markets",
-    "economy",
-    "corporate"
+    "geopolitics"
    ],
-   "score": 10,
+   "score": 3,
    "covered_by": [
+    "CNBC",
+    "MarketWatch",
     "Reuters",
     "WSJ"
    ],
+   "releases": []
+  },
+  {
+   "id": "6ece87378fe623fd",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "published": "2026-12-22T12:29:11Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 8.0,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "ed71d6d861b6b566",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+   "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+   "published": "2026-12-22T10:24:22Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "974c0eace340cfca",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Fed up with negative media coverage, President Trump is seeking to paint a rosy picture of the second half of his second term. Read more in today’s WSJ Politics Newsletter:",
+   "summary": "Plus, plans for Joe Biden’s presidential library spark a backlash, and U.S.-imposed sanctions aren’t working like they used to.",
+   "link": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-22T12:00:00Z",
+   "topics": [
+    "economy",
+    "politics",
+    "geopolitics"
+   ],
+   "score": 13.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "111073869b87e2cb",
+   "source": "BBC",
+   "section": "Business",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T10:32:49Z",
+   "topics": [
+    "economy",
+    "corporate"
+   ],
+   "score": 5,
+   "covered_by": [
+    "BBC",
+    "WSJ"
+   ],
    "releases": [
-    "CPI (Inflation)"
+    "GDP"
    ]
   },
   {
-   "id": "50fbc366eaa058f5",
+   "id": "6fd435539b5cda51",
    "source": "CNBC",
    "section": "Top News",
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "published": "2026-12-21T22:39:22Z",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "published": "2026-12-22T08:03:00Z",
    "topics": [
     "corporate"
    ],
    "score": 2,
    "covered_by": [
     "CNBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "ce1caf3b02ad5f0c",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "published": "2026-12-21T22:08:11Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": [
-    "BBC",
-    "CNBC"
+    "WSJ"
    ],
    "releases": []
   },
@@ -230,49 +287,42 @@
    "releases": [
     "Fed / FOMC"
    ]
-  },
-  {
-   "id": "6c38f77a3dd0c108",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "US House adopts ban on prediction markets for war and terrorism - Reuters",
-   "summary": "US House adopts ban on prediction markets for war and terrorism Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
-   "published": "2026-12-21T20:19:30Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 7,
-   "covered_by": [
-    "BBC",
-    "CNBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "4c599c594ce16b09",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "published": "2026-12-21T17:09:46Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 2,
-   "covered_by": [
-    "CNBC",
-    "MarketWatch",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "111073869b87e2cb",
+   "source": "BBC",
+   "section": "Business",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T10:32:49Z",
+   "releases": [
+    "GDP"
+   ],
+   "score": 5,
+   "cluster": "111073869b87e2cb",
+   "covered_by": [
+    "BBC",
+    "WSJ"
+   ]
+  },
+  {
+   "id": "851657d1a3d86c62",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "UK economic growth revised down in Q3 as slowdown signs mount - Reuters",
+   "summary": "UK economic growth revised down in Q3 as slowdown signs mount Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEI0MmpLMElQVHRyejkxS0NpZ0liYURUSW92cUJtNXAxZ3lEV0Rid1c0WUVhSEVYSi1XSDhPa2ZqV0xBMUg0STRVRDBSUjNTSWx0ZlZRdmtCTy1xZEVUWUJ2VkR6ckF4N1loV0hDc2RxZmN4bnJZR0pTcTJzRnl4a3V1ekhyY3AzblJwd0RIZ3RhMUhMVzIyTlN2Wkppc2p0QUtFdg?oc=5",
+   "published": "2026-12-22T09:13:51Z",
+   "releases": [
+    "GDP"
+   ],
+   "score": 3,
+   "cluster": "851657d1a3d86c62",
+   "covered_by": null
+  },
   {
    "id": "b1c4643f1563cd0d",
    "source": "Reuters",
@@ -341,38 +391,6 @@
    "score": 3,
    "cluster": "33fa2bed941a5596",
    "covered_by": null
-  },
-  {
-   "id": "8ac6700ad3b76e61",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "UK retail sales slide in December following bumper month, CBI says - Reuters",
-   "summary": "UK retail sales slide in December following bumper month, CBI says Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTFpwM2RXalRGeXJNdXd3UC1lVHFJY0R6VEhKdEZCMTlCYnF2RVlLd0RXM0ltdmM4ZC0zQ1dUejN1LVI1d0pKemN5U1BOY0lJZjZpY1NWeU1kMmdPckJJVHNnUlYxLWNKRHRjcnh5NWF5czVHUDJzN3N6cTJHSnRHMWZETF9PN0E3OEVyNW9Zd2VyQ3dUdXNzMGp3YkVSczJXSTJNd00xTDd1em9FN0JSNTAtYw?oc=5",
-   "published": "2026-12-21T11:18:41Z",
-   "releases": [
-    "Retail Sales"
-   ],
-   "score": 3,
-   "cluster": "8ac6700ad3b76e61",
-   "covered_by": null
-  },
-  {
-   "id": "efb09d2726a72d36",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Opinion | A Federal Reserve for Main Street",
-   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
-   "published": "2026-12-20T21:44:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 10.5,
-   "cluster": "01c81d643aec1722",
-   "covered_by": [
-    "WSJ"
-   ]
   }
  ],
  "indicators": [
@@ -465,113 +483,113 @@
   "SPY": {
    "name": "S&P 500",
    "group": "Indexes (ETFs)",
-   "price": 730.18,
-   "change": 2.79,
-   "pct": 0.3836,
-   "open": 730.565,
+   "price": 731.48,
+   "change": 4.09,
+   "pct": 0.5623,
+   "open": 731.34,
    "high": 733.445,
    "low": 728.35,
    "prev_close": 727.39,
-   "time": "2026-12-21T19:04:57Z",
-   "ytd": 8.26,
-   "r1y": 7.8,
-   "r5y": 69.73,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 8.45,
+   "r1y": 7.99,
+   "r5y": 70.03,
    "history_from": "2021-11-19"
   },
   "QQQ": {
    "name": "Nasdaq 100",
    "group": "Indexes (ETFs)",
-   "price": 675.72,
-   "change": -2.18,
-   "pct": -0.3216,
-   "open": 680.2275,
+   "price": 677.99,
+   "change": 0.09,
+   "pct": 0.0133,
+   "open": 679.905,
    "high": 681.6039,
    "low": 672.93,
    "prev_close": 677.9,
-   "time": "2026-12-21T19:04:57Z",
-   "ytd": 10.37,
-   "r1y": 9.49,
-   "r5y": 80.85,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 10.74,
+   "r1y": 9.86,
+   "r5y": 81.46,
    "history_from": "2021-11-19"
   },
   "DIA": {
    "name": "Dow 30",
    "group": "Indexes (ETFs)",
-   "price": 496.62,
-   "change": 1.28,
-   "pct": 0.2584,
-   "open": 496.16,
+   "price": 497.38,
+   "change": 2.04,
+   "pct": 0.4118,
+   "open": 496.62,
    "high": 498.572,
    "low": 495.8,
    "prev_close": 495.34,
-   "time": "2026-12-21T19:05:21Z",
-   "ytd": 4.85,
-   "r1y": 4.23,
-   "r5y": 53.07,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 5.01,
+   "r1y": 4.39,
+   "r5y": 53.31,
    "history_from": "2021-11-19"
   },
   "IWM": {
    "name": "Russell 2000",
    "group": "Indexes (ETFs)",
-   "price": 267.28,
-   "change": 0.47,
-   "pct": 0.1762,
-   "open": 267.3375,
+   "price": 267.59,
+   "change": 0.78,
+   "pct": 0.2923,
+   "open": 267.465,
    "high": 268.345,
    "low": 265.825,
    "prev_close": 266.81,
-   "time": "2026-12-21T19:05:28Z",
-   "ytd": 9.76,
-   "r1y": 6.55,
-   "r5y": 32.33,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 9.89,
+   "r1y": 6.68,
+   "r5y": 32.48,
    "history_from": "2021-11-19"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
    "group": "Rates & Commodities",
-   "price": 80.02,
-   "change": -0.32,
-   "pct": -0.3983,
-   "open": 80.075,
-   "high": 80.08500000000001,
+   "price": 79.98,
+   "change": -0.36,
+   "pct": -0.4481,
+   "open": 79.83,
+   "high": 80.09,
    "low": 79.81,
    "prev_close": 80.34,
-   "time": "2026-12-21T19:05:27Z",
-   "ytd": -3.81,
-   "r1y": -4.03,
-   "r5y": -36.0,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": -3.86,
+   "r1y": -4.08,
+   "r5y": -36.03,
    "history_from": "2021-11-19"
   },
   "GLD": {
    "name": "Gold",
    "group": "Rates & Commodities",
-   "price": 331.51,
-   "change": -2.48,
-   "pct": -0.7425,
-   "open": 333.0675,
-   "high": 333.0675,
-   "low": 330.8301,
+   "price": 331.29,
+   "change": -2.7,
+   "pct": -0.8084,
+   "open": 332.035,
+   "high": 332.97,
+   "low": 330.8048,
    "prev_close": 333.99,
-   "time": "2026-12-21T19:05:23Z",
-   "ytd": -16.35,
-   "r1y": -18.79,
-   "r5y": 97.56,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": -16.41,
+   "r1y": -18.85,
+   "r5y": 97.43,
    "history_from": "2021-11-19"
   },
   "USO": {
    "name": "Oil",
    "group": "Rates & Commodities",
-   "price": 137.82,
-   "change": 1.2,
-   "pct": 0.8783,
-   "open": 136.79,
+   "price": 137.94,
+   "change": 1.32,
+   "pct": 0.9662,
+   "open": 137.97,
    "high": 138.4,
    "low": 136.64,
    "prev_close": 136.62,
-   "time": "2026-12-21T19:04:42Z",
-   "ytd": 99.28,
-   "r1y": 97.65,
-   "r5y": 171.41,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 99.45,
+   "r1y": 97.82,
+   "r5y": 171.64,
    "history_from": "2021-11-19"
   },
   "UUP": {
@@ -580,11 +598,11 @@
    "price": 29.69,
    "change": -0.8,
    "pct": -2.6238,
-   "open": 29.7825,
-   "high": 29.7825,
+   "open": 29.67,
+   "high": 29.7,
    "low": 29.64,
    "prev_close": 30.49,
-   "time": "2026-12-21T19:05:16Z",
+   "time": "2026-12-21T21:00:00Z",
    "ytd": 9.84,
    "r1y": 9.84,
    "r5y": 32.91,
@@ -595,180 +613,180 @@
   "XLK": {
    "name": "Info Tech",
    "group": "S&P 500 Sectors",
-   "price": 167.84,
-   "change": -0.43,
-   "pct": -0.2555,
-   "open": 168.955,
+   "price": 168.59,
+   "change": 0.32,
+   "pct": 0.1902,
+   "open": 168.84,
    "high": 169.67,
    "low": 167.08,
    "prev_close": 168.27,
-   "time": "2026-12-21T19:06:19Z",
-   "ytd": 17.17,
-   "r1y": 16.21,
-   "r5y": 107.76,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 17.69,
+   "r1y": 16.73,
+   "r5y": 108.69,
    "history_from": "2021-11-19"
   },
   "XLF": {
    "name": "Financials",
    "group": "S&P 500 Sectors",
-   "price": 54.88,
-   "change": -0.03,
-   "pct": -0.0546,
-   "open": 54.685,
-   "high": 55.01,
+   "price": 54.95,
+   "change": 0.04,
+   "pct": 0.0728,
+   "open": 54.79,
+   "high": 55.05,
    "low": 54.635,
    "prev_close": 54.91,
-   "time": "2026-12-21T19:06:17Z",
-   "ytd": 1.81,
-   "r1y": 0.8,
-   "r5y": 55.5,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 1.94,
+   "r1y": 0.93,
+   "r5y": 55.7,
    "history_from": "2021-11-19"
   },
   "XLY": {
    "name": "Consumer Disc.",
    "group": "S&P 500 Sectors",
-   "price": 117.63,
-   "change": -0.04,
-   "pct": -0.034,
-   "open": 118.125,
+   "price": 117.54,
+   "change": -0.13,
+   "pct": -0.1105,
+   "open": 118.1,
    "high": 118.58,
    "low": 117.365,
    "prev_close": 117.67,
-   "time": "2026-12-21T19:06:20Z",
-   "ytd": -0.65,
-   "r1y": -3.03,
-   "r5y": 25.88,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": -0.73,
+   "r1y": -3.11,
+   "r5y": 25.78,
    "history_from": "2021-11-19"
   },
   "XLP": {
    "name": "Consumer Staples",
    "group": "S&P 500 Sectors",
-   "price": 87.48,
-   "change": -1.66,
-   "pct": -1.8622,
-   "open": 88.051,
+   "price": 87.26,
+   "change": -1.88,
+   "pct": -2.109,
+   "open": 88.002,
    "high": 88.28,
    "low": 86.865,
    "prev_close": 89.14,
-   "time": "2026-12-21T19:06:15Z",
-   "ytd": 15.96,
-   "r1y": 15.67,
-   "r5y": 34.1,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 15.67,
+   "r1y": 15.37,
+   "r5y": 33.76,
    "history_from": "2021-11-19"
   },
   "XLV": {
    "name": "Health Care",
    "group": "S&P 500 Sectors",
-   "price": 177.6,
-   "change": -0.44,
-   "pct": -0.2471,
-   "open": 176.79,
-   "high": 178.25,
+   "price": 178.06,
+   "change": 0.02,
+   "pct": 0.0112,
+   "open": 177.06,
+   "high": 178.4,
    "low": 176.22,
    "prev_close": 178.04,
-   "time": "2026-12-21T19:06:50Z",
-   "ytd": 16.61,
-   "r1y": 16.23,
-   "r5y": 40.2,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 16.91,
+   "r1y": 16.54,
+   "r5y": 40.56,
    "history_from": "2021-11-19"
   },
   "XLI": {
    "name": "Industrials",
    "group": "S&P 500 Sectors",
-   "price": 166.34,
-   "change": 0.36,
-   "pct": 0.2169,
-   "open": 165.91,
+   "price": 166.75,
+   "change": 0.77,
+   "pct": 0.4639,
+   "open": 165.82,
    "high": 167.06,
    "low": 165.8,
    "prev_close": 165.98,
-   "time": "2026-12-21T19:06:50Z",
-   "ytd": 8.44,
-   "r1y": 7.1,
-   "r5y": 75.53,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 8.7,
+   "r1y": 7.37,
+   "r5y": 75.97,
    "history_from": "2021-11-19"
   },
   "XLC": {
    "name": "Communication Svcs",
    "group": "S&P 500 Sectors",
-   "price": 115.42,
-   "change": 1.43,
-   "pct": 1.2545,
-   "open": 115.3675,
+   "price": 115.23,
+   "change": 1.24,
+   "pct": 1.0878,
+   "open": 115.325,
    "high": 116.335,
-   "low": 115.21,
+   "low": 115.185,
    "prev_close": 113.99,
-   "time": "2026-12-21T19:06:50Z",
-   "ytd": -0.75,
-   "r1y": 0.15,
-   "r5y": 59.6,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": -0.92,
+   "r1y": -0.02,
+   "r5y": 59.34,
    "history_from": "2021-11-19"
   },
   "XLE": {
    "name": "Energy",
    "group": "S&P 500 Sectors",
-   "price": 60.63,
-   "change": 0.58,
-   "pct": 0.9659,
-   "open": 59.72,
-   "high": 60.67,
+   "price": 60.55,
+   "change": 0.5,
+   "pct": 0.8326,
+   "open": 59.94,
+   "high": 60.69,
    "low": 59.68,
    "prev_close": 60.05,
-   "time": "2026-12-21T19:06:49Z",
-   "ytd": 39.2,
-   "r1y": 40.78,
-   "r5y": 167.31,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 39.02,
+   "r1y": 40.59,
+   "r5y": 166.96,
    "history_from": "2021-11-19"
   },
   "XLU": {
    "name": "Utilities",
    "group": "S&P 500 Sectors",
-   "price": 42.85,
-   "change": -0.12,
-   "pct": -0.2793,
-   "open": 42.675,
-   "high": 42.89,
+   "price": 42.84,
+   "change": -0.13,
+   "pct": -0.3025,
+   "open": 42.61,
+   "high": 42.92,
    "low": 42.46,
    "prev_close": 42.97,
-   "time": "2026-12-21T19:06:51Z",
-   "ytd": 3.3,
-   "r1y": 3.84,
-   "r5y": 43.32,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 3.28,
+   "r1y": 3.81,
+   "r5y": 43.29,
    "history_from": "2021-11-19"
   },
   "XLRE": {
    "name": "Real Estate",
    "group": "S&P 500 Sectors",
-   "price": 44,
-   "change": -0.3,
-   "pct": -0.6772,
-   "open": 43.835,
-   "high": 44.025,
+   "price": 43.94,
+   "change": -0.36,
+   "pct": -0.8126,
+   "open": 43.78,
+   "high": 44.11,
    "low": 43.7,
    "prev_close": 44.3,
-   "time": "2026-12-21T19:06:15Z",
-   "ytd": 12.73,
-   "r1y": 13.18,
-   "r5y": 5.16,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 12.58,
+   "r1y": 13.03,
+   "r5y": 5.02,
    "history_from": "2021-11-19"
   },
   "XLB": {
    "name": "Materials",
    "group": "S&P 500 Sectors",
-   "price": 48.76,
-   "change": -0.2,
-   "pct": -0.4085,
-   "open": 48.63,
+   "price": 48.85,
+   "change": -0.11,
+   "pct": -0.2247,
+   "open": 48.54,
    "high": 48.935,
    "low": 48.455,
    "prev_close": 48.96,
-   "time": "2026-12-21T19:06:50Z",
-   "ytd": 9.79,
-   "r1y": 9.02,
-   "r5y": 23.82,
+   "time": "2026-12-21T21:00:00Z",
+   "ytd": 9.99,
+   "r1y": 9.22,
+   "r5y": 24.05,
    "history_from": "2021-11-19"
   }
  },
- "quotes_updated": "2026-12-21T19:07:07Z",
+ "quotes_updated": "2026-12-22T12:39:29Z",
  "market_open": false
 }
