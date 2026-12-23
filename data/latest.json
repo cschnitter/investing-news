@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:35:46Z",
+ "generated": "2026-12-23T23:51:19Z",
  "wsj_top": [
   {
    "id": "8babd4ecc2138b79",
@@ -119,6 +119,24 @@
    ]
   },
   {
+   "id": "75e9e41798179fe4",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+   "summary": "SmartSolve Industries was having its best year ever. Then the $150,000 duty bill arrived.",
+   "link": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-23T22:43:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 9,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
    "id": "62f3223d4b48da04",
    "source": "WSJ",
    "section": "U.S. Business",
@@ -139,27 +157,30 @@
     "WSJ"
    ],
    "releases": []
-  },
-  {
-   "id": "ba51df42fb0b5b6d",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "House Democrats are expanding the legislative chamber’s legal office in preparation for aggressive oversight and courtroom showdowns with President Trump",
-   "summary": "Incoming House Speaker Hakeem Jeffries is hiring a prominent lawyer to be general counsel and expand staff.",
-   "link": "https://www.wsj.com/politics/policy/house-democrats-bulk-up-legal-office-in-anticipation-of-battles-with-white-house-d2eded2a?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-23T18:59:00Z",
-   "topics": [
-    "economy",
-    "politics"
-   ],
-   "score": 7,
-   "covered_by": null,
-   "releases": [
-    "Jobs Report"
-   ]
   }
  ],
  "breaking": [
+  {
+   "id": "9ebfc2a82bdf6ffa",
+   "source": "MarketWatch",
+   "section": "Top Stories",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "2026-12-23T22:03:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 5,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "MarketWatch",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "26538d01f9f07939",
    "source": "CNBC",
@@ -179,22 +200,77 @@
    "releases": []
   },
   {
-   "id": "410a1e14b1d50a48",
-   "source": "BBC",
-   "section": "Business",
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T09:57:01Z",
+   "id": "75e9e41798179fe4",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+   "summary": "SmartSolve Industries was having its best year ever. Then the $150,000 duty bill arrived.",
+   "link": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-23T22:43:00Z",
    "topics": [
+    "politics",
     "geopolitics"
    ],
-   "score": 3,
+   "score": 9,
    "covered_by": [
-    "BBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "2cb1596a57ec18fd",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "UK stocks rise as banks rally; Imperial Brands surge - Reuters",
+   "summary": "UK stocks rise as banks rally; Imperial Brands surge Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
+   "published": "2026-12-23T17:47:03Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 2,
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "991b6cad34df62d7",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Chip Stocks Swing On Trump Question",
+   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+   "published": "2026-12-23T21:26:00Z",
+   "topics": [
+    "markets",
+    "economy",
+    "corporate"
+   ],
+   "score": 9.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "CPI (Inflation)"
+   ]
+  },
+  {
+   "id": "bed6dba5dab80796",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "published": "2026-12-23T17:54:37Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 2,
+   "covered_by": [
     "CNBC",
-    "MarketWatch",
-    "Reuters"
+    "MarketWatch"
    ],
    "releases": []
   },
@@ -217,104 +293,44 @@
    "releases": []
   },
   {
-   "id": "a19878df73cfb218",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "published": "2026-12-23T16:40:33Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "8332707fa18e9f0b",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
-   "summary": "Dollar sits near 21-month high before last US inflation data of the year Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "published": "2026-12-23T12:21:27Z",
-   "topics": [
-    "markets",
-    "economy",
-    "corporate"
-   ],
-   "score": 10,
-   "covered_by": [
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": [
-    "CPI (Inflation)"
-   ]
-  },
-  {
-   "id": "29b451b452c25117",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "link": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
-   "published": "2026-12-23T11:36:00Z",
-   "topics": [
-    "economy",
-    "geopolitics",
-    "wealth"
-   ],
-   "score": 11,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "1abcfb423264a812",
+   "id": "410a1e14b1d50a48",
    "source": "BBC",
-   "section": "World",
-   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T03:54:52Z",
+   "section": "Business",
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-23T09:57:01Z",
    "topics": [
     "geopolitics"
    ],
    "score": 3,
    "covered_by": [
     "BBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "441bf2a15f466fc0",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
-   "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
-   "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-   "published": "2026-12-22T12:31:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 2,
-   "covered_by": [
     "CNBC",
     "MarketWatch",
-    "WSJ"
+    "Reuters"
    ],
    "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "991b6cad34df62d7",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Chip Stocks Swing On Trump Question",
+   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+   "published": "2026-12-23T21:26:00Z",
+   "releases": [
+    "CPI (Inflation)"
+   ],
+   "score": 9.5,
+   "cluster": "991b6cad34df62d7",
+   "covered_by": [
+    "WSJ"
+   ]
+  },
   {
    "id": "ba51df42fb0b5b6d",
    "source": "WSJ",
@@ -393,25 +409,6 @@
    "score": 9.5,
    "cluster": "17c78ab2530064a7",
    "covered_by": null
-  },
-  {
-   "id": "8a48eea4ab468375",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
-   "summary": "Gold rises as softer oil offsets caution before key US inflation data Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "published": "2026-12-23T11:11:17Z",
-   "releases": [
-    "CPI (Inflation)"
-   ],
-   "score": 10,
-   "cluster": "cc8edfd9924e2b98",
-   "covered_by": [
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ]
   }
  ],
  "indicators": [
@@ -809,5 +806,5 @@
   }
  },
  "quotes_updated": "2026-12-23T19:35:14Z",
- "market_open": true
+ "market_open": false
 }
