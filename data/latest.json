@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:51:19Z",
+ "generated": "2026-12-24T04:30:45Z",
  "wsj_top": [
   {
    "id": "8babd4ecc2138b79",
@@ -100,25 +100,6 @@
    ]
   },
   {
-   "id": "fd092b55496fa33c",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks",
-   "summary": "Japanese stocks were lower amid concerns about higher energy costs and caution ahead of U.S. inflation data due later Wednesday.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
-   "published": "2026-12-23T00:24:00Z",
-   "topics": [
-    "markets",
-    "economy",
-    "corporate"
-   ],
-   "score": 9.5,
-   "covered_by": null,
-   "releases": [
-    "CPI (Inflation)"
-   ]
-  },
-  {
    "id": "75e9e41798179fe4",
    "source": "WSJ",
    "section": "U.S. Business",
@@ -137,13 +118,30 @@
    "releases": []
   },
   {
-   "id": "62f3223d4b48da04",
+   "id": "c418cf5dec606ca6",
    "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
-   "summary": "Oil prices fell, reversing some of the previous session’s gains after President Trump played down the prospect of imminent military action against Iran.",
-   "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-23T08:48:00Z",
+   "section": "Politics",
+   "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+   "summary": "In an interview, Trump said Cuba has a “beautiful coastline” but “no oil.”",
+   "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+   "published": "2026-12-24T02:00:00Z",
+   "topics": [
+    "markets",
+    "geopolitics",
+    "wealth"
+   ],
+   "score": 8,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "6e0ca9e5a779f853",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+   "summary": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said.",
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+   "published": "2026-12-24T01:58:00Z",
    "topics": [
     "markets",
     "politics",
@@ -151,8 +149,6 @@
    ],
    "score": 8,
    "covered_by": [
-    "BBC",
-    "CNBC",
     "Reuters",
     "WSJ"
    ],
@@ -160,6 +156,25 @@
   }
  ],
  "breaking": [
+  {
+   "id": "e8764ae6baf44731",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
+   "summary": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "published": "2026-12-24T01:52:47Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 5,
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "9ebfc2a82bdf6ffa",
    "source": "MarketWatch",
@@ -182,6 +197,25 @@
    "releases": []
   },
   {
+   "id": "95eab91e87a2f63e",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "published": "2026-12-23T17:48:13Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 5.5,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
    "id": "26538d01f9f07939",
    "source": "CNBC",
    "section": "Top News",
@@ -194,6 +228,7 @@
    ],
    "score": 3,
    "covered_by": [
+    "BBC",
     "CNBC",
     "WSJ"
    ],
@@ -255,42 +290,6 @@
    "releases": [
     "CPI (Inflation)"
    ]
-  },
-  {
-   "id": "bed6dba5dab80796",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "published": "2026-12-23T17:54:37Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "releases": []
-  },
-  {
-   "id": "0556ba6b4c218972",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-   "summary": "Hezbollah steps up anti-government protests in Lebanon Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-   "published": "2026-12-23T11:36:41Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
   },
   {
    "id": "410a1e14b1d50a48",
@@ -443,9 +442,9 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 4.14,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "previous": 4.14,
-   "previous_date": "2026-12-20",
+   "previous_date": "2026-12-21",
    "change": 0.0
   },
   {
@@ -455,10 +454,10 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 5.02,
-   "latest_date": "2026-12-21",
-   "previous": 4.98,
-   "previous_date": "2026-12-18",
-   "change": 0.04
+   "latest_date": "2026-12-22",
+   "previous": 5.02,
+   "previous_date": "2026-12-21",
+   "change": 0.0
   },
   {
    "id": "UNRATE",
