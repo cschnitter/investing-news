@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:42:13Z",
+ "generated": "2026-12-24T23:17:49Z",
  "wsj_top": [
   {
    "id": "f2c18d73f3270da2",
@@ -24,47 +24,6 @@
     "CPI (Inflation)"
    ]
   },
-  {
-   "id": "991b6cad34df62d7",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Chip Stocks Swing On Trump Question",
-   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-   "published": "2026-12-23T21:26:00Z",
-   "topics": [
-    "markets",
-    "economy",
-    "corporate"
-   ],
-   "score": 9.5,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": [
-    "CPI (Inflation)"
-   ]
-  },
-  {
-   "id": "75e9e41798179fe4",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
-   "summary": "SmartSolve Industries was having its best year ever. Then the $150,000 duty bill arrived.",
-   "link": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-23T22:43:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 9,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": []
-  }
- ],
- "wsj_more": [
   {
    "id": "c418cf5dec606ca6",
    "source": "WSJ",
@@ -101,7 +60,9 @@
     "WSJ"
    ],
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "fd357aa3d5b64f9c",
    "source": "WSJ",
@@ -122,59 +83,103 @@
    "releases": []
   },
   {
-   "id": "ba51df42fb0b5b6d",
+   "id": "34f2568951b2882f",
    "source": "WSJ",
    "section": "Politics",
-   "title": "House Democrats are expanding the legislative chamber’s legal office in preparation for aggressive oversight and courtroom showdowns with President Trump",
-   "summary": "Incoming House Speaker Hakeem Jeffries is hiring a prominent lawyer to be general counsel and expand staff.",
-   "link": "https://www.wsj.com/politics/policy/house-democrats-bulk-up-legal-office-in-anticipation-of-battles-with-white-house-d2eded2a?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-23T18:59:00Z",
+   "title": "The president has criticized the legislation, arguing it could hurt the U.S. chips industry",
+   "summary": "The president previously criticized the bill, arguing it would harm the U.S. chip industry and potentially trigger a trade war with China.",
+   "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-24T23:03:00Z",
    "topics": [
-    "economy",
-    "politics"
+    "politics",
+    "geopolitics"
    ],
    "score": 7,
    "covered_by": null,
-   "releases": [
-    "Jobs Report"
-   ]
+   "releases": []
   },
   {
-   "id": "42c83c6e108dc9e6",
+   "id": "dfe1999a0343532e",
    "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Stocks Rise as AI Optimism Returns",
-   "summary": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-   "published": "2026-12-23T21:56:00Z",
+   "section": "World",
+   "title": "Europe Races to Guard Its Energy Grid From Attack",
+   "summary": "After Russia’s strikes on Ukraine, NATO and the EU are aiming to ensure cyberattacks or sabotage don’t cripple the bloc’s militaries or economy.",
+   "link": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews",
+   "published": "2026-12-24T16:50:00Z",
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "59ed0f700a2befe4",
+   "source": "WSJ",
+   "section": "World",
+   "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+   "summary": "Plus: Bodyguard sues American Express CEO, claims he made racist remarks, and China chip body urges ‘forceful’ response to U.S. bill.",
+   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews",
+   "published": "2026-12-24T12:43:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "8256741f481de82e",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
+   "summary": "Brent crude slipped below $90 a barrel as concerns over an escalation in Middle East hostilities eased and an unexpected rise in U.S. crude inventories weighed on sentiment.",
+   "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-24T07:53:00Z",
    "topics": [
     "markets",
-    "economy"
+    "geopolitics"
    ],
-   "score": 6.5,
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ],
+   "score": 6,
+   "covered_by": null,
    "releases": []
   }
  ],
  "breaking": [
   {
-   "id": "356a83d86c60cbef",
+   "id": "589e988e4dc3828e",
    "source": "Reuters",
    "section": "Market News",
-   "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-   "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "published": "2026-12-24T15:31:26Z",
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "published": "2026-12-24T12:17:02Z",
    "topics": [
-    "markets",
-    "geopolitics"
+    "politics"
    ],
-   "score": 5,
+   "score": 2,
    "covered_by": [
     "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "2176667938076406",
+   "source": "BBC",
+   "section": "World",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T20:56:02Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
     "WSJ"
    ],
    "releases": []
@@ -199,31 +204,13 @@
    "releases": []
   },
   {
-   "id": "a49f341d36fa27b7",
-   "source": "BBC",
-   "section": "World",
-   "title": "Why talk of US military action against Cuba is growing",
-   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T15:55:15Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "e8764ae6baf44731",
+   "id": "356a83d86c60cbef",
    "source": "Reuters",
    "section": "Market News",
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
-   "summary": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "published": "2026-12-24T01:52:47Z",
+   "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+   "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "published": "2026-12-24T15:31:26Z",
    "topics": [
     "markets",
     "geopolitics"
@@ -290,24 +277,6 @@
    "covered_by": [
     "BBC",
     "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "75e9e41798179fe4",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
-   "summary": "SmartSolve Industries was having its best year ever. Then the $150,000 duty bill arrived.",
-   "link": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-23T22:43:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 9,
-   "covered_by": [
     "WSJ"
    ],
    "releases": []
@@ -798,5 +767,5 @@
   }
  },
  "quotes_updated": "2026-12-24T18:41:46Z",
- "market_open": true
+ "market_open": false
 }
