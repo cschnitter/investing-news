@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-24T04:30:45Z",
- "upcoming": [
+ "updated": "2026-12-24T11:57:14Z",
+ "upcoming": [],
+ "recent": [
+  {
+   "name": "GDP",
+   "release_id": 53,
+   "date": "2026-12-23"
+  },
   {
    "name": "PCE (Fed's inflation gauge)",
    "release_id": 54,
    "date": "2026-12-23"
   },
-  {
-   "name": "GDP",
-   "release_id": 53,
-   "date": "2026-12-23"
-  }
- ],
- "recent": [
   {
    "name": "Retail Sales",
    "release_id": 9,
@@ -42,11 +41,6 @@
    "name": "Retail Sales",
    "release_id": 9,
    "date": "2026-11-17"
-  },
-  {
-   "name": "CPI (Inflation)",
-   "release_id": 10,
-   "date": "2026-11-10"
   }
  ]
 }
