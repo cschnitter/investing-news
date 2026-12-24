@@ -1,8 +1,8 @@
 {
- "fred_updated": "2026-12-24T11:57:14Z",
- "last_run": "2026-12-24T11:57:14Z",
+ "fred_updated": "2026-12-24T18:42:13Z",
+ "last_run": "2026-12-24T18:42:13Z",
  "errors": [
   "Feed failed: Yahoo Finance News (HTTPError: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex)"
  ],
- "run_seconds": 119.9
+ "run_seconds": 117.6
 }

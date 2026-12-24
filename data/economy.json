@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:57:06Z",
+ "updated": "2026-12-24T18:42:04Z",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -91,11 +91,11 @@
    "unit": "%",
    "group": "Rates",
    "dashboard": false,
-   "latest": 7.15,
-   "latest_date": "2026-12-17",
-   "previous": 7.23,
-   "previous_date": "2026-12-10",
-   "change": -0.08
+   "latest": 7.21,
+   "latest_date": "2026-12-24",
+   "previous": 7.15,
+   "previous_date": "2026-12-17",
+   "change": 0.06
   },
   {
    "id": "UNRATE",
@@ -192,8 +192,8 @@
   {
    "id": "VIXCLS",
    "name": "VIX (volatility)",
-   "latest": 17.35,
-   "latest_date": "2026-12-22"
+   "latest": 15.68,
+   "latest_date": "2026-12-23"
   }
  ]
 }

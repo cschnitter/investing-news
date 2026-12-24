@@ -2,13 +2,13 @@
  "days": [
   {
    "date": "2026-12-24",
-   "total": 36,
-   "wsj": 15,
-   "breaking": 2
+   "total": 77,
+   "wsj": 30,
+   "breaking": 4
   },
   {
    "date": "2026-12-23",
-   "total": 184,
+   "total": 189,
    "wsj": 74,
    "breaking": 18
   },
