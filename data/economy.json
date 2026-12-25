@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:54Z",
+ "updated": "2026-12-25T10:53:12Z",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -180,8 +180,8 @@
   {
    "id": "NASDAQCOM",
    "name": "Nasdaq Composite",
-   "latest": 25028.96,
-   "latest_date": "2026-12-23"
+   "latest": 25187.15,
+   "latest_date": "2026-12-24"
   },
   {
    "id": "DJIA",
