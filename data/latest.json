@@ -1,24 +1,20 @@
 {
- "generated": "2026-12-25T17:30:32Z",
+ "generated": "2026-12-25T22:10:47Z",
  "wsj_top": [
   {
-   "id": "20c449d9c496bb47",
+   "id": "ab39b65490ccf60f",
    "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-   "summary": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
-   "published": "2026-12-24T18:42:00Z",
+   "section": "U.S. Business",
+   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
+   "summary": "That’s a big tax hit, and it doesn’t include border taxes on steel and aluminum.",
+   "link": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-25T20:02:00Z",
    "topics": [
-    "markets",
     "politics",
     "geopolitics"
    ],
-   "score": 8,
+   "score": 9,
    "covered_by": [
-    "BBC",
-    "CNBC",
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -77,6 +73,21 @@
    "releases": []
   },
   {
+   "id": "e36940507d3cee3e",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+   "summary": "The $30 billion hemp-derived THC industry is collapsing after a congressional ban.",
+   "link": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-25T20:00:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4.0,
+   "covered_by": null,
+   "releases": []
+  },
+  {
    "id": "2e6ff62e0eadf89d",
    "source": "WSJ",
    "section": "World",
@@ -121,24 +132,45 @@
    "score": 4,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "b94221e717fa6fb0",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-   "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-   "published": "2026-12-25T15:19:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "ab39b65490ccf60f",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
+   "summary": "That’s a big tax hit, and it doesn’t include border taxes on steel and aluminum.",
+   "link": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-25T20:02:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 9,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "04bda9eaa269b370",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+   "summary": "US military says no major long-range attacks reported during Ukraine ceasefire Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+   "published": "2026-12-25T17:15:02Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "ce567434f3b07283",
    "source": "Reuters",
@@ -158,24 +190,6 @@
    "releases": []
   },
   {
-   "id": "2176667938076406",
-   "source": "BBC",
-   "section": "World",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T20:56:02Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
    "id": "a49f341d36fa27b7",
    "source": "BBC",
    "section": "World",
@@ -189,27 +203,6 @@
    "score": 3,
    "covered_by": [
     "BBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "356a83d86c60cbef",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-   "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "published": "2026-12-24T15:31:26Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": [
-    "BBC",
-    "CNBC",
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -718,5 +711,5 @@
   }
  },
  "quotes_updated": "2026-12-25T17:29:47Z",
- "market_open": true
+ "market_open": false
 }

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25T17:29:47Z",
- "market_open": true,
+ "market_open": false,
  "groups": {
   "Indexes (ETFs)": [
    "SPY",
@@ -1069,10 +1069,10 @@
    "low": 147.02,
    "prev_close": 147.92,
    "time": "2026-12-24T21:00:00Z",
-   "ytd": -7.36,
-   "r1y": -7.72,
-   "r5y": 630.15,
-   "history_from": "2021-11-19"
+   "ytd": -7.22,
+   "r1y": -7.58,
+   "r5y": 631.29,
+   "history_from": "2021-11-26"
   },
   "PLD": {
    "name": "Prologis",
