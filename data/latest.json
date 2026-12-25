@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T23:17:49Z",
+ "generated": "2026-12-25T03:15:03Z",
  "wsj_top": [
   {
    "id": "f2c18d73f3270da2",
@@ -25,64 +25,6 @@
    ]
   },
   {
-   "id": "c418cf5dec606ca6",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-   "summary": "In an interview, Trump said Cuba has a “beautiful coastline” but “no oil.”",
-   "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-   "published": "2026-12-24T02:00:00Z",
-   "topics": [
-    "markets",
-    "geopolitics",
-    "wealth"
-   ],
-   "score": 8,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "6e0ca9e5a779f853",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
-   "summary": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-   "published": "2026-12-24T01:58:00Z",
-   "topics": [
-    "markets",
-    "politics",
-    "geopolitics"
-   ],
-   "score": 8,
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  }
- ],
- "wsj_more": [
-  {
-   "id": "fd357aa3d5b64f9c",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-   "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-   "published": "2026-12-24T01:07:00Z",
-   "topics": [
-    "markets",
-    "economy"
-   ],
-   "score": 8,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
    "id": "34f2568951b2882f",
    "source": "WSJ",
    "section": "Politics",
@@ -95,6 +37,43 @@
     "geopolitics"
    ],
    "score": 7,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "fd0cd1c38304c20e",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "We end 2026 where we began—with President Trump threatening military force against Cuba. Read more in today’s WSJ Politics Newsletter:",
+   "summary": "Plus, JD Vance’s presidential bid has reopened deep divisions within the GOP, and House Democrats prepare for legal battles with the White House.",
+   "link": "https://www.wsj.com/politics/policy/is-trump-going-to-invade-cuba-ce157fa1?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-24T11:46:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 7,
+   "covered_by": [
+    "BBC",
+    "WSJ"
+   ],
+   "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "d7a52e88b0d333ca",
+   "source": "WSJ",
+   "section": "World",
+   "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+   "summary": "Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.",
+   "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews",
+   "published": "2026-12-25T02:00:00Z",
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "score": 6,
    "covered_by": null,
    "releases": []
   },
@@ -145,27 +124,25 @@
    "score": 6,
    "covered_by": null,
    "releases": []
+  },
+  {
+   "id": "43068471b52267a7",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
+   "summary": "Bank of Japan Gov. Kazuo Ueda emphasized the importance of artificial intelligence in policymaking, with the timing of the next rate hike in focus after the central bank lifted its policy rate to a 31-year high last week.",
+   "link": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed",
+   "published": "2026-12-24T04:54:00Z",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
   }
  ],
  "breaking": [
-  {
-   "id": "589e988e4dc3828e",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "published": "2026-12-24T12:17:02Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
   {
    "id": "2176667938076406",
    "source": "BBC",
@@ -204,6 +181,24 @@
    "releases": []
   },
   {
+   "id": "a49f341d36fa27b7",
+   "source": "BBC",
+   "section": "World",
+   "title": "Why talk of US military action against Cuba is growing",
+   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T15:55:15Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
    "id": "356a83d86c60cbef",
    "source": "Reuters",
    "section": "Market News",
@@ -217,66 +212,46 @@
    ],
    "score": 5,
    "covered_by": [
+    "BBC",
+    "CNBC",
     "Reuters",
     "WSJ"
    ],
    "releases": []
   },
   {
-   "id": "9ebfc2a82bdf6ffa",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "published": "2026-12-23T22:03:00Z",
+   "id": "589e988e4dc3828e",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "published": "2026-12-24T12:17:02Z",
    "topics": [
-    "politics",
-    "geopolitics"
+    "politics"
    ],
-   "score": 5,
+   "score": 2,
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "4d86d8288f403481",
+   "source": "BBC",
+   "section": "Business",
+   "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T11:22:53Z",
+   "topics": [
+    "corporate"
+   ],
+   "score": 2,
    "covered_by": [
     "BBC",
-    "CNBC",
     "MarketWatch",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "95eab91e87a2f63e",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "published": "2026-12-23T17:48:13Z",
-   "topics": [
-    "markets",
-    "economy"
-   ],
-   "score": 5.5,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "26538d01f9f07939",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "published": "2026-12-23T18:14:15Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "CNBC",
     "WSJ"
    ],
    "releases": []
