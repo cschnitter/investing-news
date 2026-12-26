@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:10:47Z",
+ "generated": "2026-12-26T02:27:56Z",
  "wsj_top": [
   {
    "id": "ab39b65490ccf60f",
@@ -20,56 +20,18 @@
    "releases": []
   },
   {
-   "id": "34f2568951b2882f",
+   "id": "1aa924b17d4e1419",
    "source": "WSJ",
-   "section": "Politics",
-   "title": "The president has criticized the legislation, arguing it could hurt the U.S. chips industry",
-   "summary": "The president previously criticized the bill, arguing it would harm the U.S. chip industry and potentially trigger a trade war with China.",
-   "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-24T23:03:00Z",
+   "section": "U.S. Business",
+   "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
+   "summary": "After years of shocks, executives have learned that customers will mostly pay up, creating a stubborn inflation threat for the Fed.",
+   "link": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T02:00:00Z",
    "topics": [
-    "politics",
-    "geopolitics"
+    "economy"
    ],
-   "score": 7,
+   "score": 6.0,
    "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "d7a52e88b0d333ca",
-   "source": "WSJ",
-   "section": "World",
-   "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-   "summary": "Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.",
-   "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews",
-   "published": "2026-12-25T02:00:00Z",
-   "topics": [
-    "economy",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  }
- ],
- "wsj_more": [
-  {
-   "id": "0b7a4c172e8a1ed9",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-   "summary": "Across the island, there is anxiety, uncertainty and, in some cases, optimism about the prospect of U.S. military action.",
-   "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
-   "published": "2026-12-25T01:00:00Z",
-   "topics": [
-    "economy",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": [
-    "BBC",
-    "WSJ"
-   ],
    "releases": []
   },
   {
@@ -86,7 +48,9 @@
    "score": 4.0,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "2e6ff62e0eadf89d",
    "source": "WSJ",
@@ -128,6 +92,36 @@
    "topics": [
     "economy",
     "politics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "b94221e717fa6fb0",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+   "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+   "published": "2026-12-25T15:19:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "d97ba8be3e2e00e5",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+   "summary": "Kyivites are determined to celebrate the holiday even as the volume of incoming Russian fire has been greater than ever.",
+   "link": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+   "published": "2026-12-25T12:27:00Z",
+   "topics": [
+    "geopolitics"
    ],
    "score": 4,
    "covered_by": null,
@@ -186,6 +180,24 @@
    "covered_by": [
     "BBC",
     "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "2176667938076406",
+   "source": "BBC",
+   "section": "World",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T20:56:02Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "WSJ"
    ],
    "releases": []
   },
@@ -547,7 +559,7 @@
    "ytd": 17.0,
    "r1y": 15.13,
    "r5y": 101.0,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLF": {
    "name": "Financials",
@@ -563,7 +575,7 @@
    "ytd": 4.04,
    "r1y": 2.24,
    "r5y": 57.19,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLY": {
    "name": "Consumer Disc.",
@@ -579,7 +591,7 @@
    "ytd": 0.54,
    "r1y": -2.07,
    "r5y": 22.25,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLP": {
    "name": "Consumer Staples",
@@ -595,7 +607,7 @@
    "ytd": 17.96,
    "r1y": 17.3,
    "r5y": 35.4,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLV": {
    "name": "Health Care",
@@ -611,7 +623,7 @@
    "ytd": 19.14,
    "r1y": 18.37,
    "r5y": 41.27,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLI": {
    "name": "Industrials",
@@ -627,7 +639,7 @@
    "ytd": 10.62,
    "r1y": 8.95,
    "r5y": 75.84,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLC": {
    "name": "Communication Svcs",
@@ -643,7 +655,7 @@
    "ytd": 1.52,
    "r1y": 1.2,
    "r5y": 59.51,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLE": {
    "name": "Energy",

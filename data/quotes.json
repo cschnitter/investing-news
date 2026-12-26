@@ -368,7 +368,7 @@
    "ytd": 4.04,
    "r1y": 2.24,
    "r5y": 57.19,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLK": {
    "name": "Info Tech",
@@ -384,7 +384,7 @@
    "ytd": 17.0,
    "r1y": 15.13,
    "r5y": 101.0,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLE": {
    "name": "Energy",
@@ -416,7 +416,7 @@
    "ytd": 19.14,
    "r1y": 18.37,
    "r5y": 41.27,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLY": {
    "name": "Consumer Disc.",
@@ -432,7 +432,7 @@
    "ytd": 0.54,
    "r1y": -2.07,
    "r5y": 22.25,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "SPCX": {
    "name": "SpaceX",
@@ -1248,7 +1248,7 @@
    "ytd": 17.96,
    "r1y": 17.3,
    "r5y": 35.4,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLI": {
    "name": "Industrials",
@@ -1264,7 +1264,7 @@
    "ytd": 10.62,
    "r1y": 8.95,
    "r5y": 75.84,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLC": {
    "name": "Communication Svcs",
@@ -1280,7 +1280,7 @@
    "ytd": 1.52,
    "r1y": 1.2,
    "r5y": 59.51,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLU": {
    "name": "Utilities",
