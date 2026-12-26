@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:02:49Z",
+ "generated": "2026-12-26T15:40:25Z",
  "wsj_top": [
   {
    "id": "ab39b65490ccf60f",
@@ -19,6 +19,39 @@
    ],
    "releases": []
   },
+  {
+   "id": "1690bcfb0bfba9e4",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+   "summary": "Plus, North Korean hackers used American AI to steal faces, files and crypto, and the year ahead in cars looks stranger than you might think.",
+   "link": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T12:02:00Z",
+   "topics": [
+    "economy"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "cd979f96fdcb87b6",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Sarah Huckabee Sanders argues Republicans should return to traditional conservative principles rather than embrace economic populism as the party looks toward 2028",
+   "summary": "The Arkansas governor, a former White House press secretary, was a rare Republican bright spot in the midterms. Now she is in the mix of possible 2028 presidential candidates.",
+   "link": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-26T10:00:00Z",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "wsj_more": [
   {
    "id": "1aa924b17d4e1419",
    "source": "WSJ",
@@ -48,9 +81,7 @@
    "score": 4.0,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
   {
    "id": "2e6ff62e0eadf89d",
    "source": "WSJ",
@@ -92,36 +123,6 @@
    "topics": [
     "economy",
     "politics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "b94221e717fa6fb0",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-   "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-   "published": "2026-12-25T15:19:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "d97ba8be3e2e00e5",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
-   "summary": "Kyivites are determined to celebrate the holiday even as the volume of incoming Russian fire has been greater than ever.",
-   "link": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
-   "published": "2026-12-25T12:27:00Z",
-   "topics": [
-    "geopolitics"
    ],
    "score": 4,
    "covered_by": null,
@@ -288,6 +289,21 @@
    ]
   },
   {
+   "id": "eed2883a2ff28865",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Wall Street gains, oil dips after US inflation report - Reuters",
+   "summary": "Wall Street gains, oil dips after US inflation report Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "published": "2026-12-23T22:25:00Z",
+   "releases": [
+    "CPI (Inflation)"
+   ],
+   "score": 8,
+   "cluster": "eed2883a2ff28865",
+   "covered_by": null
+  },
+  {
    "id": "991b6cad34df62d7",
    "source": "WSJ",
    "section": "Markets",
@@ -317,21 +333,6 @@
    ],
    "score": 7,
    "cluster": "ba51df42fb0b5b6d",
-   "covered_by": null
-  },
-  {
-   "id": "0350c44882ffd917",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "Canada GDP Tracking Weaker After Return to Growth in October",
-   "summary": "Gross domestic product rose 0.2 % from the month before in October, recouping some of the 0.3% contraction a month prior, Statistics Canada said. The agency’s advance data indicates output edged down 0.1% in November.",
-   "link": "https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c?mod=rss_socialeconomyfeed",
-   "published": "2026-12-23T16:14:00Z",
-   "releases": [
-    "GDP"
-   ],
-   "score": 10,
-   "cluster": "0350c44882ffd917",
    "covered_by": null
   }
  ],
