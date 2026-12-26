@@ -1,24 +1,6 @@
 {
- "generated": "2026-12-26T19:47:02Z",
+ "generated": "2026-12-26T23:11:21Z",
  "wsj_top": [
-  {
-   "id": "ab39b65490ccf60f",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
-   "summary": "That’s a big tax hit, and it doesn’t include border taxes on steel and aluminum.",
-   "link": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-25T20:02:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 9,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": []
-  },
   {
    "id": "1690bcfb0bfba9e4",
    "source": "WSJ",
@@ -49,9 +31,7 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
   {
    "id": "1aa924b17d4e1419",
    "source": "WSJ",
@@ -66,7 +46,9 @@
    "score": 6.0,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "4d46d33518773146",
    "source": "WSJ",
@@ -79,21 +61,6 @@
     "geopolitics"
    ],
    "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "e36940507d3cee3e",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
-   "summary": "The $30 billion hemp-derived THC industry is collapsing after a congressional ban.",
-   "link": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-25T20:00:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 4.0,
    "covered_by": null,
    "releases": []
   },
@@ -126,9 +93,53 @@
    "score": 3,
    "covered_by": null,
    "releases": []
+  },
+  {
+   "id": "d5c583a272b65381",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people",
+   "summary": "Naples is straining to recruit and retain the young people needed to provide services to older residents.",
+   "link": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_socialeconomyfeed",
+   "published": "2026-12-26T15:00:00Z",
+   "topics": [],
+   "score": 2,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "da76f365b82e229c",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
+   "summary": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
+   "link": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
+   "published": "2026-12-26T03:00:00Z",
+   "topics": [],
+   "score": 1,
+   "covered_by": null,
+   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "1eb8814702ace6ce",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
+   "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "published": "2026-12-26T21:26:15Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "8895e8d3bb96e98e",
    "source": "Reuters",
@@ -198,24 +209,6 @@
    "covered_by": [
     "BBC",
     "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "2176667938076406",
-   "source": "BBC",
-   "section": "World",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T20:56:02Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "WSJ"
    ],
    "releases": []
   },
@@ -718,6 +711,6 @@
    "history_from": "2021-11-26"
   }
  },
- "quotes_updated": "2026-12-26T09:02:19Z",
+ "quotes_updated": "2026-12-26T23:10:56Z",
  "market_open": false
 }
