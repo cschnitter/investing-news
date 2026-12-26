@@ -400,7 +400,7 @@
    "ytd": 42.53,
    "r1y": 44.17,
    "r5y": 167.55,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLV": {
    "name": "Health Care",
@@ -1296,7 +1296,7 @@
    "ytd": 5.33,
    "r1y": 5.1,
    "r5y": 45.6,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLRE": {
    "name": "Real Estate",
@@ -1312,7 +1312,7 @@
    "ytd": 15.73,
    "r1y": 15.24,
    "r5y": 7.31,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLB": {
    "name": "Materials",
@@ -1328,7 +1328,7 @@
    "ytd": 11.97,
    "r1y": 10.13,
    "r5y": 24.71,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   }
  },
  "watchlists": {}

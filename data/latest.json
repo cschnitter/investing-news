@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:40:25Z",
+ "generated": "2026-12-26T19:47:02Z",
  "wsj_top": [
   {
    "id": "ab39b65490ccf60f",
@@ -68,6 +68,21 @@
    "releases": []
   },
   {
+   "id": "4d46d33518773146",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Houthi Attack Kills 2 in Saudi Capital",
+   "summary": "The strike comes as the kingdom targets Houthi energy infrastructure and war escalates.",
+   "link": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+   "published": "2026-12-26T16:49:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
    "id": "e36940507d3cee3e",
    "source": "WSJ",
    "section": "U.S. Business",
@@ -83,53 +98,55 @@
    "releases": []
   },
   {
-   "id": "2e6ff62e0eadf89d",
+   "id": "4eac270cd4179394",
    "source": "WSJ",
-   "section": "World",
-   "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
-   "summary": "European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.",
-   "link": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-   "published": "2026-12-25T17:01:00Z",
+   "section": "U.S. Business",
+   "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+   "summary": "Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.",
+   "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T11:00:00Z",
    "topics": [
-    "geopolitics"
+    "economy"
    ],
-   "score": 4,
+   "score": 3,
    "covered_by": null,
    "releases": []
   },
   {
-   "id": "523693e30e9414e4",
+   "id": "83f29c79c541c1da",
    "source": "WSJ",
-   "section": "World",
-   "title": "Opinion | The Blind Spots in Rahm Emanuel’s Middle East Thinking",
-   "summary": "The tenuous hold of the Syrian government on various armed factions and the immense Turkish influence inside Syria are future problems for the U.S.",
-   "link": "https://www.wsj.com/opinion/the-blind-spots-in-rahm-emanuels-middle-east-thinking-9def2007?mod=rss_worldnews",
-   "published": "2026-12-25T16:51:00Z",
+   "section": "U.S. Business",
+   "title": "News Quiz for Dec. 26, 2026",
+   "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz",
+   "link": "https://www.wsj.com/articles/news-quiz-for-dec-26-2026-19607215?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T11:00:00Z",
    "topics": [
-    "geopolitics"
+    "markets"
    ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "52bf382e8f3d2ba7",
-   "source": "WSJ",
-   "section": "U.S. News",
-   "title": "Opinion | Where’s the GOP Optimism?",
-   "summary": "The American public gets inundated with negative press, while Republicans do little to counter the rhetoric.",
-   "link": "https://www.wsj.com/opinion/wheres-the-gop-optimism-30c3cc73?mod=rss_usnews",
-   "published": "2026-12-25T16:49:00Z",
-   "topics": [
-    "economy",
-    "politics"
-   ],
-   "score": 4,
+   "score": 3,
    "covered_by": null,
    "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "8895e8d3bb96e98e",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
+   "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+   "published": "2026-12-26T17:16:45Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "ab39b65490ccf60f",
    "source": "WSJ",
@@ -216,24 +233,6 @@
    "score": 3,
    "covered_by": [
     "BBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "589e988e4dc3828e",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "published": "2026-12-24T12:17:02Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -668,7 +667,7 @@
    "ytd": 42.53,
    "r1y": 44.17,
    "r5y": 167.55,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLU": {
    "name": "Utilities",
@@ -684,7 +683,7 @@
    "ytd": 5.33,
    "r1y": 5.1,
    "r5y": 45.6,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLRE": {
    "name": "Real Estate",
@@ -700,7 +699,7 @@
    "ytd": 15.73,
    "r1y": 15.24,
    "r5y": 7.31,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "XLB": {
    "name": "Materials",
@@ -716,7 +715,7 @@
    "ytd": 11.97,
    "r1y": 10.13,
    "r5y": 24.71,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   }
  },
  "quotes_updated": "2026-12-26T09:02:19Z",
