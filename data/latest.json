@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-27T02:41:10Z",
+ "generated": "2026-12-27T09:31:59Z",
  "wsj_top": [
+  {
+   "id": "e73358f706507ac8",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
+   "summary": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
+   "link": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews",
+   "published": "2026-12-27T03:00:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "1690bcfb0bfba9e4",
    "source": "WSJ",
@@ -31,7 +47,9 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "65a888d5ac680f4c",
    "source": "WSJ",
@@ -46,9 +64,37 @@
    "score": 5,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "f7535e377f0d8e77",
+   "source": "WSJ",
+   "section": "World",
+   "title": "See How China’s Navy Is Advancing in the Pacific",
+   "summary": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
+   "link": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
+   "published": "2026-12-27T03:00:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "923c6a9c4428945b",
+   "source": "WSJ",
+   "section": "World",
+   "title": "The Clue Linking a Chain of European Disasters to Sabotage",
+   "summary": "Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.",
+   "link": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews",
+   "published": "2026-12-27T03:00:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "9397bb2a7cb439e0",
    "source": "WSJ",
@@ -76,51 +122,6 @@
     "geopolitics"
    ],
    "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "503dbd54dc51cf5a",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-   "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-   "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
-   "published": "2026-12-27T02:00:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 3,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "4eac270cd4179394",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
-   "summary": "Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.",
-   "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-26T11:00:00Z",
-   "topics": [
-    "economy"
-   ],
-   "score": 3,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "83f29c79c541c1da",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "News Quiz for Dec. 26, 2026",
-   "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz",
-   "link": "https://www.wsj.com/articles/news-quiz-for-dec-26-2026-19607215?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-26T11:00:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 3,
    "covered_by": null,
    "releases": []
   }
