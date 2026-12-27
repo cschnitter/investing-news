@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:38:34Z",
+ "generated": "2026-12-27T21:01:00Z",
  "wsj_top": [
   {
    "id": "a5c50763d583a80c",
@@ -20,6 +20,21 @@
    "releases": []
   },
   {
+   "id": "0c57a84a63533084",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
+   "summary": "The president says an executive order will ban remittances.",
+   "link": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-27T20:39:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
    "id": "e73358f706507ac8",
    "source": "WSJ",
    "section": "World",
@@ -32,6 +47,24 @@
     "geopolitics"
    ],
    "score": 6,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "563d2499e62883f2",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+   "summary": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+   "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+   "published": "2026-12-27T16:49:00Z",
+   "topics": [
+    "markets",
+    "politics"
+   ],
+   "score": 5,
    "covered_by": null,
    "releases": []
   },
@@ -49,9 +82,22 @@
    "score": 5,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "2db678474e1e47ee",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "Since President Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert. History shows such rules can be hard to unwind.",
+   "summary": "History shows that measures impeding global trade can be hard to unwind.",
+   "link": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19?mod=rss_socialeconomyfeed",
+   "published": "2026-12-27T18:00:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "6e3d08e140c56bd0",
    "source": "WSJ",
@@ -84,54 +130,45 @@
    "score": 4,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "923c6a9c4428945b",
-   "source": "WSJ",
-   "section": "World",
-   "title": "The Clue Linking a Chain of European Disasters to Sabotage",
-   "summary": "Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.",
-   "link": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews",
-   "published": "2026-12-27T03:00:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "9397bb2a7cb439e0",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "Democrats debate how to balance border security, immigration enforcement and pathways to citizenship as they prepare for the 2028 presidential race",
-   "summary": "Early fissures are emerging on an issue that cost Democrats in 2024 and will be a key focus for presidential hopefuls.",
-   "link": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-27T02:00:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "4d46d33518773146",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Houthi Attack Kills 2 in Saudi Capital",
-   "summary": "The strike comes as the kingdom targets Houthi energy infrastructure and war escalates.",
-   "link": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
-   "published": "2026-12-26T16:49:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "e4470d340be170a5",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "published": "2026-12-27T20:39:34Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 2,
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "a992a043733d1819",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
+   "summary": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
+   "published": "2026-12-27T16:02:58Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 2,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "acc2ebfb869d7768",
    "source": "Reuters",
@@ -187,31 +224,13 @@
    "releases": []
   },
   {
-   "id": "1eb8814702ace6ce",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
-   "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "published": "2026-12-26T21:26:15Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "8895e8d3bb96e98e",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
-   "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-   "published": "2026-12-26T17:16:45Z",
+   "id": "9daec0d7d723947f",
+   "source": "BBC",
+   "section": "World",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T12:01:12Z",
    "topics": [
     "geopolitics"
    ],
