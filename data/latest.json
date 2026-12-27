@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:11:21Z",
+ "generated": "2026-12-27T02:41:10Z",
  "wsj_top": [
   {
    "id": "1690bcfb0bfba9e4",
@@ -33,22 +33,37 @@
    "releases": []
   },
   {
-   "id": "1aa924b17d4e1419",
+   "id": "65a888d5ac680f4c",
    "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
-   "summary": "After years of shocks, executives have learned that customers will mostly pay up, creating a stubborn inflation threat for the Fed.",
-   "link": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-26T02:00:00Z",
+   "section": "Economy",
+   "title": "China Industrial Profit Growth Slows in November",
+   "summary": "",
+   "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_socialeconomyfeed",
+   "published": "2026-12-27T01:53:00Z",
    "topics": [
-    "economy"
+    "geopolitics"
    ],
-   "score": 6.0,
+   "score": 5,
    "covered_by": null,
    "releases": []
   }
  ],
  "wsj_more": [
+  {
+   "id": "9397bb2a7cb439e0",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Democrats debate how to balance border security, immigration enforcement and pathways to citizenship as they prepare for the 2028 presidential race",
+   "summary": "Early fissures are emerging on an issue that cost Democrats in 2024 and will be a key focus for presidential hopefuls.",
+   "link": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-27T02:00:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "4d46d33518773146",
    "source": "WSJ",
@@ -61,6 +76,21 @@
     "geopolitics"
    ],
    "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "503dbd54dc51cf5a",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+   "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+   "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+   "published": "2026-12-27T02:00:00Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 3,
    "covered_by": null,
    "releases": []
   },
@@ -91,32 +121,6 @@
     "markets"
    ],
    "score": 3,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "d5c583a272b65381",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people",
-   "summary": "Naples is straining to recruit and retain the young people needed to provide services to older residents.",
-   "link": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_socialeconomyfeed",
-   "published": "2026-12-26T15:00:00Z",
-   "topics": [],
-   "score": 2,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "da76f365b82e229c",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
-   "summary": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
-   "link": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
-   "published": "2026-12-26T03:00:00Z",
-   "topics": [],
-   "score": 1,
    "covered_by": null,
    "releases": []
   }
@@ -209,24 +213,6 @@
    "covered_by": [
     "BBC",
     "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "a49f341d36fa27b7",
-   "source": "BBC",
-   "section": "World",
-   "title": "Why talk of US military action against Cuba is growing",
-   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T15:55:15Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "WSJ"
    ],
    "releases": []
   }
