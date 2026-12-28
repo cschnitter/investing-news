@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-27T21:01:00Z",
+ "generated": "2026-12-28T00:58:11Z",
  "wsj_top": [
+  {
+   "id": "bdd1b75b3a0d16e4",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+   "summary": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law",
+   "link": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+   "published": "2026-12-28T00:10:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 9,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "a5c50763d583a80c",
    "source": "WSJ",
@@ -19,6 +40,24 @@
    "covered_by": null,
    "releases": []
   },
+  {
+   "id": "60ea090eebe8543e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+   "summary": "Oil fell amid year-end-holiday-thinned trade, but may be supported by tensions in the Middle East.",
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+   "published": "2026-12-27T23:55:00Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  }
+ ],
+ "wsj_more": [
   {
    "id": "0c57a84a63533084",
    "source": "WSJ",
@@ -49,9 +88,23 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "372e87603eaf9dfc",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+   "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+   "published": "2026-12-28T00:29:00Z",
+   "topics": [
+    "markets",
+    "politics"
+   ],
+   "score": 5,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "563d2499e62883f2",
    "source": "WSJ",
@@ -82,57 +135,30 @@
    "score": 5,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "breaking": [
   {
-   "id": "2db678474e1e47ee",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "Since President Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert. History shows such rules can be hard to unwind.",
-   "summary": "History shows that measures impeding global trade can be hard to unwind.",
-   "link": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19?mod=rss_socialeconomyfeed",
-   "published": "2026-12-27T18:00:00Z",
+   "id": "93e9c341a7611600",
+   "source": "BBC",
+   "section": "Business",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T22:57:46Z",
    "topics": [
-    "politics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "6e3d08e140c56bd0",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
-   "summary": "The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
-   "link": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
-   "published": "2026-12-27T14:37:00Z",
-   "topics": [
+    "politics",
     "geopolitics"
    ],
-   "score": 4,
+   "score": 5,
    "covered_by": [
+    "BBC",
+    "CNBC",
     "Reuters",
     "WSJ"
    ],
    "releases": []
   },
-  {
-   "id": "f7535e377f0d8e77",
-   "source": "WSJ",
-   "section": "World",
-   "title": "See How China’s Navy Is Advancing in the Pacific",
-   "summary": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
-   "link": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
-   "published": "2026-12-27T03:00:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  }
- ],
- "breaking": [
   {
    "id": "e4470d340be170a5",
    "source": "Reuters",
@@ -146,8 +172,27 @@
    ],
    "score": 2,
    "covered_by": [
+    "CNBC",
     "Reuters",
     "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "bb3d9ee154319a62",
+   "source": "MarketWatch",
+   "section": "Top Stories",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "published": "2026-12-27T18:29:00Z",
+   "topics": [
+    "markets"
+   ],
+   "score": 2,
+   "covered_by": [
+    "CNBC",
+    "MarketWatch"
    ],
    "releases": []
   },
@@ -170,20 +215,20 @@
    "releases": []
   },
   {
-   "id": "acc2ebfb869d7768",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-   "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-   "published": "2026-12-27T14:27:56Z",
+   "id": "9daec0d7d723947f",
+   "source": "BBC",
+   "section": "World",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T12:01:12Z",
    "topics": [
     "geopolitics"
    ],
    "score": 3,
    "covered_by": [
-    "Reuters",
-    "WSJ"
+    "BBC",
+    "Reuters"
    ],
    "releases": []
   },
@@ -222,27 +267,42 @@
     "Reuters"
    ],
    "releases": []
-  },
-  {
-   "id": "9daec0d7d723947f",
-   "source": "BBC",
-   "section": "World",
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T12:01:12Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "7af0d8aceee6b2b9",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "2 big things we're watching in the stock market in the week ahead",
+   "summary": "The Federal Reserve's December meeting minutes are the main event.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "published": "2026-12-27T22:30:10Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 6.5,
+   "cluster": "bb3d9ee154319a62",
+   "covered_by": [
+    "CNBC",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "1a8aacdd8dc8369a",
+   "source": "WSJ",
+   "section": "U.S. News",
+   "title": "Opinion | Diversity Hiring: The Uncomfortable Truth",
+   "summary": "A study of academia finds that minorities get more-prestigious jobs with less-impressive credentials.",
+   "link": "https://www.wsj.com/opinion/diversity-hiring-the-uncomfortable-truth-d36b9a46?mod=rss_usnews",
+   "published": "2026-12-27T21:44:00Z",
+   "releases": [
+    "Jobs Report"
+   ],
+   "score": 3,
+   "cluster": "1a8aacdd8dc8369a",
+   "covered_by": null
+  },
   {
    "id": "55d504604f6d1033",
    "source": "CNBC",
@@ -304,38 +364,6 @@
    ],
    "score": 8,
    "cluster": "eed2883a2ff28865",
-   "covered_by": null
-  },
-  {
-   "id": "991b6cad34df62d7",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Chip Stocks Swing On Trump Question",
-   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-   "published": "2026-12-23T21:26:00Z",
-   "releases": [
-    "CPI (Inflation)"
-   ],
-   "score": 9.5,
-   "cluster": "991b6cad34df62d7",
-   "covered_by": [
-    "WSJ"
-   ]
-  },
-  {
-   "id": "ba51df42fb0b5b6d",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "House Democrats are expanding the legislative chamber’s legal office in preparation for aggressive oversight and courtroom showdowns with President Trump",
-   "summary": "Incoming House Speaker Hakeem Jeffries is hiring a prominent lawyer to be general counsel and expand staff.",
-   "link": "https://www.wsj.com/politics/policy/house-democrats-bulk-up-legal-office-in-anticipation-of-battles-with-white-house-d2eded2a?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-23T18:59:00Z",
-   "releases": [
-    "Jobs Report"
-   ],
-   "score": 7,
-   "cluster": "ba51df42fb0b5b6d",
    "covered_by": null
   }
  ],
