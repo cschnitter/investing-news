@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:58:11Z",
+ "generated": "2026-12-28T08:01:29Z",
  "wsj_top": [
   {
    "id": "bdd1b75b3a0d16e4",
@@ -41,6 +41,42 @@
    "releases": []
   },
   {
+   "id": "499f2fb1abfea2d3",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Falls Amid Expectations for More Rate Hikes",
+   "summary": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+   "published": "2026-12-28T02:52:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 7.5,
+   "covered_by": null,
+   "releases": [
+    "Fed / FOMC"
+   ]
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "78c0cb6532ed2881",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+   "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
+   "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+   "published": "2026-12-28T05:12:00Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
    "id": "60ea090eebe8543e",
    "source": "WSJ",
    "section": "Markets",
@@ -55,9 +91,7 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
   {
    "id": "0c57a84a63533084",
    "source": "WSJ",
@@ -70,38 +104,6 @@
     "politics"
    ],
    "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "e73358f706507ac8",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
-   "summary": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
-   "link": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews",
-   "published": "2026-12-27T03:00:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "372e87603eaf9dfc",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
-   "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
-   "published": "2026-12-28T00:29:00Z",
-   "topics": [
-    "markets",
-    "politics"
-   ],
-   "score": 5,
    "covered_by": null,
    "releases": []
   },
@@ -122,22 +124,41 @@
    "releases": []
   },
   {
-   "id": "65a888d5ac680f4c",
+   "id": "0d8fe8e506d030f8",
    "source": "WSJ",
-   "section": "Economy",
-   "title": "China Industrial Profit Growth Slows in November",
-   "summary": "",
-   "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_socialeconomyfeed",
-   "published": "2026-12-27T01:53:00Z",
+   "section": "World",
+   "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+   "summary": "The country is harnessing its expertise as it experiments with robots across a range of applications.",
+   "link": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_worldnews",
+   "published": "2026-12-28T03:00:00Z",
    "topics": [
     "geopolitics"
    ],
-   "score": 5,
+   "score": 4,
    "covered_by": null,
    "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "e4470d340be170a5",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "published": "2026-12-27T20:39:34Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 2,
+   "covered_by": [
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "93e9c341a7611600",
    "source": "BBC",
@@ -153,25 +174,6 @@
    "score": 5,
    "covered_by": [
     "BBC",
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "e4470d340be170a5",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-   "published": "2026-12-27T20:39:34Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
     "CNBC",
     "Reuters",
     "WSJ"
@@ -197,17 +199,15 @@
    "releases": []
   },
   {
-   "id": "a992a043733d1819",
+   "id": "51ac8a207fea8b11",
    "source": "Reuters",
    "section": "Market News",
-   "title": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
-   "summary": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
-   "published": "2026-12-27T16:02:58Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
+   "title": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
+   "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+   "published": "2026-12-27T20:18:44Z",
+   "topics": [],
+   "score": 0,
    "covered_by": [
     "BBC",
     "Reuters"
@@ -271,6 +271,36 @@
  ],
  "econ_articles": [
   {
+   "id": "499f2fb1abfea2d3",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Falls Amid Expectations for More Rate Hikes",
+   "summary": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+   "published": "2026-12-28T02:52:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 7.5,
+   "cluster": "499f2fb1abfea2d3",
+   "covered_by": null
+  },
+  {
+   "id": "3c7ecbbeb993096c",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "published": "2026-12-28T02:29:02Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 9,
+   "cluster": "3c7ecbbeb993096c",
+   "covered_by": null
+  },
+  {
    "id": "7af0d8aceee6b2b9",
    "source": "CNBC",
    "section": "Top News",
@@ -331,39 +361,6 @@
    ],
    "score": 6.5,
    "cluster": "d270cca57946f525",
-   "covered_by": null
-  },
-  {
-   "id": "f2c18d73f3270da2",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-   "summary": "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
-   "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
-   "published": "2026-12-24T09:53:00Z",
-   "releases": [
-    "CPI (Inflation)"
-   ],
-   "score": 12.5,
-   "cluster": "356a83d86c60cbef",
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ]
-  },
-  {
-   "id": "eed2883a2ff28865",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Wall Street gains, oil dips after US inflation report - Reuters",
-   "summary": "Wall Street gains, oil dips after US inflation report Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "published": "2026-12-23T22:25:00Z",
-   "releases": [
-    "CPI (Inflation)"
-   ],
-   "score": 8,
-   "cluster": "eed2883a2ff28865",
    "covered_by": null
   }
  ],
@@ -750,6 +747,6 @@
    "history_from": "2021-11-26"
   }
  },
- "quotes_updated": "2026-12-27T16:38:03Z",
+ "quotes_updated": "2026-12-28T08:00:45Z",
  "market_open": false
 }
