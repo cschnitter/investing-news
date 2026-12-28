@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:01:21Z",
+ "updated": "2026-12-28T18:58:19Z",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -192,8 +192,8 @@
   {
    "id": "VIXCLS",
    "name": "VIX (volatility)",
-   "latest": 15.68,
-   "latest_date": "2026-12-23"
+   "latest": 14.82,
+   "latest_date": "2026-12-24"
   }
  ]
 }
