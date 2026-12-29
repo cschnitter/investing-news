@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-28T18:58:28Z",
+ "generated": "2026-12-29T02:21:06Z",
  "wsj_top": [
+  {
+   "id": "6ae8b57b3dc32fbd",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Rises; Market Attention Turns to Fed Minutes",
+   "summary": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+   "published": "2026-12-29T01:44:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 9,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
   {
    "id": "70e813d9e73e367f",
    "source": "WSJ",
@@ -25,22 +45,27 @@
    "releases": []
   },
   {
-   "id": "b5084d57abeddc50",
+   "id": "2035aeeecdb625b2",
    "source": "WSJ",
-   "section": "World",
-   "title": "Iran Rejects U.S. Move for Direct Negotiations Over War",
-   "summary": "New letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break monthslong deadlock.",
-   "link": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews",
-   "published": "2026-12-28T17:03:00Z",
+   "section": "Markets",
+   "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
+   "summary": "Oil rose in the Asian session. Iran has dismissed a diplomatic effort launched by U.S. Vice President JD Vance earlier this month to start direct negotiations to end the conflict in the Middle East.",
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+   "published": "2026-12-29T01:53:00Z",
    "topics": [
     "markets",
     "politics",
     "geopolitics"
    ],
    "score": 8,
-   "covered_by": null,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "499f2fb1abfea2d3",
    "source": "WSJ",
@@ -58,9 +83,59 @@
    "releases": [
     "Fed / FOMC"
    ]
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "fc678cc6fd8cccdb",
+   "source": "WSJ",
+   "section": "U.S. Business",
+   "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+   "summary": "The country’s well-established car industry, relatively low production costs and accommodating politicians has become a magnet for Chinese car brands.",
+   "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-29T02:00:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 7,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "03b33fa6d95a6ea4",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
+   "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress.",
+   "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
+   "published": "2026-12-28T18:31:00Z",
+   "topics": [
+    "politics",
+    "corporate"
+   ],
+   "score": 7,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "37c62d923af47141",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "President Trump detailed the first direct military confrontation between the U.S. and Cuba’s military on the island nation during a Monday morning telephone interview with the WSJ",
+   "summary": "In a telephone interview, the president said that he wasn’t expecting further strikes and that the attack was necessary for the defense of the U.S. homeland.",
+   "link": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a?mod=rss_socialpoliticsfeed",
+   "published": "2026-12-28T16:35:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 7,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "80541499ff1f0912",
    "source": "WSJ",
@@ -76,72 +151,84 @@
    "score": 7,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "298bae96b962c84b",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-   "summary": "Oil prices moved lower, giving up early gains that followed news of a U.S. strike on a Cuban military base that analysts expect could add some geopolitical risk premium to the market.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
-   "published": "2026-12-28T16:18:00Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "78c0cb6532ed2881",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
-   "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
-   "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
-   "published": "2026-12-28T05:12:00Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "60ea090eebe8543e",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
-   "summary": "Oil fell amid year-end-holiday-thinned trade, but may be supported by tensions in the Middle East.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
-   "published": "2026-12-27T23:55:00Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "0c57a84a63533084",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
-   "summary": "The president says an executive order will ban remittances.",
-   "link": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-27T20:39:00Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "6ae8b57b3dc32fbd",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Rises; Market Attention Turns to Fed Minutes",
+   "summary": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+   "published": "2026-12-29T01:44:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 9,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
+  {
+   "id": "e628589146d045a0",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "published": "2026-12-29T00:21:14Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 6.5,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "a3c8aaea9a04bd2e",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "published": "2026-12-28T16:52:31Z",
+   "topics": [],
+   "score": 0,
+   "covered_by": [
+    "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "a233ba9dabfbb43d",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "World reacts to US military strikes on Cuba - Reuters",
+   "summary": "World reacts to US military strikes on Cuba Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
+   "published": "2026-12-28T14:22:16Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
   {
    "id": "4c98bcf4462958bb",
    "source": "Reuters",
@@ -179,83 +266,41 @@
     "WSJ"
    ],
    "releases": []
-  },
-  {
-   "id": "93e9c341a7611600",
-   "source": "BBC",
-   "section": "Business",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T22:57:46Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": [
-    "BBC",
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "e4470d340be170a5",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-   "published": "2026-12-27T20:39:34Z",
-   "topics": [
-    "politics"
-   ],
-   "score": 2,
-   "covered_by": [
-    "CNBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "51ac8a207fea8b11",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
-   "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-   "published": "2026-12-27T20:18:44Z",
-   "topics": [],
-   "score": 0,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "bb3d9ee154319a62",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "published": "2026-12-27T18:29:00Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 2,
-   "covered_by": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "6ae8b57b3dc32fbd",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Rises; Market Attention Turns to Fed Minutes",
+   "summary": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+   "published": "2026-12-29T01:44:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 9,
+   "cluster": "6ae8b57b3dc32fbd",
+   "covered_by": [
+    "WSJ"
+   ]
+  },
+  {
+   "id": "1e6040e58d4f1ca2",
+   "source": "MarketWatch",
+   "section": "Top Stories",
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "published": "2026-12-28T20:59:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 11.5,
+   "cluster": "1e6040e58d4f1ca2",
+   "covered_by": null
+  },
   {
    "id": "499f2fb1abfea2d3",
    "source": "WSJ",
@@ -318,36 +363,6 @@
    "score": 3,
    "cluster": "1a8aacdd8dc8369a",
    "covered_by": null
-  },
-  {
-   "id": "55d504604f6d1033",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-   "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-   "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-   "published": "2026-12-25T01:00:01Z",
-   "releases": [
-    "Jobs Report"
-   ],
-   "score": 3,
-   "cluster": "55d504604f6d1033",
-   "covered_by": null
-  },
-  {
-   "id": "d270cca57946f525",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-   "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
-   "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-   "published": "2026-12-24T10:37:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 6.5,
-   "cluster": "d270cca57946f525",
-   "covered_by": null
   }
  ],
  "indicators": [
@@ -382,9 +397,9 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 4.14,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-25",
    "previous": 4.14,
-   "previous_date": "2026-12-21",
+   "previous_date": "2026-12-24",
    "change": 0.0
   },
   {
@@ -393,11 +408,11 @@
    "unit": "%",
    "group": "Rates",
    "dashboard": true,
-   "latest": 5.02,
-   "latest_date": "2026-12-22",
-   "previous": 5.02,
-   "previous_date": "2026-12-21",
-   "change": 0.0
+   "latest": 5.04,
+   "latest_date": "2026-12-24",
+   "previous": 5.03,
+   "previous_date": "2026-12-23",
+   "change": 0.01
   },
   {
    "id": "UNRATE",
@@ -734,5 +749,5 @@
   }
  },
  "quotes_updated": "2026-12-28T18:57:52Z",
- "market_open": true
+ "market_open": false
 }
