@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:51:15Z",
+ "updated": "2026-12-29T17:39:20Z",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -174,8 +174,8 @@
   {
    "id": "SP500",
    "name": "S&P 500",
-   "latest": 7430.93,
-   "latest_date": "2026-12-24"
+   "latest": 7418.97,
+   "latest_date": "2026-12-28"
   },
   {
    "id": "NASDAQCOM",
@@ -192,8 +192,8 @@
   {
    "id": "VIXCLS",
    "name": "VIX (volatility)",
-   "latest": 14.82,
-   "latest_date": "2026-12-24"
+   "latest": 15.43,
+   "latest_date": "2026-12-28"
   }
  ]
 }
