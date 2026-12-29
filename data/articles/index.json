@@ -1,14 +1,20 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "total": 21,
+   "wsj": 1,
+   "breaking": 3
+  },
+  {
    "date": "2026-12-28",
-   "total": 140,
-   "wsj": 53,
-   "breaking": 6
+   "total": 165,
+   "wsj": 57,
+   "breaking": 8
   },
   {
    "date": "2026-12-27",
-   "total": 112,
+   "total": 114,
    "wsj": 36,
    "breaking": 9
   },
