@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-29T22:53:14Z",
+ "generated": "2026-12-30T03:29:11Z",
  "wsj_top": [
+  {
+   "id": "b22914a4cc7419f0",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+   "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+   "published": "2026-12-30T02:12:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 10.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
   {
    "id": "d1997de18fe8fae2",
    "source": "WSJ",
@@ -20,37 +40,15 @@
    "releases": []
   },
   {
-   "id": "6ae8b57b3dc32fbd",
+   "id": "8ad06a8825b1d78a",
    "source": "WSJ",
    "section": "Markets",
-   "title": "Gold Rises; Market Attention Turns to Fed Minutes",
-   "summary": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-   "published": "2026-12-29T01:44:00Z",
+   "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
+   "summary": "Treasury yields rose along with their European counterparts after fresh Middle East attacks and U.S. strikes in Cuba revived geopolitical concerns.",
+   "link": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+   "published": "2026-12-29T13:07:00Z",
    "topics": [
     "markets",
-    "economy"
-   ],
-   "score": 9,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": [
-    "Fed / FOMC"
-   ]
-  },
-  {
-   "id": "2035aeeecdb625b2",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
-   "summary": "Oil rose in the Asian session. Iran has dismissed a diplomatic effort launched by U.S. Vice President JD Vance earlier this month to start direct negotiations to end the conflict in the Middle East.",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-   "published": "2026-12-29T01:53:00Z",
-   "topics": [
-    "markets",
-    "politics",
     "geopolitics"
    ],
    "score": 8,
@@ -98,17 +96,34 @@
    "releases": []
   },
   {
-   "id": "fc678cc6fd8cccdb",
+   "id": "a266c171312ac950",
    "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
-   "summary": "The country’s well-established car industry, relatively low production costs and accommodating politicians has become a magnet for Chinese car brands.",
-   "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-29T02:00:00Z",
+   "section": "Markets",
+   "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+   "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year.",
+   "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+   "published": "2026-12-30T03:00:00Z",
    "topics": [
+    "markets",
     "geopolitics"
    ],
-   "score": 7,
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "e4dc6b1ffad97900",
+   "source": "WSJ",
+   "section": "World",
+   "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+   "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
+   "link": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+   "published": "2026-12-30T03:00:00Z",
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "score": 6,
    "covered_by": null,
    "releases": []
   },
@@ -131,25 +146,48 @@
     "WSJ"
    ],
    "releases": []
-  },
-  {
-   "id": "a2d9ca80924dc3f1",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
-   "summary": "Attacks across multiple waterways come as Tehran intensifies its campaign to restrict the flow of oil through the Strait of Hormuz.",
-   "link": "https://www.wsj.com/world/middle-east/seafarers-suffer-deadliest-month-since-march-as-iran-steps-up-strikes-78f5e04b?mod=rss_worldnews",
-   "published": "2026-12-29T15:21:00Z",
-   "topics": [
-    "markets",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "05278eb8bc1cba35",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
+   "summary": "Google says attacker stole code of two Gemini AI models in data breach Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "published": "2026-12-29T15:58:19Z",
+   "topics": [
+    "corporate"
+   ],
+   "score": 2,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "b22914a4cc7419f0",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+   "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+   "published": "2026-12-30T02:12:00Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 10.5,
+   "covered_by": [
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
   {
    "id": "d6ba72b2c8a7f19d",
    "source": "Reuters",
@@ -186,35 +224,20 @@
    "releases": []
   },
   {
-   "id": "a2b24fc66c91880e",
+   "id": "58d000de0c26c056",
    "source": "CNBC",
-   "section": "World",
-   "title": "Markets shrug off U.S. strike on Cuba",
-   "summary": "The U.S. strike on Cuba has led to a muted market reaction, even as it raises questions about what the Trump administration plans to do next on the island.",
-   "link": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
-   "published": "2026-12-29T11:05:10Z",
+   "section": "Top News",
+   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+   "published": "2026-12-29T21:31:47Z",
    "topics": [
-    "politics"
+    "politics",
+    "geopolitics"
    ],
-   "score": 2,
+   "score": 7,
    "covered_by": [
     "CNBC",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "dacd517d34b4047d",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "COMMENTARY: Which key trends will define energy markets in 2027? - Reuters",
-   "summary": "COMMENTARY: Which key trends will define energy markets in 2027? Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
-   "published": "2026-12-29T11:02:18Z",
-   "topics": [],
-   "score": 0,
-   "covered_by": [
-    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -254,28 +277,26 @@
     "WSJ"
    ],
    "releases": []
-  },
-  {
-   "id": "eed1caffdd002122",
-   "source": "BBC",
-   "section": "World",
-   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T01:01:47Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
+  {
+   "id": "b22914a4cc7419f0",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+   "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+   "published": "2026-12-30T02:12:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 10.5,
+   "cluster": "b22914a4cc7419f0",
+   "covered_by": [
+    "WSJ"
+   ]
+  },
   {
    "id": "a3e719bb194f038c",
    "source": "MarketWatch",
@@ -356,21 +377,6 @@
    "score": 7.5,
    "cluster": "499f2fb1abfea2d3",
    "covered_by": null
-  },
-  {
-   "id": "3c7ecbbeb993096c",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "published": "2026-12-28T02:29:02Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 9,
-   "cluster": "3c7ecbbeb993096c",
-   "covered_by": null
   }
  ],
  "indicators": [
@@ -405,9 +411,9 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 4.14,
-   "latest_date": "2026-12-25",
+   "latest_date": "2026-12-28",
    "previous": 4.14,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-27",
    "change": 0.0
   },
   {
@@ -417,10 +423,10 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 5.04,
-   "latest_date": "2026-12-24",
-   "previous": 5.03,
-   "previous_date": "2026-12-23",
-   "change": 0.01
+   "latest_date": "2026-12-28",
+   "previous": 5.04,
+   "previous_date": "2026-12-24",
+   "change": 0.0
   },
   {
    "id": "UNRATE",
@@ -511,7 +517,7 @@
    "ytd": 9.47,
    "r1y": 7.84,
    "r5y": 27.87,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
@@ -543,7 +549,7 @@
    "ytd": -17.86,
    "r1y": -18.33,
    "r5y": 92.66,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "USO": {
    "name": "Oil",
@@ -559,7 +565,7 @@
    "ytd": 93.94,
    "r1y": 92.69,
    "r5y": 152.46,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "UUP": {
    "name": "US Dollar",

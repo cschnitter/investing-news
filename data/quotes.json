@@ -176,7 +176,7 @@
    "ytd": 9.47,
    "r1y": 7.84,
    "r5y": 27.87,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "TLT": {
    "name": "20+ Yr Treasuries",
@@ -208,7 +208,7 @@
    "ytd": -17.86,
    "r1y": -18.33,
    "r5y": 92.66,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "USO": {
    "name": "Oil",
@@ -224,7 +224,7 @@
    "ytd": 93.94,
    "r1y": 92.69,
    "r5y": 152.46,
-   "history_from": "2021-11-19"
+   "history_from": "2021-11-26"
   },
   "UUP": {
    "name": "US Dollar",
