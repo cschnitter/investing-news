@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:15:32Z",
+ "updated": "2026-12-30T18:36:52Z",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -163,11 +163,11 @@
    "unit": "$",
    "group": "Commodities",
    "dashboard": false,
-   "latest": 86.64,
-   "latest_date": "2026-12-22",
-   "previous": 84.47,
-   "previous_date": "2026-12-21",
-   "change": 2.17
+   "latest": 80.9,
+   "latest_date": "2026-12-29",
+   "previous": 82.42,
+   "previous_date": "2026-12-28",
+   "change": -1.52
   }
  ],
  "market_series": [
@@ -192,8 +192,8 @@
   {
    "id": "VIXCLS",
    "name": "VIX (volatility)",
-   "latest": 15.43,
-   "latest_date": "2026-12-28"
+   "latest": 15.55,
+   "latest_date": "2026-12-29"
   }
  ]
 }
