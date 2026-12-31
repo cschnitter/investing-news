@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:37:01Z",
+ "generated": "2026-12-31T00:00:35Z",
  "wsj_top": [
   {
    "id": "b22914a4cc7419f0",
@@ -23,6 +23,27 @@
    ]
   },
   {
+   "id": "f7ad3fa1097a33e6",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say",
+   "summary": "Minutes of the central bank’s December meeting signal officials’ concerns that two 2026 rate hikes haven’t done enough to tame rising prices.",
+   "link": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed",
+   "published": "2026-12-30T19:54:00Z",
+   "topics": [
+    "economy"
+   ],
+   "score": 10,
+   "covered_by": [
+    "CNBC",
+    "Federal Reserve",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
    "id": "7e2c91bc1cb2032a",
    "source": "WSJ",
    "section": "Markets",
@@ -39,6 +60,23 @@
    "score": 8,
    "covered_by": null,
    "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "d6d6a65e1b32e676",
+   "source": "WSJ",
+   "section": "Economy",
+   "title": "South Korea’s Annual Inflation Accelerates in 2026",
+   "summary": "South Korea’s inflation accelerated more than expected in December, remaining above the central bank’s 2% target and bringing the 2026 average to 2.7%, up from 2.1% in 2025.",
+   "link": "https://www.wsj.com/economy/south-koreas-annual-inflation-accelerates-in-2026-e8149107?mod=rss_socialeconomyfeed",
+   "published": "2026-12-30T23:40:00Z",
+   "topics": [
+    "economy"
+   ],
+   "score": 7,
+   "covered_by": null,
+   "releases": []
   },
   {
    "id": "3a16a20e418124f6",
@@ -53,43 +91,6 @@
    ],
    "score": 7,
    "covered_by": null,
-   "releases": []
-  }
- ],
- "wsj_more": [
-  {
-   "id": "8dda33a88b12c580",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
-   "summary": "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive.",
-   "link": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews",
-   "published": "2026-12-29T22:49:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 7,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "08b3edccea39eaf9",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "The U.S. strike on Cuba upends Democrats’ plans to focus on lowering costs, as lawmakers move to curb President Trump’s military powers and investigate the attack",
-   "summary": "Party leaders plan hearings and votes to restrict President Trump’s war powers alongside efforts to lower voters’ costs.",
-   "link": "https://www.wsj.com/politics/democrats-rewrite-plans-for-new-congress-after-cuba-attack-756b3469?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-29T19:59:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 7,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
    "releases": []
   },
   {
@@ -143,6 +144,46 @@
  ],
  "breaking": [
   {
+   "id": "581bfdcf3e4c1fc1",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
+   "summary": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "published": "2026-12-30T17:39:45Z",
+   "topics": [],
+   "score": 0,
+   "covered_by": [
+    "CNBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "c84682214386645b",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
+   "summary": "Gold nears one-month low as dollar firms ahead of Fed minutes Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "published": "2026-12-30T15:28:04Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 8,
+   "covered_by": [
+    "CNBC",
+    "Federal Reserve",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
+  {
    "id": "b796b82e280f997d",
    "source": "Reuters",
    "section": "Market News",
@@ -154,6 +195,24 @@
    "score": 0,
    "covered_by": [
     "CNBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "44076b33e082ca66",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine - Reuters",
+   "summary": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
+   "published": "2026-12-30T14:13:48Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
     "Reuters"
    ],
    "releases": []
@@ -174,24 +233,6 @@
    "covered_by": [
     "BBC",
     "CNBC"
-   ],
-   "releases": []
-  },
-  {
-   "id": "037b6b658ad50fee",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says - Reuters",
-   "summary": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF?oc=5",
-   "published": "2026-12-30T11:32:43Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
    ],
    "releases": []
   },
@@ -217,56 +258,61 @@
    "releases": [
     "Fed / FOMC"
    ]
-  },
-  {
-   "id": "e4e203ee2559581a",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "India's Jio Financial Services reports cyber incident at payments bank unit - Reuters",
-   "summary": "India's Jio Financial Services reports cyber incident at payments bank unit Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3JXdkJHcmhXTlRzM0RBMGxtNzlEYU00czA5SkhQa3Q4bmZHRzFfTVlCaGl6WjMzbmNXSWtnUnFrLXp0TWhxR3owQl9lTDh3YnQ0cm9jR1M2TnB1MGFudE81VkNtQmwxbTc1MlE2Nk5aa2JGSFl1S2NkY2UwM0VaLXFMTDdQYjZxYmtIWWtvZ1Q3Q1ZORXJDeVRmUEVrMzlvWXNuTmJ6eG5BQmJEaThfeUJVQ2V0QVFod3lKQkh5azVnQQ?oc=5",
-   "published": "2026-12-30T07:39:00Z",
-   "topics": [],
-   "score": 0,
-   "covered_by": [
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "7fe35834fc6cba03",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "published": "2026-12-30T03:07:50Z",
-   "topics": [],
-   "score": 0,
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ],
-   "releases": []
   }
  ],
  "econ_articles": [
   {
-   "id": "6b1c1fe0f0f76473",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-   "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "published": "2026-12-30T16:41:00Z",
+   "id": "2fb9aba840fff21e",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "summary": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+   "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+   "published": "2026-12-30T22:01:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 10.5,
+   "score": 7.5,
+   "cluster": "2fb9aba840fff21e",
+   "covered_by": null
+  },
+  {
+   "id": "31e5409405530f43",
+   "source": "CNBC",
+   "section": "World",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "published": "2026-12-30T19:43:41Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 7.5,
+   "cluster": "c84682214386645b",
+   "covered_by": [
+    "CNBC",
+    "Federal Reserve",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
+   ]
+  },
+  {
+   "id": "c84682214386645b",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
+   "summary": "Gold nears one-month low as dollar firms ahead of Fed minutes Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "published": "2026-12-30T15:28:04Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 8,
    "cluster": "135a92db900dc005",
    "covered_by": [
     "CNBC",
+    "Federal Reserve",
     "MarketWatch",
     "Reuters",
     "WSJ"
@@ -321,36 +367,6 @@
    ],
    "score": 11.5,
    "cluster": "1e6040e58d4f1ca2",
-   "covered_by": null
-  },
-  {
-   "id": "69864d1a60d009f1",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Brazil's Treasury sees debt-to-GDP ratio rising through 2031 - Reuters",
-   "summary": "Brazil's Treasury sees debt-to-GDP ratio rising through 2031 Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGVqdUJvcEdqUlhaWEtCTVRsZEtJdGhmTFpiNnFTLTY5Nm5lRlYtOEY2YXVOVTRjbEkzSC1SWjc3Wm1Rc2dFcUpMMWs1YzdKbVczcnhUTUhidERmekJnc1REcEh6X3pLMHd0aHlJOWRQWDhjdmRfZ1lpMXFaUjhIOVVUNkZFeUxMdk5wYmRkaHBaNUE0cnZBYzA0UjA0WGFPMEN4NUFoaWtHM1piU05Z?oc=5",
-   "published": "2026-12-28T18:58:13Z",
-   "releases": [
-    "GDP"
-   ],
-   "score": 8,
-   "cluster": "69864d1a60d009f1",
-   "covered_by": null
-  },
-  {
-   "id": "499f2fb1abfea2d3",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Gold Falls Amid Expectations for More Rate Hikes",
-   "summary": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
-   "published": "2026-12-28T02:52:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 7.5,
-   "cluster": "499f2fb1abfea2d3",
    "covered_by": null
   }
  ],
@@ -738,5 +754,5 @@
   }
  },
  "quotes_updated": "2026-12-30T18:36:28Z",
- "market_open": true
+ "market_open": false
 }
