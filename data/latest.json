@@ -1,21 +1,39 @@
 {
- "generated": "2026-12-31T00:00:35Z",
+ "generated": "2026-12-31T06:06:02Z",
  "wsj_top": [
   {
-   "id": "b22914a4cc7419f0",
+   "id": "f80508acecb62297",
    "source": "WSJ",
    "section": "Markets",
-   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-   "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
-   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
-   "published": "2026-12-30T02:12:00Z",
+   "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+   "summary": "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
+   "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+   "published": "2026-12-31T02:43:00Z",
    "topics": [
     "markets",
-    "economy"
+    "economy",
+    "geopolitics"
+   ],
+   "score": 11,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "61459f7f4116f633",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+   "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead, dimming risk appetite.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+   "published": "2026-12-31T04:07:00Z",
+   "topics": [
+    "markets",
+    "economy",
+    "geopolitics"
    ],
    "score": 10.5,
    "covered_by": [
-    "CNBC",
+    "Reuters",
     "WSJ"
    ],
    "releases": [
@@ -42,6 +60,48 @@
     "WSJ"
    ],
    "releases": []
+  }
+ ],
+ "wsj_more": [
+  {
+   "id": "9a81b483d2376c56",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+   "summary": "Investors await clues on interest-rate trajectory next year",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+   "published": "2026-12-30T10:08:56Z",
+   "topics": [
+    "markets",
+    "economy"
+   ],
+   "score": 10,
+   "covered_by": [
+    "CNBC",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": [
+    "Fed / FOMC"
+   ]
+  },
+  {
+   "id": "f4c69100e18063c7",
+   "source": "WSJ",
+   "section": "World",
+   "title": "America’s Fight With Canada Has a Surprise Winner: China",
+   "summary": "Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.",
+   "link": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews",
+   "published": "2026-12-31T00:00:00Z",
+   "topics": [
+    "markets",
+    "economy",
+    "geopolitics"
+   ],
+   "score": 8,
+   "covered_by": null,
+   "releases": []
   },
   {
    "id": "7e2c91bc1cb2032a",
@@ -60,9 +120,23 @@
    "score": 8,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "a9a52126d56d4543",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+   "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
+   "link": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+   "published": "2026-12-31T02:00:00Z",
+   "topics": [
+    "politics",
+    "corporate"
+   ],
+   "score": 7,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "d6d6a65e1b32e676",
    "source": "WSJ",
@@ -77,72 +151,47 @@
    "score": 7,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "breaking": [
   {
-   "id": "3a16a20e418124f6",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
-   "summary": "Inflation in the eurozone’s fourth largest economy fell more than expected as fuel prices dipped, a reassuring sign of cooling price pressures for the European Central Bank after it raised interest rates this month.",
-   "link": "https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b?mod=rss_socialeconomyfeed",
-   "published": "2026-12-30T08:32:00Z",
-   "topics": [
-    "economy"
-   ],
-   "score": 7,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "420ee468dbb6dcf5",
-   "source": "WSJ",
-   "section": "U.S. Business",
-   "title": "China Unveils Fresh Subsidies for Electric Vehicle Buyers",
-   "summary": "China unveiled fresh subsidies for electric or hybrid vehicle purchases next year, in a bid to boost slowing demand in the world’s largest electric-vehicle market.",
-   "link": "https://www.wsj.com/business/autos/china-unveils-fresh-subsidies-for-electric-vehicle-buyers-b6e8b14a?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-30T05:12:00Z",
-   "topics": [
-    "geopolitics",
-    "corporate"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "a266c171312ac950",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-   "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year.",
-   "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
-   "published": "2026-12-30T03:00:00Z",
+   "id": "3cdfa5f49c008061",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters",
+   "summary": "Oil prices up nearly 4% following report that US is weighing new Iran strikes Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "published": "2026-12-31T04:35:12Z",
    "topics": [
     "markets",
     "geopolitics"
    ],
-   "score": 6,
-   "covered_by": null,
+   "score": 5,
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ],
    "releases": []
   },
   {
-   "id": "e4dc6b1ffad97900",
-   "source": "WSJ",
-   "section": "World",
-   "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
-   "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
-   "link": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
-   "published": "2026-12-30T03:00:00Z",
-   "topics": [
-    "economy",
-    "geopolitics"
+   "id": "8655541140e0dc0e",
+   "source": "Federal Reserve",
+   "section": "Press Releases",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-30T19:00:00Z",
+   "topics": [],
+   "score": 0,
+   "covered_by": [
+    "CNBC",
+    "Federal Reserve",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
    ],
-   "score": 6,
-   "covered_by": null,
    "releases": []
-  }
- ],
- "breaking": [
+  },
   {
    "id": "581bfdcf3e4c1fc1",
    "source": "Reuters",
@@ -160,30 +209,6 @@
    "releases": []
   },
   {
-   "id": "c84682214386645b",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
-   "summary": "Gold nears one-month low as dollar firms ahead of Fed minutes Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "published": "2026-12-30T15:28:04Z",
-   "topics": [
-    "markets",
-    "economy"
-   ],
-   "score": 8,
-   "covered_by": [
-    "CNBC",
-    "Federal Reserve",
-    "MarketWatch",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": [
-    "Fed / FOMC"
-   ]
-  },
-  {
    "id": "b796b82e280f997d",
    "source": "Reuters",
    "section": "Market News",
@@ -195,24 +220,6 @@
    "score": 0,
    "covered_by": [
     "CNBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "44076b33e082ca66",
-   "source": "Reuters",
-   "section": "Market News",
-   "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine - Reuters",
-   "summary": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
-   "published": "2026-12-30T14:13:48Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
     "Reuters"
    ],
    "releases": []
@@ -262,6 +269,45 @@
  ],
  "econ_articles": [
   {
+   "id": "61459f7f4116f633",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+   "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead, dimming risk appetite.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+   "published": "2026-12-31T04:07:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 10.5,
+   "cluster": "3cdfa5f49c008061",
+   "covered_by": [
+    "Reuters",
+    "WSJ"
+   ]
+  },
+  {
+   "id": "683318153b174e7d",
+   "source": "WSJ",
+   "section": "Markets",
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "summary": "Gold dropped in the early Asian session. The latest Federal Reserve meeting minutes likely boosted expectations that the central bank would raise its rates.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+   "published": "2026-12-31T00:05:00Z",
+   "releases": [
+    "Fed / FOMC"
+   ],
+   "score": 10.5,
+   "cluster": "8655541140e0dc0e",
+   "covered_by": [
+    "CNBC",
+    "Federal Reserve",
+    "MarketWatch",
+    "Reuters",
+    "WSJ"
+   ]
+  },
+  {
    "id": "2fb9aba840fff21e",
    "source": "WSJ",
    "section": "Markets",
@@ -277,17 +323,17 @@
    "covered_by": null
   },
   {
-   "id": "31e5409405530f43",
-   "source": "CNBC",
-   "section": "World",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "published": "2026-12-30T19:43:41Z",
+   "id": "6b1c1fe0f0f76473",
+   "source": "MarketWatch",
+   "section": "Top Stories",
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "published": "2026-12-30T16:41:00Z",
    "releases": [
     "Fed / FOMC"
    ],
-   "score": 7.5,
+   "score": 10.5,
    "cluster": "c84682214386645b",
    "covered_by": [
     "CNBC",
@@ -335,39 +381,6 @@
     "CNBC",
     "MarketWatch"
    ]
-  },
-  {
-   "id": "e1119790caace016",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "summary": "",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "published": "2026-12-29T09:23:15Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 10,
-   "cluster": "e1119790caace016",
-   "covered_by": [
-    "CNBC",
-    "WSJ"
-   ]
-  },
-  {
-   "id": "1e6040e58d4f1ca2",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-   "published": "2026-12-28T20:59:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 11.5,
-   "cluster": "1e6040e58d4f1ca2",
-   "covered_by": null
   }
  ],
  "indicators": [
@@ -402,9 +415,9 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 4.14,
-   "latest_date": "2026-12-28",
+   "latest_date": "2026-12-29",
    "previous": 4.14,
-   "previous_date": "2026-12-27",
+   "previous_date": "2026-12-28",
    "change": 0.0
   },
   {
@@ -413,11 +426,11 @@
    "unit": "%",
    "group": "Rates",
    "dashboard": true,
-   "latest": 5.04,
-   "latest_date": "2026-12-28",
+   "latest": 5.07,
+   "latest_date": "2026-12-29",
    "previous": 5.04,
-   "previous_date": "2026-12-24",
-   "change": 0.0
+   "previous_date": "2026-12-28",
+   "change": 0.03
   },
   {
    "id": "UNRATE",
@@ -458,8 +471,8 @@
    "prev_close": 736.27,
    "time": "2026-12-30T18:34:34Z",
    "ytd": 8.24,
-   "r1y": 7.44,
-   "r5y": 65.83,
+   "r1y": 8.24,
+   "r5y": 64.31,
    "history_from": "2021-11-26"
   },
   "QQQ": {
@@ -474,8 +487,8 @@
    "prev_close": 674.72,
    "time": "2026-12-30T18:34:34Z",
    "ytd": 9.51,
-   "r1y": 8.6,
-   "r5y": 73.79,
+   "r1y": 9.51,
+   "r5y": 73.39,
    "history_from": "2021-11-26"
   },
   "DIA": {
@@ -490,8 +503,8 @@
    "prev_close": 503.8,
    "time": "2026-12-30T18:34:33Z",
    "ytd": 5.48,
-   "r1y": 4.82,
-   "r5y": 51.53,
+   "r1y": 5.48,
+   "r5y": 49.88,
    "history_from": "2021-11-26"
   },
   "IWM": {
@@ -506,8 +519,8 @@
    "prev_close": 266.58,
    "time": "2026-12-30T18:34:34Z",
    "ytd": 7.82,
-   "r1y": 7.01,
-   "r5y": 25.95,
+   "r1y": 7.82,
+   "r5y": 25.71,
    "history_from": "2021-11-26"
   },
   "TLT": {
@@ -522,8 +535,8 @@
    "prev_close": 79.45,
    "time": "2026-12-30T18:34:27Z",
    "ytd": -4.72,
-   "r1y": -5.48,
-   "r5y": -35.62,
+   "r1y": -4.72,
+   "r5y": -35.48,
    "history_from": "2021-11-26"
   },
   "GLD": {
@@ -538,8 +551,8 @@
    "prev_close": 324.24,
    "time": "2026-12-30T18:34:56Z",
    "ytd": -18.65,
-   "r1y": -19.18,
-   "r5y": 90.8,
+   "r1y": -18.65,
+   "r5y": 88.58,
    "history_from": "2021-11-26"
   },
   "USO": {
@@ -554,8 +567,8 @@
    "prev_close": 133.13,
    "time": "2026-12-30T18:34:32Z",
    "ytd": 87.55,
-   "r1y": 85.99,
-   "r5y": 144.14,
+   "r1y": 87.55,
+   "r5y": 138.61,
    "history_from": "2021-11-26"
   },
   "UUP": {
@@ -570,8 +583,8 @@
    "prev_close": 29.92,
    "time": "2026-12-30T18:32:37Z",
    "ytd": 13.5,
-   "r1y": 13.42,
-   "r5y": 38.3,
+   "r1y": 13.5,
+   "r5y": 38.84,
    "history_from": "2021-11-26"
   }
  },
@@ -588,8 +601,8 @@
    "prev_close": 166.3,
    "time": "2026-12-30T18:36:01Z",
    "ytd": 15.39,
-   "r1y": 14.25,
-   "r5y": 98.24,
+   "r1y": 15.39,
+   "r5y": 97.18,
    "history_from": "2021-11-26"
   },
   "XLF": {
@@ -604,8 +617,8 @@
    "prev_close": 55.97,
    "time": "2026-12-30T18:35:57Z",
    "ytd": 3.13,
-   "r1y": 2.36,
-   "r5y": 55.82,
+   "r1y": 3.13,
+   "r5y": 54.9,
    "history_from": "2021-11-26"
   },
   "XLY": {
@@ -620,8 +633,8 @@
    "prev_close": 118.42,
    "time": "2026-12-30T18:35:50Z",
    "ytd": -0.64,
-   "r1y": -1.42,
-   "r5y": 20.82,
+   "r1y": -0.64,
+   "r5y": 20.08,
    "history_from": "2021-11-26"
   },
   "XLP": {
@@ -636,8 +649,8 @@
    "prev_close": 89.24,
    "time": "2026-12-30T18:35:59Z",
    "ytd": 17.13,
-   "r1y": 16.43,
-   "r5y": 34.44,
+   "r1y": 17.13,
+   "r5y": 31.19,
    "history_from": "2021-11-26"
   },
   "XLV": {
@@ -652,8 +665,8 @@
    "prev_close": 181.71,
    "time": "2026-12-30T18:36:04Z",
    "ytd": 18.89,
-   "r1y": 18.22,
-   "r5y": 40.98,
+   "r1y": 18.89,
+   "r5y": 39.39,
    "history_from": "2021-11-26"
   },
   "XLI": {
@@ -668,8 +681,8 @@
    "prev_close": 169.13,
    "time": "2026-12-30T18:36:04Z",
    "ytd": 9.41,
-   "r1y": 8.5,
-   "r5y": 73.92,
+   "r1y": 9.41,
+   "r5y": 70.81,
    "history_from": "2021-11-26"
   },
   "XLC": {
@@ -684,8 +697,8 @@
    "prev_close": 116.02,
    "time": "2026-12-30T18:36:03Z",
    "ytd": -1.53,
-   "r1y": -2.0,
-   "r5y": 54.73,
+   "r1y": -1.53,
+   "r5y": 55.59,
    "history_from": "2021-11-26"
   },
   "XLE": {
@@ -700,8 +713,8 @@
    "prev_close": 63.11,
    "time": "2026-12-30T18:36:03Z",
    "ytd": 43.91,
-   "r1y": 43.11,
-   "r5y": 170.14,
+   "r1y": 43.91,
+   "r5y": 167.22,
    "history_from": "2021-11-26"
   },
   "XLU": {
@@ -716,8 +729,8 @@
    "prev_close": 43.59,
    "time": "2026-12-30T18:36:01Z",
    "ytd": 3.95,
-   "r1y": 3.3,
-   "r5y": 43.7,
+   "r1y": 3.95,
+   "r5y": 39.96,
    "history_from": "2021-11-26"
   },
   "XLRE": {
@@ -732,8 +745,8 @@
    "prev_close": 44.87,
    "time": "2026-12-30T18:35:42Z",
    "ytd": 13.88,
-   "r1y": 12.85,
-   "r5y": 5.6,
+   "r1y": 13.88,
+   "r5y": 1.75,
    "history_from": "2021-11-26"
   },
   "XLB": {
@@ -748,8 +761,8 @@
    "prev_close": 49.98,
    "time": "2026-12-30T18:35:58Z",
    "ytd": 11.14,
-   "r1y": 10.21,
-   "r5y": 23.79,
+   "r1y": 11.14,
+   "r5y": 20.64,
    "history_from": "2021-11-26"
   }
  },
