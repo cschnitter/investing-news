@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:52:46Z",
+ "generated": "2027-01-01T09:41:38Z",
  "wsj_top": [
   {
    "id": "7b2a36c45c13d6a2",
@@ -19,50 +19,6 @@
    ],
    "releases": []
   },
-  {
-   "id": "f80508acecb62297",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
-   "summary": "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
-   "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-   "published": "2026-12-31T02:43:00Z",
-   "topics": [
-    "markets",
-    "economy",
-    "geopolitics"
-   ],
-   "score": 11,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "61459f7f4116f633",
-   "source": "WSJ",
-   "section": "Markets",
-   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
-   "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead, dimming risk appetite.",
-   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-   "published": "2026-12-31T04:07:00Z",
-   "topics": [
-    "markets",
-    "economy",
-    "geopolitics"
-   ],
-   "score": 10.5,
-   "covered_by": [
-    "BBC",
-    "CNBC",
-    "MarketWatch",
-    "Reuters",
-    "WSJ"
-   ],
-   "releases": [
-    "Fed / FOMC"
-   ]
-  }
- ],
- "wsj_more": [
   {
    "id": "ce54c408bf091fe5",
    "source": "WSJ",
@@ -106,7 +62,9 @@
    "releases": [
     "Jobs Report"
    ]
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "f2a81f873cf4f3e4",
    "source": "WSJ",
@@ -141,18 +99,49 @@
    "releases": []
   },
   {
-   "id": "a9a52126d56d4543",
+   "id": "0e270c6c0a286c9a",
+   "source": "WSJ",
+   "section": "World",
+   "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+   "summary": "Five years in, the country’s property slump has left deep scars on the economy.",
+   "link": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
+   "published": "2027-01-01T03:00:00Z",
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "67a13f6c74bcefa4",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Opinion | Trump Plays With Fire on Taiwan",
+   "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
+   "link": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews",
+   "published": "2026-12-31T23:34:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "20f84b286f7d8127",
    "source": "WSJ",
    "section": "Markets",
-   "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-   "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
-   "link": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
-   "published": "2026-12-31T02:00:00Z",
+   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "summary": "U.S. stocks fell on the final day of the year after news of potential new strikes on Iran pushed up oil prices and heightened concerns about more interest-rate hikes.",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+   "published": "2026-12-31T21:26:00Z",
    "topics": [
-    "politics",
-    "corporate"
+    "markets",
+    "geopolitics"
    ],
-   "score": 7,
+   "score": 6,
    "covered_by": null,
    "releases": []
   }
@@ -363,6 +352,21 @@
    ]
   },
   {
+   "id": "7f9a2f6d469b6062",
+   "source": "Bloomberg",
+   "section": "Market News",
+   "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+   "summary": "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
+   "published": "2026-12-31T03:15:30Z",
+   "releases": [
+    "CPI (Inflation)"
+   ],
+   "score": 6,
+   "cluster": "7f9a2f6d469b6062",
+   "covered_by": null
+  },
+  {
    "id": "683318153b174e7d",
    "source": "WSJ",
    "section": "Markets",
@@ -397,27 +401,6 @@
    "score": 7.5,
    "cluster": "2fb9aba840fff21e",
    "covered_by": null
-  },
-  {
-   "id": "6b1c1fe0f0f76473",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-   "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "published": "2026-12-30T16:41:00Z",
-   "releases": [
-    "Fed / FOMC"
-   ],
-   "score": 10.5,
-   "cluster": "c84682214386645b",
-   "covered_by": [
-    "CNBC",
-    "Federal Reserve",
-    "MarketWatch",
-    "Reuters",
-    "WSJ"
-   ]
   }
  ],
  "indicators": [
@@ -452,9 +435,9 @@
    "group": "Rates",
    "dashboard": true,
    "latest": 4.14,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "previous": 4.14,
-   "previous_date": "2026-12-28",
+   "previous_date": "2026-12-29",
    "change": 0.0
   },
   {
@@ -463,11 +446,11 @@
    "unit": "%",
    "group": "Rates",
    "dashboard": true,
-   "latest": 5.07,
-   "latest_date": "2026-12-29",
-   "previous": 5.04,
-   "previous_date": "2026-12-28",
-   "change": 0.03
+   "latest": 5.06,
+   "latest_date": "2026-12-30",
+   "previous": 5.07,
+   "previous_date": "2026-12-29",
+   "change": -0.01
   },
   {
    "id": "UNRATE",
@@ -499,17 +482,17 @@
   "SPY": {
    "name": "S&P 500",
    "group": "Indexes (ETFs)",
-   "price": 723.38,
-   "change": -6.23,
-   "pct": -0.8539,
+   "price": 723.41,
+   "change": -6.2,
+   "pct": -0.8498,
    "open": 728.3,
    "high": 729.1799,
    "low": 718.71,
    "prev_close": 729.61,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 7.25,
-   "r1y": 7.25,
-   "r5y": 62.81,
+   "ytd": 0.0,
+   "r1y": 7.26,
+   "r5y": 62.82,
    "history_from": "2021-11-26"
   },
   "QQQ": {
@@ -523,7 +506,7 @@
    "low": 656.97,
    "prev_close": 669.63,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 8.4,
+   "ytd": 0.0,
    "r1y": 8.4,
    "r5y": 71.63,
    "history_from": "2021-11-26"
@@ -531,17 +514,17 @@
   "DIA": {
    "name": "Dow 30",
    "group": "Indexes (ETFs)",
-   "price": 494.33,
-   "change": -4.47,
-   "pct": -0.8962,
+   "price": 494.26,
+   "change": -4.54,
+   "pct": -0.9102,
    "open": 497.14,
    "high": 497.64,
    "low": 491.65,
    "prev_close": 498.8,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 4.37,
-   "r1y": 4.37,
-   "r5y": 48.3,
+   "ytd": 0.0,
+   "r1y": 4.35,
+   "r5y": 48.28,
    "history_from": "2021-11-26"
   },
   "IWM": {
@@ -555,7 +538,7 @@
    "low": 258.08,
    "prev_close": 262.45,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 6.75,
+   "ytd": 0.0,
    "r1y": 6.75,
    "r5y": 24.46,
    "history_from": "2021-11-26"
@@ -571,7 +554,7 @@
    "low": 77.79,
    "prev_close": 79.17,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -6.49,
+   "ytd": 0.0,
    "r1y": -6.49,
    "r5y": -36.67,
    "history_from": "2021-11-26"
@@ -587,7 +570,7 @@
    "low": 326.47,
    "prev_close": 322.23,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -17.52,
+   "ytd": 0.0,
    "r1y": -17.52,
    "r5y": 91.2,
    "history_from": "2021-11-26"
@@ -603,7 +586,7 @@
    "low": 135.8,
    "prev_close": 130.31,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 97.01,
+   "ytd": 0.0,
    "r1y": 97.01,
    "r5y": 150.64,
    "history_from": "2021-11-26"
@@ -619,7 +602,7 @@
    "low": 30.0001,
    "prev_close": 29.96,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 14.11,
+   "ytd": 0.0,
    "r1y": 14.11,
    "r5y": 39.58,
    "history_from": "2021-11-26"
@@ -629,33 +612,33 @@
   "XLK": {
    "name": "Info Tech",
    "group": "S&P 500 Sectors",
-   "price": 163,
-   "change": -2.25,
-   "pct": -1.3616,
+   "price": 162.99,
+   "change": -2.26,
+   "pct": -1.3676,
    "open": 164.72,
    "high": 165.29,
    "low": 161.72,
    "prev_close": 165.25,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 13.79,
-   "r1y": 13.79,
-   "r5y": 94.44,
+   "ytd": -1.37,
+   "r1y": 13.78,
+   "r5y": 94.43,
    "history_from": "2021-11-26"
   },
   "XLF": {
    "name": "Financials",
    "group": "S&P 500 Sectors",
-   "price": 54.92,
-   "change": -0.51,
-   "pct": -0.9201,
+   "price": 54.9,
+   "change": -0.53,
+   "pct": -0.9562,
    "open": 55.34,
    "high": 55.41,
    "low": 54.7,
    "prev_close": 55.43,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 1.89,
-   "r1y": 1.89,
-   "r5y": 53.03,
+   "ytd": -0.96,
+   "r1y": 1.85,
+   "r5y": 52.98,
    "history_from": "2021-11-26"
   },
   "XLY": {
@@ -669,7 +652,7 @@
    "low": 115.84,
    "prev_close": 117.68,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -1.33,
+   "ytd": -0.72,
    "r1y": -1.33,
    "r5y": 19.25,
    "history_from": "2021-11-26"
@@ -677,17 +660,17 @@
   "XLP": {
    "name": "Consumer Staples",
    "group": "S&P 500 Sectors",
-   "price": 87.86,
-   "change": -0.24,
-   "pct": -0.2724,
+   "price": 87.88,
+   "change": -0.22,
+   "pct": -0.2497,
    "open": 88,
    "high": 88.1,
    "low": 87.47,
    "prev_close": 88.1,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 16.47,
-   "r1y": 16.47,
-   "r5y": 30.45,
+   "ytd": 0.0,
+   "r1y": 16.49,
+   "r5y": 30.48,
    "history_from": "2021-11-26"
   },
   "XLV": {
@@ -701,7 +684,7 @@
    "low": 178.94,
    "prev_close": 180.7,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 17.96,
+   "ytd": 0.0,
    "r1y": 17.96,
    "r5y": 38.3,
    "history_from": "2021-11-26"
@@ -717,7 +700,7 @@
    "low": 164.495,
    "prev_close": 167.89,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 7.82,
+   "ytd": 0.0,
    "r1y": 7.82,
    "r5y": 68.33,
    "history_from": "2021-11-26"
@@ -733,7 +716,7 @@
    "low": 112.93,
    "prev_close": 114.5,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -2.04,
+   "ytd": 0.0,
    "r1y": -2.04,
    "r5y": 54.77,
    "history_from": "2021-11-26"
@@ -741,17 +724,17 @@
   "XLE": {
    "name": "Energy",
    "group": "S&P 500 Sectors",
-   "price": 62.77,
-   "change": 0.1,
-   "pct": 0.1596,
+   "price": 62.74,
+   "change": 0.07,
+   "pct": 0.1117,
    "open": 63.315,
    "high": 63.4,
    "low": 62.49,
    "prev_close": 62.67,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 44.11,
-   "r1y": 44.11,
-   "r5y": 167.6,
+   "ytd": 0.11,
+   "r1y": 44.05,
+   "r5y": 167.47,
    "history_from": "2021-11-26"
   },
   "XLU": {
@@ -765,7 +748,7 @@
    "low": 42.5,
    "prev_close": 43,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 2.75,
+   "ytd": -0.88,
    "r1y": 2.75,
    "r5y": 38.34,
    "history_from": "2021-11-26"
@@ -781,7 +764,7 @@
    "low": 43.61,
    "prev_close": 44.29,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 11.96,
+   "ytd": -1.33,
    "r1y": 11.96,
    "r5y": 0.03,
    "history_from": "2021-11-26"
@@ -797,12 +780,12 @@
    "low": 48.775,
    "prev_close": 49.13,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 10.15,
+   "ytd": -0.43,
    "r1y": 10.15,
    "r5y": 19.57,
    "history_from": "2021-11-26"
   }
  },
- "quotes_updated": "2026-12-31T21:03:13Z",
+ "quotes_updated": "2027-01-01T09:41:08Z",
  "market_open": false
 }
