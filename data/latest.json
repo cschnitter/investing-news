@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:49:47Z",
+ "generated": "2027-01-01T22:56:39Z",
  "wsj_top": [
   {
    "id": "7b2a36c45c13d6a2",
@@ -37,23 +37,43 @@
    "releases": []
   },
   {
-   "id": "b9fd51e5b6f07614",
+   "id": "d6b00ccc1f1c6f59",
    "source": "WSJ",
-   "section": "World",
-   "title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
-   "summary": "Despite Taliban efforts to ban poppies, farmers are spreading the crop to neighboring Iran and Pakistan.",
-   "link": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
-   "published": "2026-12-31T19:25:00Z",
+   "section": "Politics",
+   "title": "The U.S. is moving offensive military equipment into place for a potential second round of strikes in Cuba should President Trump order it, according to U.S. officials",
+   "summary": "The Pentagon is moving equipment into place should President Trump order a second military operation.",
+   "link": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965?mod=rss_socialpoliticsfeed",
+   "published": "2027-01-01T20:59:00Z",
    "topics": [
     "politics",
     "geopolitics"
    ],
-   "score": 7.0,
-   "covered_by": null,
+   "score": 7,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "WSJ"
+   ],
    "releases": []
   }
  ],
  "wsj_more": [
+  {
+   "id": "3fe54aee9e60575f",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Opinion | Democrats, Trump and War Powers",
+   "summary": "Bill Clinton’s use of force against al Qaeda in 1998, and the reaction to it, is a lesson for today.",
+   "link": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews",
+   "published": "2027-01-01T20:02:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "0e270c6c0a286c9a",
    "source": "WSJ",
@@ -86,34 +106,18 @@
    "releases": []
   },
   {
-   "id": "20f84b286f7d8127",
+   "id": "d8385096a23ca6b5",
    "source": "WSJ",
-   "section": "Markets",
-   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "summary": "U.S. stocks fell on the final day of the year after news of potential new strikes on Iran pushed up oil prices and heightened concerns about more interest-rate hikes.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
-   "published": "2026-12-31T21:26:00Z",
+   "section": "U.S. Business",
+   "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+   "summary": "From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.",
+   "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f",
+   "published": "2027-01-01T20:08:00Z",
    "topics": [
-    "markets",
-    "geopolitics"
+    "politics",
+    "corporate"
    ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "658e1fc6e675e95a",
-   "source": "WSJ",
-   "section": "World",
-   "title": "When It Comes To The Economy, 2026 Wasn’t As Bad As You Think",
-   "summary": "Plus, Trump considers new Iran strikes, and an alleged North Korean scammer is arrested.",
-   "link": "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=rss_worldnews",
-   "published": "2026-12-31T20:55:00Z",
-   "topics": [
-    "economy",
-    "geopolitics"
-   ],
-   "score": 6,
+   "score": 5,
    "covered_by": null,
    "releases": []
   },
@@ -136,20 +140,40 @@
  ],
  "breaking": [
   {
-   "id": "4ca95e7aca263280",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "published": "2026-12-31T17:02:05Z",
+   "id": "17a65475ef9c5e2a",
+   "source": "BBC",
+   "section": "World",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T20:52:08Z",
    "topics": [
-    "markets"
+    "politics",
+    "geopolitics"
    ],
-   "score": 2,
+   "score": 5,
    "covered_by": [
     "BBC",
     "CNBC",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "3e31e14a9a7557b8",
+   "source": "BBC",
+   "section": "World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T18:18:02Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters",
     "WSJ"
    ],
    "releases": []
@@ -174,24 +198,6 @@
    "releases": []
   },
   {
-   "id": "1232e95a7b85f25c",
-   "source": "BBC",
-   "section": "World",
-   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
-   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T22:01:34Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 3,
-   "covered_by": [
-    "BBC",
-    "Reuters"
-   ],
-   "releases": []
-  },
-  {
    "id": "7b2a36c45c13d6a2",
    "source": "WSJ",
    "section": "Economy",
@@ -210,18 +216,17 @@
    "releases": []
   },
   {
-   "id": "51e7d945427aa2d8",
+   "id": "1232e95a7b85f25c",
    "source": "BBC",
    "section": "World",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T21:46:27Z",
+   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T22:01:34Z",
    "topics": [
-    "politics",
     "geopolitics"
    ],
-   "score": 5,
+   "score": 3,
    "covered_by": [
     "BBC",
     "Reuters"
@@ -229,20 +234,20 @@
    "releases": []
   },
   {
-   "id": "cbef03b02cd06c77",
-   "source": "MarketWatch",
-   "section": "Top Stories",
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "published": "2026-12-31T18:43:00Z",
+   "id": "4ca95e7aca263280",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "published": "2026-12-31T17:02:05Z",
    "topics": [
-    "markets",
-    "economy"
+    "markets"
    ],
-   "score": 4,
+   "score": 2,
    "covered_by": [
-    "MarketWatch",
+    "BBC",
+    "CNBC",
     "WSJ"
    ],
    "releases": []
@@ -684,7 +689,7 @@
    "low": 62.49,
    "prev_close": 62.67,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": 0.14,
+   "ytd": 0.03,
    "r1y": 44.09,
    "r5y": 167.56,
    "history_from": "2021-11-26"
@@ -700,7 +705,7 @@
    "low": 42.5,
    "prev_close": 43,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -0.86,
+   "ytd": 0.02,
    "r1y": 2.77,
    "r5y": 38.37,
    "history_from": "2021-11-26"
@@ -716,7 +721,7 @@
    "low": 43.61,
    "prev_close": 44.29,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -1.31,
+   "ytd": 0.02,
    "r1y": 11.99,
    "r5y": 0.05,
    "history_from": "2021-11-26"
@@ -732,12 +737,12 @@
    "low": 48.775,
    "prev_close": 49.13,
    "time": "2026-12-31T21:00:00Z",
-   "ytd": -0.41,
+   "ytd": 0.02,
    "r1y": 10.17,
    "r5y": 19.59,
    "history_from": "2021-11-26"
   }
  },
  "quotes_updated": "2027-01-01T17:49:16Z",
- "market_open": true
+ "market_open": false
 }
