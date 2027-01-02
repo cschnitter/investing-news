@@ -1,41 +1,6 @@
 {
- "generated": "2027-01-01T22:56:39Z",
+ "generated": "2027-01-02T03:23:44Z",
  "wsj_top": [
-  {
-   "id": "7b2a36c45c13d6a2",
-   "source": "WSJ",
-   "section": "Economy",
-   "title": "President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%—a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American automotive sector",
-   "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
-   "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
-   "published": "2026-12-31T23:16:00Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 13,
-   "covered_by": [
-    "WSJ"
-   ],
-   "releases": []
-  },
-  {
-   "id": "f2a81f873cf4f3e4",
-   "source": "WSJ",
-   "section": "Politics",
-   "title": "Departing Rep. Nancy Mace (R., S.C.) claimed more than $11,000 in excess housing reimbursements, likely violating congressional rules, a House Ethics Committee staff report found",
-   "summary": "The House Ethics Committee said the departing congresswoman should repay $11,000 to the Treasury.",
-   "link": "https://www.wsj.com/politics/policy/report-finds-rep-nancy-mace-misused-housing-reimbursement-program-4141b218?mod=rss_socialpoliticsfeed",
-   "published": "2026-12-31T23:35:00Z",
-   "topics": [
-    "markets",
-    "economy",
-    "politics"
-   ],
-   "score": 8,
-   "covered_by": null,
-   "releases": []
-  },
   {
    "id": "d6b00ccc1f1c6f59",
    "source": "WSJ",
@@ -55,9 +20,23 @@
     "WSJ"
    ],
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
+  {
+   "id": "9a67454b96ae5015",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+   "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+   "link": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+   "published": "2027-01-02T03:00:00Z",
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "score": 6,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "3fe54aee9e60575f",
    "source": "WSJ",
@@ -73,38 +52,9 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "0e270c6c0a286c9a",
-   "source": "WSJ",
-   "section": "World",
-   "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
-   "summary": "Five years in, the country’s property slump has left deep scars on the economy.",
-   "link": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
-   "published": "2027-01-01T03:00:00Z",
-   "topics": [
-    "economy",
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "67a13f6c74bcefa4",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Opinion | Trump Plays With Fire on Taiwan",
-   "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
-   "link": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews",
-   "published": "2026-12-31T23:34:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 6,
-   "covered_by": null,
-   "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "d8385096a23ca6b5",
    "source": "WSJ",
@@ -122,23 +72,103 @@
    "releases": []
   },
   {
-   "id": "a623518a001cc603",
+   "id": "07a96c3b5a983161",
    "source": "WSJ",
-   "section": "Markets",
-   "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
-   "summary": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
-   "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
-   "published": "2027-01-01T02:00:00Z",
+   "section": "World",
+   "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
+   "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
+   "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
+   "published": "2027-01-02T02:00:00Z",
    "topics": [
-    "markets",
-    "economy"
+    "geopolitics"
    ],
-   "score": 5,
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "22e74184839d301a",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+   "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
+   "link": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
+   "published": "2027-01-02T02:00:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "23227bacfc1eb0ef",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Opinion | Israel Can’t Afford to Withdraw From Syria",
+   "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
+   "link": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
+   "published": "2027-01-01T19:35:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "f37bc5c8e2e51810",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "The next Congress starts at noon on Jan. 3 with a brand new look",
+   "summary": "More millennials and women are coming to Capitol Hill as Democrats take over the House and Senate.",
+   "link": "https://www.wsj.com/politics/elections/a-new-congress-starts-on-sunday-see-how-its-different-e1cc2fc4?mod=rss_socialpoliticsfeed",
+   "published": "2027-01-01T18:47:00Z",
+   "topics": [
+    "politics"
+   ],
+   "score": 4,
    "covered_by": null,
    "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "198d857efab1c626",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
+   "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+   "published": "2027-01-01T22:48:41Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "MarketWatch",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "3e31e14a9a7557b8",
+   "source": "BBC",
+   "section": "World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T18:18:02Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "17a65475ef9c5e2a",
    "source": "BBC",
@@ -160,20 +190,20 @@
    "releases": []
   },
   {
-   "id": "3e31e14a9a7557b8",
-   "source": "BBC",
-   "section": "World",
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T18:18:02Z",
+   "id": "4ca95e7aca263280",
+   "source": "CNBC",
+   "section": "Top News",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "published": "2026-12-31T17:02:05Z",
    "topics": [
-    "geopolitics"
+    "markets"
    ],
-   "score": 3,
+   "score": 2,
    "covered_by": [
     "BBC",
-    "Reuters",
+    "CNBC",
     "WSJ"
    ],
    "releases": []
@@ -216,39 +246,37 @@
    "releases": []
   },
   {
-   "id": "1232e95a7b85f25c",
-   "source": "BBC",
-   "section": "World",
-   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
-   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T22:01:34Z",
+   "id": "cbef03b02cd06c77",
+   "source": "MarketWatch",
+   "section": "Top Stories",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+   "published": "2026-12-31T18:43:00Z",
    "topics": [
-    "geopolitics"
+    "markets",
+    "economy"
    ],
-   "score": 3,
+   "score": 4,
    "covered_by": [
-    "BBC",
-    "Reuters"
+    "MarketWatch",
+    "WSJ"
    ],
    "releases": []
   },
   {
-   "id": "4ca95e7aca263280",
-   "source": "CNBC",
-   "section": "Top News",
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "published": "2026-12-31T17:02:05Z",
-   "topics": [
-    "markets"
-   ],
-   "score": 2,
+   "id": "2a959efed650fd50",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea - Reuters",
+   "summary": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
+   "published": "2026-12-31T14:32:40Z",
+   "topics": [],
+   "score": 0,
    "covered_by": [
-    "BBC",
     "CNBC",
-    "WSJ"
+    "Reuters"
    ],
    "releases": []
   }
@@ -450,7 +478,7 @@
    "ytd": 0.01,
    "r1y": 7.26,
    "r5y": 62.82,
-   "history_from": "2021-11-26"
+   "history_from": "2021-12-03"
   },
   "QQQ": {
    "name": "Nasdaq 100",
@@ -466,7 +494,7 @@
    "ytd": 0.01,
    "r1y": 8.41,
    "r5y": 71.64,
-   "history_from": "2021-11-26"
+   "history_from": "2021-12-03"
   },
   "DIA": {
    "name": "Dow 30",
@@ -482,7 +510,7 @@
    "ytd": 0.01,
    "r1y": 4.36,
    "r5y": 48.29,
-   "history_from": "2021-11-26"
+   "history_from": "2021-12-03"
   },
   "IWM": {
    "name": "Russell 2000",
@@ -514,7 +542,7 @@
    "ytd": 0.03,
    "r1y": -6.47,
    "r5y": -36.66,
-   "history_from": "2021-11-26"
+   "history_from": "2021-12-03"
   },
   "GLD": {
    "name": "Gold",
@@ -562,7 +590,7 @@
    "ytd": -0.03,
    "r1y": 14.07,
    "r5y": 39.54,
-   "history_from": "2021-11-26"
+   "history_from": "2021-12-03"
   }
  },
  "sector_quotes": {
