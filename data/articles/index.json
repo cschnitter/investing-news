@@ -2,14 +2,14 @@
  "days": [
   {
    "date": "2027-01-02",
-   "total": 20,
-   "wsj": 3,
-   "breaking": 2
+   "total": 54,
+   "wsj": 9,
+   "breaking": 4
   },
   {
    "date": "2027-01-01",
-   "total": 93,
-   "wsj": 25,
+   "total": 94,
+   "wsj": 26,
    "breaking": 3
   },
   {

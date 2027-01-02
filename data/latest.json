@@ -1,6 +1,22 @@
 {
- "generated": "2027-01-02T10:49:30Z",
+ "generated": "2027-01-02T17:11:30Z",
  "wsj_top": [
+  {
+   "id": "2c17dd33549bd9e0",
+   "source": "WSJ",
+   "section": "Politics",
+   "title": "As the Democrats assume power in Congress, they aim to pass laws to address affordability and highlight contrasts with President Trump when legislating hits an impasse",
+   "summary": "The new majorities hope to reverse some of the president’s tariffs and the Medicaid spending cuts pushed through by the Republicans.",
+   "link": "https://www.wsj.com/politics/policy/democrats-first-targets-as-they-take-charge-wars-healthcare-and-trump-d962285a?mod=rss_socialpoliticsfeed",
+   "published": "2027-01-02T16:00:00Z",
+   "topics": [
+    "politics",
+    "geopolitics"
+   ],
+   "score": 8.5,
+   "covered_by": null,
+   "releases": []
+  },
   {
    "id": "d6b00ccc1f1c6f59",
    "source": "WSJ",
@@ -36,7 +52,9 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  },
+  }
+ ],
+ "wsj_more": [
   {
    "id": "3fe54aee9e60575f",
    "source": "WSJ",
@@ -52,9 +70,7 @@
    "score": 6,
    "covered_by": null,
    "releases": []
-  }
- ],
- "wsj_more": [
+  },
   {
    "id": "d8385096a23ca6b5",
    "source": "WSJ",
@@ -72,6 +88,40 @@
    "releases": []
   },
   {
+   "id": "e5793a4f1fdf6e82",
+   "source": "WSJ",
+   "section": "World",
+   "title": "Renewed War Upends Gulf States’ Hopes for Fresh Start",
+   "summary": "The Gulf’s Arab states are beginning the new year in a position they hoped to leave behind: absorbing the blows of a war they had sought to prevent.",
+   "link": "https://www.wsj.com/world/middle-east/renewed-war-upends-gulf-states-hopes-for-fresh-start-b99a4783?mod=rss_worldnews",
+   "published": "2027-01-02T15:22:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": null,
+   "releases": []
+  },
+  {
+   "id": "6837f186d92a5555",
+   "source": "WSJ",
+   "section": "World",
+   "title": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation",
+   "summary": "Plus, the U.S. prepares for a possible second round of strikes on Cuba, and a JetBlue plane skids to a stop on its nose in Fort Lauderdale.",
+   "link": "https://www.wsj.com/world/u-s-israeli-strikes-on-iran-trigger-mideast-wide-retaliation-01440435?mod=rss_worldnews",
+   "published": "2027-01-02T12:02:00Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 4,
+   "covered_by": [
+    "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
    "id": "1b33967ab7096cae",
    "source": "WSJ",
    "section": "Politics",
@@ -85,54 +135,47 @@
    "score": 4,
    "covered_by": null,
    "releases": []
-  },
-  {
-   "id": "07a96c3b5a983161",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
-   "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
-   "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
-   "published": "2027-01-02T02:00:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "22e74184839d301a",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
-   "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
-   "link": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
-   "published": "2027-01-02T02:00:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
-  },
-  {
-   "id": "23227bacfc1eb0ef",
-   "source": "WSJ",
-   "section": "World",
-   "title": "Opinion | Israel Can’t Afford to Withdraw From Syria",
-   "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
-   "link": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
-   "published": "2027-01-01T19:35:00Z",
-   "topics": [
-    "geopolitics"
-   ],
-   "score": 4,
-   "covered_by": null,
-   "releases": []
   }
  ],
  "breaking": [
+  {
+   "id": "a2c324bd1b511236",
+   "source": "BBC",
+   "section": "World",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T09:33:32Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
+  {
+   "id": "489f332c7fcc8d87",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "published": "2027-01-02T08:31:56Z",
+   "topics": [
+    "markets",
+    "geopolitics"
+   ],
+   "score": 5,
+   "covered_by": [
+    "BBC",
+    "CNBC",
+    "Reuters"
+   ],
+   "releases": []
+  },
   {
    "id": "b368397620a0a41e",
    "source": "Reuters",
@@ -147,6 +190,25 @@
    "score": 3,
    "covered_by": [
     "CNBC",
+    "Reuters",
+    "WSJ"
+   ],
+   "releases": []
+  },
+  {
+   "id": "fb0687617c6e7002",
+   "source": "Reuters",
+   "section": "Market News",
+   "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade - Reuters",
+   "summary": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5",
+   "published": "2027-01-02T07:07:49Z",
+   "topics": [
+    "geopolitics"
+   ],
+   "score": 3,
+   "covered_by": [
+    "BBC",
     "Reuters"
    ],
    "releases": []
@@ -167,26 +229,6 @@
     "CNBC",
     "MarketWatch",
     "Reuters"
-   ],
-   "releases": []
-  },
-  {
-   "id": "17a65475ef9c5e2a",
-   "source": "BBC",
-   "section": "World",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T20:52:08Z",
-   "topics": [
-    "politics",
-    "geopolitics"
-   ],
-   "score": 5,
-   "covered_by": [
-    "BBC",
-    "CNBC",
-    "WSJ"
    ],
    "releases": []
   },
